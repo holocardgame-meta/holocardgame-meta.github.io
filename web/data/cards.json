@@ -21756,6 +21756,41 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP03-016_C_02.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP03-016_HR.png",
+    "name": "獅白ぼたん",
+    "type": "成員",
+    "tag": "#JP / #5期生 / #ケモミミ / #シューター",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 100,
+    "bloom": "Debut",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png"
+      ],
+      "name": "ららーいおん♪",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員沒有張數限制",
+      "ja": "このメンバーに枚数制限はない。\n",
+      "en": "There is no limit to the number of this Member.",
+      "fr": "Ce membre n'a pas de limite de nombre.",
+      "es": "Este Miembro no tiene límite de cantidad."
+    },
+    "id": "hBP03-016",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP03-016_HR.png"
+  },
+  {
     "image": "cardListImages/hBP03/hBP03-017_U.png",
     "name": "獅白ぼたん",
     "type": "成員",
@@ -31192,6 +31227,50 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-020_C_02.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP04-020_HR.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 110,
+    "bloom": "Debut",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png"
+      ],
+      "name": "儒烏風亭一門は前座見習い！",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": {
+      "image": [
+        "icons/arts_green.png",
+        "icons/arts_null.png"
+      ],
+      "name": "儒烏風亭らでんでございます！",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "extra": {
+      "zh-TW": "這個成員沒有張數限制",
+      "ja": "このメンバーに枚数制限はない。\n",
+      "en": "There is no limit to the number of this Member.",
+      "fr": "Ce membre n'a pas de limite de nombre.",
+      "es": "Este Miembro no tiene límite de cantidad."
+    },
+    "id": "hBP04-020",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-020_HR.png"
+  },
+  {
     "image": "cardListImages/hBP04/hBP04-021_U.png",
     "name": "儒烏風亭らでん",
     "type": "成員",
@@ -32007,6 +32086,41 @@
     },
     "id": "hBP04-032",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-032_C_02.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP04-032_HR.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 100,
+    "bloom": "Debut",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png"
+      ],
+      "name": "こんりり",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員沒有張數限制",
+      "ja": "このメンバーに枚数制限はない。\n",
+      "en": "There is no limit to the number of this Member.",
+      "fr": "Ce membre n'a pas de limite de nombre.",
+      "es": "Este Miembro no tiene límite de cantidad."
+    },
+    "id": "hBP04-032",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-032_HR.png"
   },
   {
     "image": "cardListImages/hBP04/hBP04-033_U.png",
@@ -33747,6 +33861,41 @@
     },
     "id": "hBP04-050",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP07/hBP04-050_03_C.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP04-050_HR.png",
+    "name": "シオリ・ノヴェラ",
+    "type": "成員",
+    "tag": "#EN / #Advent",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 110,
+    "bloom": "Debut",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png"
+      ],
+      "name": "しおり～ん！",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員沒有張數限制",
+      "ja": "このメンバーに枚数制限はない。\n",
+      "en": "There is no limit to the number of this Member.",
+      "fr": "Ce membre n'a pas de limite de nombre.",
+      "es": "Este Miembro no tiene límite de cantidad."
+    },
+    "id": "hBP04-050",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-050_HR.png"
   },
   {
     "image": "cardListImages/hBP04/hBP04-051_C.png",
@@ -37711,6 +37860,22 @@
     },
     "id": "hBP04-091",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP04/hBP04-091_S.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP04-091_S_02.png",
+    "name": "限界飯",
+    "type": "支援・活動",
+    "tag": "#食べ物",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": {
+      "zh-TW": "選擇自己的1位「一条莉々華」。這個回合中，該成員藝能需要的無色吶喊卡數量-1。「限界飯」每個回合只能使用一次。",
+      "ja": "自分の「一条莉々華」を1人選択する。このターン中、そのメンバーのアーツに必要な無色エールカードの枚数を-1する。「限界飯」は各ターン1回しか使用できない。\n",
+      "en": "Choose 1 of your \"一条莉々華\". During this turn, that Member's Arts requires 1 less colorless Cheer card. \"限界飯\" can only be used once per turn.",
+      "fr": "Sélectionnez 1 \"一条莉々華\" de votre part. Pendant ce Tour, le nombre de cartes d'Encouragement incolores nécessaires pour les Arts de ce Membre -1. \"限界飯\" ne peut être utilisé qu'une fois par Tour.\n",
+      "es": "Selecciona 1 de tus \"一条莉々華\". Durante este turno, la cantidad de cartas Cheer incoloras necesarias para el Arts de ese Miembro se reduce en 1. \"限界飯\" solo se puede usar una vez por turno."
+    },
+    "id": "hBP04-091",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP04-091_S_02.png"
   },
   {
     "image": "cardListImages/hBP04/hBP04-092_U.png",
@@ -67326,6 +67491,22 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP08/hBP08-101_U.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP08-101_SR.png",
+    "name": "We are ReGLOSS",
+    "type": "支援・活動",
+    "tag": null,
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "supportEffect": {
+      "zh-TW": "自己舞台上的所有成員都標示#ReGLOSS才能使用。\n\n從自己的牌組展示2張標示#ReGLOSS的成員並加入手牌。將牌組重新洗牌。之後，如果自己舞台上的成員比對手少，從自己的牌組抽1張牌後，將1張手牌放到存檔區。\n\nLIMITED：每個回合只能使用一張。",
+      "ja": "自分のステージにいる全てのメンバーは#ReGLOSSの表記がなければ使用できない。\n\n自分のデッキから#ReGLOSSのメンバーを2枚公開し、手札に加える。その後、デッキをシャッフルする。さらに、自分のステージのメンバーが相手より少ない場合、自分のデッキからカードを1枚引いた後、手札からカードを1枚アーカイブに置く。\n\nLIMITED：各ターンに1枚しか使用できない。",
+      "en": "All Members on your Stage must have #ReGLOSS to use this.\nReveal 2 Members with #ReGLOSS from your Deck and add them to your Hand. Shuffle your Deck. Then, if the number of Members on your Stage is less than your opponent's, draw 1 card from your Deck, then place 1 card from your Hand in your Archive.\nLIMITED: You can only use 1 per turn.",
+      "fr": "Tous les membres sur votre Scène sont marqués #ReGLOSS pour pouvoir être utilisés.\n\nMontrez 2 membres marqués #ReGLOSS de votre Deck et ajoutez-les à votre Main. Mélangez votre Deck. Ensuite, si vous avez moins de membres sur votre Scène que votre adversaire, piochez 1 carte de votre Deck, puis placez 1 carte de votre Main dans votre Archive.\n\nLIMITED : Vous ne pouvez utiliser qu'une seule carte par tour.",
+      "es": "Solo los miembros en tu escenario con la etiqueta #ReGLOSS pueden usar esto.\nMuestra 2 miembros con la etiqueta #ReGLOSS de tu Mazo y añádelos a tu Mano. Baraja tu Mazo. Después, si tienes menos miembros en tu escenario que tu oponente, roba 1 carta de tu Mazo y pon 1 carta de tu Mano en tu Archivo.\nLIMITED: Solo se puede usar una carta por turno."
+    },
+    "id": "hBP08-101",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP08-101_SR.png"
+  },
+  {
     "image": "cardListImages/hBP08/hBP08-102_C.png",
     "name": "クールなパーカー",
     "type": "支援・道具",
@@ -74886,6 +75067,32 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-001_OSR.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-001_OUR.png",
+    "name": "獅白ぼたん",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "life": 5,
+    "stageSkill": {
+      "name": "ゲージ溜め",
+      "effect": "自己的「獅白ぼたん」在這個回合使用了第三次藝能時，從自己的牌組抽1張牌。自己的「獅白ぼたん」在這個回合使用第四次藝能時，該藝能傷害+30。"
+    },
+    "oshiSkill": {
+      "holoPower": -3,
+      "name": "ダウンボーナス",
+      "effect": {
+        "zh-TW": "[每個回合一次]自己的「獅白ぼたん」在這個回合使用了第四個藝能並擊倒對手的成員時可以使用：如果自己的生命值在2以上，從自己的牌組抽3張牌。如果自己的生命值為1，對手的生命值-1。",
+        "ja": "[各ターン１回]自分の「獅白ぼたん」がこのターンに４つ目のアーツを使用し相手のホロメンを撃破したなら使用できる：自分のライフが２以上なら、自分のデッキからカードを３枚引く。自分のライフが１なら、相手のライフ－１。",
+        "en": "[Once per turn] When your \"獅白ぼたん\" has used its fourth Arts this turn and Knocked Out an opponent's Member, you may use this: If your Life is 2 or more, draw 3 cards from your Deck. If your Life is 1, your opponent's Life -1.\n",
+        "fr": "[Chaque tour, une fois] Utilisable si votre \"Shishiro Botan\" a utilisé sa quatrième Arts durant ce tour et a mis K.O. un Membre adverse : Si vos Points de vie sont supérieurs ou égaux à 2, piochez 3 cartes de votre Deck. Si vos Points de vie sont de 1, les Points de vie de votre adversaire -1.",
+        "es": "[Cada turno una vez] Cuando tu \"獅白ぼたん\" ha usado su cuarta Arts en este turno y ha derrotado a un Miembro del oponente, puedes usar esto: Si tu Vida es 2 o más, roba 3 cartas de tu Mazo. Si tu Vida es 1, la Vida del oponente -1."
+      }
+    },
+    "spSkill": null,
+    "id": "hBP10-001",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-001_OUR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-002_OSR.png",
     "name": "アユンダ・リス",
     "type": "主推",
@@ -74910,6 +75117,58 @@
     "spSkill": null,
     "id": "hBP10-002",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-002_OSR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-002_OUR.png",
+    "name": "アユンダ・リス",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "life": 5,
+    "stageSkill": {
+      "name": "クールなアユンダ",
+      "effect": "[每個回合一次]如果自己的中心成員為「アユンダ・リス」，自己的吶喊階段結束後，再次開始吶喊階段。"
+    },
+    "oshiSkill": {
+      "holoPower": -5,
+      "name": "天真爛漫なリス",
+      "effect": {
+        "zh-TW": "[每個回合一次]將自己存檔區所有的綠色吶喊卡、藍色吶喊卡與黃色吶喊卡發送給自己的中心成員。如果自己舞台上的吶喊卡有10張以上，這個回合中，自己舞台上所有的「アユンダ・リス」藝能傷害+50。",
+        "ja": "[各ターン１回]自分のアーカイブにある全ての緑のエールカード、青のエールカード、及び黄色のエールカードを自分のセンターホロメンに送る。自分のステージ上のエールカードが１０枚以上あるなら、このターン中、自分のステージ上にある全ての「アユンダ・リス」のアーツダメージ＋５０。",
+        "en": "[Once per turn] Send all Green Cheer cards, Blue Cheer cards, and Yellow Cheer cards in your Archive to your Center Member. If you have 10 or more Cheer cards on your Stage, during this turn, all \"アユンダ・リス\" Arts damage on your Stage +50.\n",
+        "fr": "[Chaque tour, une fois] Envoyez toutes les cartes d'encouragement vertes, bleues et jaunes de votre Archive à votre Membre Centre. Si vous avez 10 cartes d'encouragement ou plus sur votre Scène, durant ce tour, toutes les Arts de votre \"Ayunda Ris\" sur votre Scène infligent +50 dégâts.",
+        "es": "[Cada turno una vez] Envía todos los Cheers verdes, azules y amarillos de tu Archivo a tu Miembro Centro. Si tienes 10 o más Cheers en tu Escenario, durante este turno, todas las Arts de \"アユンダ・リス\" en tu Escenario infligen +50 de daño."
+      }
+    },
+    "spSkill": null,
+    "id": "hBP10-002",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-002_OUR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-002_SEC.png",
+    "name": "アユンダ・リス",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "life": 5,
+    "stageSkill": {
+      "name": "クールなアユンダ",
+      "effect": "[每個回合一次]如果自己的中心成員為「アユンダ・リス」，自己的吶喊階段結束後，再次開始吶喊階段。"
+    },
+    "oshiSkill": {
+      "holoPower": -5,
+      "name": "天真爛漫なリス",
+      "effect": {
+        "zh-TW": "[每個回合一次]將自己存檔區所有的綠色吶喊卡、藍色吶喊卡與黃色吶喊卡發送給自己的中心成員。如果自己舞台上的吶喊卡有10張以上，這個回合中，自己舞台上所有的「アユンダ・リス」藝能傷害+50。",
+        "ja": "[各ターン１回]自分のアーカイブにある全ての緑のエールカード、青のエールカード、及び黄色のエールカードを自分のセンターホロメンに送る。自分のステージ上のエールカードが１０枚以上あるなら、このターン中、自分のステージ上にある全ての「アユンダ・リス」のアーツダメージ＋５０。",
+        "en": "[Once per turn] Send all Green Cheer cards, Blue Cheer cards, and Yellow Cheer cards in your Archive to your Center Member. If you have 10 or more Cheer cards on your Stage, during this turn, all \"アユンダ・リス\" Arts damage on your Stage +50.\n",
+        "fr": "[Chaque tour, une fois] Envoyez toutes les cartes d'encouragement vertes, bleues et jaunes de votre Archive à votre Membre Centre. Si vous avez 10 cartes d'encouragement ou plus sur votre Scène, durant ce tour, toutes les Arts de votre \"Ayunda Ris\" sur votre Scène infligent +50 dégâts.",
+        "es": "[Cada turno una vez] Envía todos los Cheers verdes, azules y amarillos de tu Archivo a tu Miembro Centro. Si tienes 10 o más Cheers en tu Escenario, durante este turno, todas las Arts de \"アユンダ・リス\" en tu Escenario infligen +50 de daño."
+      }
+    },
+    "spSkill": null,
+    "id": "hBP10-002",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-002_SEC.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-003_OSR.png",
@@ -74945,6 +75204,72 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-003_OSR.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-003_OUR.png",
+    "name": "アキ・ローゼンタール",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "life": 5,
+    "stageSkill": null,
+    "oshiSkill": {
+      "holoPower": -2,
+      "name": "最強テイマー",
+      "effect": {
+        "zh-TW": "[每個回合一次]從自己的牌組展示2張不同卡名且標示#恐竜的道具並加入手牌。將牌組重新洗牌。",
+        "ja": "[各ターン１回]自分のデッキからカード名が異なり標示が#恐竜のアイテムを２枚公開し手札に加える。デッキをシャッフルする。",
+        "en": "[Once per turn] Reveal 2 Item cards with different names from your Deck that have the #恐竜 marker and add them to your Hand. Reshuffle your Deck.\n",
+        "fr": "[Chaque tour, une fois] Montrez 2 Objets de noms différents marqués #恐竜 de votre Deck et ajoutez-les à votre Main. Mélangez votre Deck.",
+        "es": "[Cada turno una vez] Muestra 2 cartas de Objeto con diferente nombre y la marca #恐竜 de tu Mazo y añádelas a tu Mano. Baraja tu Mazo."
+      }
+    },
+    "spSkill": {
+      "holoPower": -3,
+      "name": "原始の洗礼",
+      "effect": {
+        "zh-TW": "[每場比賽一次]如果自己的中心成員為2nd「アキ・ローゼンタール」，給予雙方沒帶著標示#恐竜的道具的中心成員與聯動成員100點特殊傷害。因這個效果擊倒成員，不會減少生命值。",
+        "ja": "[１試合１回]自分のセンターホロメンが２nd「アキ・ローゼンタール」なら、双方の標示#恐竜のアイテムを持っていないセンターホロメンとコラボホロメンに１００点特殊ダメージを与える。この効果でホロメンを撃破した場合、ライフは減少しない。",
+        "en": "[Once per game] If your Center Member is 2nd \"アキ・ローゼンタール\", deal 100 Special damage to both players' Center Members and Collab Members that do not have the #恐竜 marker. Knocking out a Member by this effect does not reduce Life.\n",
+        "fr": "[Une fois par partie] Si votre Membre Centre est 2nd \"Aki Rosenthal\", infligez 100 dégâts spéciaux à tous les Membres Centre et Membres Collab des deux joueurs qui ne portent pas d'Objet marqué #恐竜. Les Membres mis K.O. par cet effet ne réduisent pas les Points de vie.",
+        "es": "[Una vez por partida] Si tu Miembro Centro es 2nd \"アキ・ローゼンタール\", inflige 100 de daño especial a los Miembros Centro y Collab de ambos jugadores que no lleven la marca #恐竜 de Objeto. Derrotar Miembros por este efecto no reduce la Vida."
+      }
+    },
+    "id": "hBP10-003",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-003_OUR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-003_SEC.png",
+    "name": "アキ・ローゼンタール",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "life": 5,
+    "stageSkill": null,
+    "oshiSkill": {
+      "holoPower": -2,
+      "name": "最強テイマー",
+      "effect": {
+        "zh-TW": "[每個回合一次]從自己的牌組展示2張不同卡名且標示#恐竜的道具並加入手牌。將牌組重新洗牌。",
+        "ja": "[各ターン１回]自分のデッキからカード名が異なり標示が#恐竜のアイテムを２枚公開し手札に加える。デッキをシャッフルする。",
+        "en": "[Once per turn] Reveal 2 Item cards with different names from your Deck that have the #恐竜 marker and add them to your Hand. Reshuffle your Deck.\n",
+        "fr": "[Chaque tour, une fois] Montrez 2 Objets de noms différents marqués #恐竜 de votre Deck et ajoutez-les à votre Main. Mélangez votre Deck.",
+        "es": "[Cada turno una vez] Muestra 2 cartas de Objeto con diferente nombre y la marca #恐竜 de tu Mazo y añádelas a tu Mano. Baraja tu Mazo."
+      }
+    },
+    "spSkill": {
+      "holoPower": -3,
+      "name": "原始の洗礼",
+      "effect": {
+        "zh-TW": "[每場比賽一次]如果自己的中心成員為2nd「アキ・ローゼンタール」，給予雙方沒帶著標示#恐竜的道具的中心成員與聯動成員100點特殊傷害。因這個效果擊倒成員，不會減少生命值。",
+        "ja": "[１試合１回]自分のセンターホロメンが２nd「アキ・ローゼンタール」なら、双方の標示#恐竜のアイテムを持っていないセンターホロメンとコラボホロメンに１００点特殊ダメージを与える。この効果でホロメンを撃破した場合、ライフは減少しない。",
+        "en": "[Once per game] If your Center Member is 2nd \"アキ・ローゼンタール\", deal 100 Special damage to both players' Center Members and Collab Members that do not have the #恐竜 marker. Knocking out a Member by this effect does not reduce Life.\n",
+        "fr": "[Une fois par partie] Si votre Membre Centre est 2nd \"Aki Rosenthal\", infligez 100 dégâts spéciaux à tous les Membres Centre et Membres Collab des deux joueurs qui ne portent pas d'Objet marqué #恐竜. Les Membres mis K.O. par cet effet ne réduisent pas les Points de vie.",
+        "es": "[Una vez por partida] Si tu Miembro Centro es 2nd \"アキ・ローゼンタール\", inflige 100 de daño especial a los Miembros Centro y Collab de ambos jugadores que no lleven la marca #恐竜 de Objeto. Derrotar Miembros por este efecto no reduce la Vida."
+      }
+    },
+    "id": "hBP10-003",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-003_SEC.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-004_OSR.png",
     "name": "儒烏風亭らでん",
     "type": "主推",
@@ -74971,6 +75296,58 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-004_OSR.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-004_OUR.png",
+    "name": "儒烏風亭らでん",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "life": 5,
+    "stageSkill": {
+      "name": "知識あふれる文化人",
+      "effect": "比賽開始前，將自己牌組上方的10張牌放到holo能量區(一次放置1張holo能量)。"
+    },
+    "oshiSkill": {
+      "holoPower": -3,
+      "name": "今日はこれだけ覚えて帰ってください",
+      "effect": {
+        "zh-TW": "[每個回合一次]如果自己的聯動成員標示#ReGLOSS，將1張因這個效果放到存檔區的牌加入手牌。",
+        "ja": "[各ターン１回]自分のコラボホロメンの標示が#ReGLOSSなら、この効果でアーカイブに置かれたカードを１枚手札に加える。",
+        "en": "[Once per turn] If your Collab Member has the #ReGLOSS marker, add 1 card placed into the Archive by this effect to your Hand.\n",
+        "fr": "[Chaque tour, une fois] Si votre Membre Collab est marqué #ReGLOSS, ajoutez à votre Main 1 carte placée dans l'Archive par cet effet.",
+        "es": "[Cada turno una vez] Si tu Miembro Collab tiene la marca #ReGLOSS, añade a tu Mano 1 carta que fue puesta en el Archivo por este efecto."
+      }
+    },
+    "spSkill": null,
+    "id": "hBP10-004",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-004_OUR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-004_SEC.png",
+    "name": "儒烏風亭らでん",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "life": 5,
+    "stageSkill": {
+      "name": "知識あふれる文化人",
+      "effect": "比賽開始前，將自己牌組上方的10張牌放到holo能量區(一次放置1張holo能量)。"
+    },
+    "oshiSkill": {
+      "holoPower": -3,
+      "name": "今日はこれだけ覚えて帰ってください",
+      "effect": {
+        "zh-TW": "[每個回合一次]如果自己的聯動成員標示#ReGLOSS，將1張因這個效果放到存檔區的牌加入手牌。",
+        "ja": "[各ターン１回]自分のコラボホロメンの標示が#ReGLOSSなら、この効果でアーカイブに置かれたカードを１枚手札に加える。",
+        "en": "[Once per turn] If your Collab Member has the #ReGLOSS marker, add 1 card placed into the Archive by this effect to your Hand.\n",
+        "fr": "[Chaque tour, une fois] Si votre Membre Collab est marqué #ReGLOSS, ajoutez à votre Main 1 carte placée dans l'Archive par cet effet.",
+        "es": "[Cada turno una vez] Si tu Miembro Collab tiene la marca #ReGLOSS, añade a tu Mano 1 carta que fue puesta en el Archivo por este efecto."
+      }
+    },
+    "spSkill": null,
+    "id": "hBP10-004",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-004_SEC.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-005_OSR.png",
     "name": "一条莉々華",
     "type": "主推",
@@ -74995,6 +75372,58 @@
     "spSkill": null,
     "id": "hBP10-005",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-005_OSR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-005_OUR.png",
+    "name": "一条莉々華",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "life": 10,
+    "stageSkill": {
+      "name": "社長の一手",
+      "effect": "自己回合結束時，將自己生命區上方的1張牌放回吶喊牌組下方。如果自己的生命值在3以下，且自己的聯動成員為「一条莉々華」，則不需要將牌放回吶喊牌組下方。"
+    },
+    "oshiSkill": {
+      "holoPower": -2,
+      "name": "莉々華のスペシャリテ",
+      "effect": {
+        "zh-TW": "[每個回合一次]從自己的牌組抽3張牌。之後，如果這個回合自己沒有使用過「限界飯」，將自己的2張手牌放到存檔區。",
+        "ja": "[各ターン１回]自分のデッキからカードを３枚引く。その後、このターンに「限界飯」を使用していないなら、自分の手札を２枚アーカイブに置く。",
+        "en": "[Once per turn] Draw 3 cards from your Deck. Afterward, if you have not used \"限界飯\" this turn, place 2 cards from your Hand into the Archive.\n",
+        "fr": "[Chaque tour, une fois] Piochez 3 cartes de votre Deck. Ensuite, si vous n'avez pas utilisé \"限界飯\" durant ce tour, placez 2 cartes de votre Main dans l'Archive.",
+        "es": "[Cada turno una vez] Roba 3 cartas de tu Mazo. Después, si no has usado \"限界飯\" durante este turno, pon 2 cartas de tu Mano en el Archivo."
+      }
+    },
+    "spSkill": null,
+    "id": "hBP10-005",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-005_OUR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-005_SEC.png",
+    "name": "一条莉々華",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "life": 10,
+    "stageSkill": {
+      "name": "社長の一手",
+      "effect": "自己回合結束時，將自己生命區上方的1張牌放回吶喊牌組下方。如果自己的生命值在3以下，且自己的聯動成員為「一条莉々華」，則不需要將牌放回吶喊牌組下方。"
+    },
+    "oshiSkill": {
+      "holoPower": -2,
+      "name": "莉々華のスペシャリテ",
+      "effect": {
+        "zh-TW": "[每個回合一次]從自己的牌組抽3張牌。之後，如果這個回合自己沒有使用過「限界飯」，將自己的2張手牌放到存檔區。",
+        "ja": "[各ターン１回]自分のデッキからカードを３枚引く。その後、このターンに「限界飯」を使用していないなら、自分の手札を２枚アーカイブに置く。",
+        "en": "[Once per turn] Draw 3 cards from your Deck. Afterward, if you have not used \"限界飯\" this turn, place 2 cards from your Hand into the Archive.\n",
+        "fr": "[Chaque tour, une fois] Piochez 3 cartes de votre Deck. Ensuite, si vous n'avez pas utilisé \"限界飯\" durant ce tour, placez 2 cartes de votre Main dans l'Archive.",
+        "es": "[Cada turno una vez] Roba 3 cartas de tu Mazo. Después, si no has usado \"限界飯\" durante este turno, pon 2 cartas de tu Mano en el Archivo."
+      }
+    },
+    "spSkill": null,
+    "id": "hBP10-005",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-005_SEC.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-006_OSR.png",
@@ -75028,6 +75457,39 @@
     },
     "id": "hBP10-006",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-006_OSR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-006_OUR.png",
+    "name": "鈴鳴つづり",
+    "type": "主推",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "life": 5,
+    "stageSkill": null,
+    "oshiSkill": {
+      "holoPower": -2,
+      "name": "運び屋のお仕事",
+      "effect": {
+        "zh-TW": "[每個回合一次]將對手吶喊牌組上方的2張牌發送給對手的1位成員。因這個效果每發送1張吶喊卡，從自己的牌組抽1張牌。",
+        "ja": "[各ターン１回]相手のエールデッキの上から２枚のカードを相手のホロメン１人に送る。この効果でエールカードが１枚送られるごとに、自分のデッキからカードを１枚引く。",
+        "en": "[Once per turn] Send the top 2 cards of your opponent's Cheer Deck to 1 of your opponent's Members. For each Cheer card sent this way, draw 1 card from your Deck.\n",
+        "fr": "[Chaque tour, une fois] Envoyez 2 cartes du dessus de votre Deck d'encouragement à 1 Membre de votre adversaire. Pour chaque carte d'encouragement envoyée par cet effet, piochez 1 carte de votre Deck.",
+        "es": "[Cada turno una vez] Envía las 2 cartas superiores del Mazo Cheer del oponente a 1 Miembro del oponente. Por cada Cheer enviada por este efecto, roba 1 carta de tu Mazo."
+      }
+    },
+    "spSkill": {
+      "holoPower": -2,
+      "name": "お届けの報酬",
+      "effect": {
+        "zh-TW": "[每場比賽一次]選擇對手舞台上的1位成員。該成員每有1張吶喊卡，給予該成員30點特殊傷害。",
+        "ja": "[１試合１回]相手のステージ上のホロメンを１人選択する。そのホロメンがエールカードを１枚持つごとに、そのホロメンに３０点特殊ダメージを与える。",
+        "en": "[Once per game] Choose 1 Member on your opponent's Stage. For each Cheer card that Member has, deal 30 Special damage to that Member.\n",
+        "fr": "[Une fois par partie] Choisissez 1 Membre sur la Scène de votre adversaire. Pour chaque carte d'encouragement que ce Membre possède, infligez 30 dégâts spéciaux à ce Membre.",
+        "es": "[Una vez por partida] Selecciona 1 Miembro en el Escenario del oponente. Por cada Cheer que tenga ese Miembro, inflige 30 de daño especial a ese Miembro."
+      }
+    },
+    "id": "hBP10-006",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-006_OUR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-007_C.png",
@@ -75242,6 +75704,50 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-011_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-011_SR.png",
+    "name": "獅白ぼたん",
+    "type": "成員",
+    "tag": "#JP / #5期生 / #ケモミミ / #シューター",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 170,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "争え…",
+      "effect": {
+        "zh-TW": "從自己的牌組將1張「獅白ぼたんのアケコン」附加給自己的「獅白ぼたん」。將牌組重新洗牌。",
+        "ja": "自分のデッキから「獅白ぼたんのアケコン」を1枚、自分の「獅白ぼたん」に付ける。デッキをシャッフルする。\n",
+        "en": "Place 1 \"獅白ぼたんのアケコン\" from your Deck onto your \"獅白ぼ탄\". Shuffle your Deck.",
+        "fr": "Placez \"獅白ぼたんのアケコン\" de votre Deck sur votre \"獅白ぼたん\". Mélangez votre Deck.\n",
+        "es": "Pon 1 \"獅白ぼたんのアケコン\" de tu Mazo adjunto a tu \"獅白ぼたん\". Baraja tu Mazo."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_white.png"
+      ],
+      "name": "連打！",
+      "damage": 10,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "[每個回合一次]使用了這個藝能後，可以再次使用相同的藝能。",
+        "ja": "[各ターン１回]このアーツを使用したなら、同じアーツを再度使用できる。",
+        "en": "[Once per turn] After this Arts is used, you may use the same Arts again.\n",
+        "fr": "[Chaque tour, une fois] Après avoir utilisé cette Arts, vous pouvez utiliser la même Arts à nouveau.",
+        "es": "[Cada turno una vez] Después de usar esta Arts, puedes usar la misma Arts de nuevo."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-011",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-011_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-012_U.png",
     "name": "獅白ぼたん",
     "type": "成員",
@@ -75336,6 +75842,108 @@
     "extra": null,
     "id": "hBP10-013",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-013_RR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-013_SR.png",
+    "name": "獅白ぼたん",
+    "type": "成員",
+    "tag": "#JP / #5期生 / #ケモミミ / #シューター",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_white.png"
+      ],
+      "name": "どんどん行こうか",
+      "damage": 20,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "使用了這個藝能後，可以再次使用這個成員另一個不同名稱的藝能。",
+        "ja": "このアーツを使用したなら、このホロメンの異なる名称のアーツを再度使用できる。",
+        "en": "After this Arts is used, you may use another Arts of this Member with a different name.\n",
+        "fr": "Après avoir utilisé cette Arts, vous pouvez utiliser une autre Arts de ce Membre d'un nom différent.",
+        "es": "Después de usar esta Arts, puedes usar otra Arts de este Miembro con un nombre diferente."
+      }
+    },
+    "art2": {
+      "image": [
+        "icons/arts_white.png",
+        "icons/arts_null.png"
+      ],
+      "name": "ずっと、ぼターン！",
+      "damage": "100+",
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "如果這個藝能是這個回合使用的第三個藝能，這個藝能傷害+50。如果是這個回合使用的第四個藝能，則這個藝能傷害+70，將自己牌組上方的1張牌放到holo能量區。",
+        "ja": "このアーツがこのターンに使用した3枚目のアーツである場合、このアーツのダメージを+50する。4枚目のアーツである場合、このアーツのダメージを+70し、自分のデッキの上から1枚を自分のホロパワーエリアに置く。\n",
+        "en": "If this Arts is the third Arts used this turn, this Arts' damage +50. If it is the fourth Arts used this turn, this Arts' damage +70, and place 1 card from the top of your Deck into your Holo Energy Zone.",
+        "fr": "Si cet Arts est le troisième Arts utilisé pendant ce Tour, les dégâts de cet Arts +50. S'il s'agit du quatrième Arts utilisé pendant ce Tour, les dégâts de cet Arts +70, et envoyez 1 carte du dessus de votre Deck à la zone Holo Power.\n",
+        "es": "Si este Arts es el tercer Arts usado durante este turno, el daño de este Arts aumenta en 50. Si es el cuarto Arts usado durante este turno, el daño de este Arts aumenta en 70 y envía 1 carta de la parte superior de tu Mazo a la Zona Holo Power. "
+      }
+    },
+    "extra": null,
+    "id": "hBP10-013",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-013_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-013_UR.png",
+    "name": "獅白ぼたん",
+    "type": "成員",
+    "tag": "#JP / #5期生 / #ケモミミ / #シューター",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_white.png"
+      ],
+      "name": "どんどん行こうか",
+      "damage": 20,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "使用了這個藝能後，可以再次使用這個成員另一個不同名稱的藝能。",
+        "ja": "このアーツを使用したなら、このホロメンの異なる名称のアーツを再度使用できる。",
+        "en": "After this Arts is used, you may use another Arts of this Member with a different name.\n",
+        "fr": "Après avoir utilisé cette Arts, vous pouvez utiliser une autre Arts de ce Membre d'un nom différent.",
+        "es": "Después de usar esta Arts, puedes usar otra Arts de este Miembro con un nombre diferente."
+      }
+    },
+    "art2": {
+      "image": [
+        "icons/arts_white.png",
+        "icons/arts_null.png"
+      ],
+      "name": "ずっと、ぼターン！",
+      "damage": "100+",
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "如果這個藝能是這個回合使用的第三個藝能，這個藝能傷害+50。如果是這個回合使用的第四個藝能，則這個藝能傷害+70，將自己牌組上方的1張牌放到holo能量區。",
+        "ja": "このアーツがこのターンに使用した3枚目のアーツである場合、このアーツのダメージを+50する。4枚目のアーツである場合、このアーツのダメージを+70し、自分のデッキの上から1枚を自分のホロパワーエリアに置く。\n",
+        "en": "If this Arts is the third Arts used this turn, this Arts' damage +50. If it is the fourth Arts used this turn, this Arts' damage +70, and place 1 card from the top of your Deck into your Holo Energy Zone.",
+        "fr": "Si cet Arts est le troisième Arts utilisé pendant ce Tour, les dégâts de cet Arts +50. S'il s'agit du quatrième Arts utilisé pendant ce Tour, les dégâts de cet Arts +70, et envoyez 1 carte du dessus de votre Deck à la zone Holo Power.\n",
+        "es": "Si este Arts es el tercer Arts usado durante este turno, el daño de este Arts aumenta en 50. Si es el cuarto Arts usado durante este turno, el daño de este Arts aumenta en 70 y envía 1 carta de la parte superior de tu Mazo a la Zona Holo Power. "
+      }
+    },
+    "extra": null,
+    "id": "hBP10-013",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-013_UR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-014_U.png",
@@ -75475,6 +76083,58 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-016_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-016_SR.png",
+    "name": "兎田ぺこら",
+    "type": "成員",
+    "tag": "#JP / #3期生 / #ケモミミ",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 240,
+    "bloom": "1st Buzz",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "こーうん！",
+      "effect": {
+        "zh-TW": "[限定中心位置]這個成員以外，自己所有的「兎田ぺこら」受到的藝能傷害-20。",
+        "ja": "[センター限定]このホロメン以外で、自分の全ての「兎田ぺこら」が受けるエールダメージ－２０。",
+        "en": "[Center Position Only] Cheer damage taken by all your \"兎田ぺこら\" except this Member -20.\n",
+        "fr": "[Position Centre uniquement] À l'exception de ce Membre, les dégâts d'encouragement subis par tous vos \"Usada Pekora\" -20.",
+        "es": "[Solo Posición Centro] Aparte de este Miembro, el daño de Arts recibido por todos tus \"兎田ぺこら\" -20."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_white.png",
+        "icons/arts_null.png"
+      ],
+      "name": "あわよくばもっていく",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "查看自己牌組上方的4張牌。展示1張「兎田ぺこら」並加入手牌。其餘依照喜歡的順序放回牌組下方。",
+        "ja": "自分のデッキの上から4枚を確認する。「兎田ぺこら」を1枚公開し手札に加える。残りは好きな順番でデッキの下に戻す。\n",
+        "en": "Look at the top 4 cards of your Deck. Reveal 1 \"兎田ぺこら\" and add it to your Hand. Place the rest at the bottom of your Deck in any order.",
+        "fr": "Regardez les 4 cartes du dessus de votre Deck. Montrez 1 \"兎田ぺこら\" et ajoutez-la à votre Main. Placez le reste en bas de votre Deck dans l'ordre de votre choix.\n",
+        "es": "Mira las 4 cartas superiores de tu Mazo. Muestra 1 \"兎田ぺこら\" y añádelo a tu Mano. Coloca el resto debajo de tu Mazo en el orden que prefieras."
+      }
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員被擊倒時，自己的生命值-2",
+      "ja": "このメンバーがダウンした時、自分のライフ-2。\n",
+      "en": "When this Member is defeated, your Life -2.",
+      "fr": "Lorsque ce membre est K.O., vos Points de vie -2.",
+      "es": "Cuando este Miembro es K.O., la Vida de tu oponente -2."
+    },
+    "id": "hBP10-016",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-016_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-017_RR.png",
     "name": "兎田ぺこら",
     "type": "成員",
@@ -75522,6 +76182,100 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-017_RR.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-017_SR.png",
+    "name": "兎田ぺこら",
+    "type": "成員",
+    "tag": "#JP / #3期生 / #ケモミミ",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "汚くてもなんでも勝つ！",
+      "effect": {
+        "zh-TW": "這個回合中，自己的SP主推技能「幸運兎」變更為[holo能量：-1]。",
+        "ja": "このターン中、自分のSP推しスキルの「幸運兎」を「ホロパワー：-1」に変更する。\n",
+        "en": "During this turn, your SP Oshi Skill \"幸運兎\" changes to [Holo Energy: -1].",
+        "fr": "Pendant ce Tour, la Compétence Oshi SP \"幸運兎\" de votre Membre devient [Holo Power : -1].\n",
+        "es": "Durante este turno, la Habilidad Oshi SP \"幸運兎\" de tu Miembro se cambia a [Holo Power: -1]."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_white.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "ぺこちゃん、壊れちゃうよ～",
+      "damage": 160,
+      "specialAttackImage": "icons/tokkou_50_purple.png",
+      "effect": {
+        "zh-TW": "擲3次骰子。如果擲出的點數總和為15以上，從自己的牌組抽牌直到手牌變為7張。",
+        "ja": "サイコロを3回振る。出た目の合計が15以上の場合、手札が7枚になるまで自分のデッキからカードを引く。\n",
+        "en": "Roll 3 dice. If the sum of the rolled numbers is 15 or more, draw cards from your Deck until your Hand has 7 cards.",
+        "fr": "Lancez 3 dés. Si la somme des résultats est de 15 ou plus, piochez des cartes de votre Deck jusqu'à ce que vous ayez 7 cartes en Main.\n",
+        "es": "Lanza 3 dados. Si la suma total de los puntos obtenidos es 15 o más, roba cartas de tu Mazo hasta que tu Mano tenga 7 cartas."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-017",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-017_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-017_UR.png",
+    "name": "兎田ぺこら",
+    "type": "成員",
+    "tag": "#JP / #3期生 / #ケモミミ",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "汚くてもなんでも勝つ！",
+      "effect": {
+        "zh-TW": "這個回合中，自己的SP主推技能「幸運兎」變更為[holo能量：-1]。",
+        "ja": "このターン中、自分のSP推しスキルの「幸運兎」を「ホロパワー：-1」に変更する。\n",
+        "en": "During this turn, your SP Oshi Skill \"幸運兎\" changes to [Holo Energy: -1].",
+        "fr": "Pendant ce Tour, la Compétence Oshi SP \"幸運兎\" de votre Membre devient [Holo Power : -1].\n",
+        "es": "Durante este turno, la Habilidad Oshi SP \"幸運兎\" de tu Miembro se cambia a [Holo Power: -1]."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_white.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "ぺこちゃん、壊れちゃうよ～",
+      "damage": 160,
+      "specialAttackImage": "icons/tokkou_50_purple.png",
+      "effect": {
+        "zh-TW": "擲3次骰子。如果擲出的點數總和為15以上，從自己的牌組抽牌直到手牌變為7張。",
+        "ja": "サイコロを3回振る。出た目の合計が15以上の場合、手札が7枚になるまで自分のデッキからカードを引く。\n",
+        "en": "Roll 3 dice. If the sum of the rolled numbers is 15 or more, draw cards from your Deck until your Hand has 7 cards.",
+        "fr": "Lancez 3 dés. Si la somme des résultats est de 15 ou plus, piochez des cartes de votre Deck jusqu'à ce que vous ayez 7 cartes en Main.\n",
+        "es": "Lanza 3 dados. Si la suma total de los puntos obtenidos es 15 o más, roba cartas de tu Mazo hasta que tu Mano tenga 7 cartas."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-017",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-017_UR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-018_R.png",
     "name": "IRyS",
     "type": "成員",
@@ -75565,6 +76319,51 @@
     "extra": null,
     "id": "hBP10-018",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-018_R.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-018_SR.png",
+    "name": "IRyS",
+    "type": "成員",
+    "tag": "#EN / #Promise / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "響き渡る凱歌",
+      "effect": {
+        "zh-TW": "如果自己的主推為「IRyS」，將自己牌組上方的2張牌放到holo能量區。之後，查看自己的holo能量區。將其中的2張牌加入手牌。將holo能量區重新洗牌。",
+        "ja": "自分の推しが「IRyS」なら、自分のデッキの上から２枚のカードをホロエネルギーエリアに置く。その後、自分のホロエネルギーエリアを見る。そのうち２枚のカードを手札に加える。ホロエネルギーエリアをシャッフルする。",
+        "en": "If your Oshi is \"IRyS\", place the top 2 cards of your Deck into the Holo Energy Zone. Afterward, look at your Holo Energy Zone. Add 2 of them to your Hand. Reshuffle your Holo Energy Zone.\n",
+        "fr": "Si votre Oshi est \"IRyS\", placez 2 cartes du dessus de votre Deck dans la zone Holo Power. Ensuite, regardez votre zone Holo Power. Ajoutez 2 cartes parmi elles à votre Main. Mélangez la zone Holo Power.",
+        "es": "Si tu Oshi es \"IRyS\", pon las 2 cartas superiores de tu Mazo en la Zona Holo Power. Después, mira tu Zona Holo Power. Añade 2 cartas de ella a tu Mano. Baraja tu Zona Holo Power."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png"
+      ],
+      "name": "天使の加護、悪魔の気まぐれ",
+      "damage": 60,
+      "specialAttackImage": "icons/tokkou_50_purple.png",
+      "effect": {
+        "zh-TW": "可以選擇自己存檔區的吉祥物與粉絲合計2張，分配給自己的「IRyS」。",
+        "ja": "自分のアーカイブからマスコットとファンを合計２枚選択し、自分の「IRyS」に配ることができる。",
+        "en": "You may choose a total of 2 Mascots and Fans from your Archive and assign them to your \"IRyS\".\n",
+        "fr": "Vous pouvez choisir 2 Mascottes et Fans de votre Archive au total et les attribuer à votre \"IRyS\".",
+        "es": "Puedes seleccionar un total de 2 Mascotas y Fans de tu Archivo y asignarlos a tu \"IRyS\"."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-018",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-018_SR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-019_R.png",
@@ -75612,6 +76411,53 @@
     "extra": null,
     "id": "hBP10-019",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-019_R.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-019_SR.png",
+    "name": "轟はじめ",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "走れ、青春の稲妻！",
+      "effect": {
+        "zh-TW": "自己回合中，自己的中心成員交棒需要的無色吶喊卡數量-2。",
+        "ja": "自分のターン中、自分のセンターメンバーの交代に必要な無色エールカードの枚数を-2する。\n",
+        "en": "During your turn, your Center Member requires 2 less colorless Cheer cards to pass.",
+        "fr": "Pendant votre Tour, le nombre de cartes d'Encouragement incolores nécessaires pour le Centre de votre Membre -2.\n",
+        "es": "Durante tu turno, la cantidad de cartas Cheer incoloras necesarias para el relevo de tu Miembro Centro se reduce en 2."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_white.png",
+        "icons/arts_white.png",
+        "icons/arts_null.png"
+      ],
+      "name": "あふれる青春パワー",
+      "damage": 130,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "使用這個藝能擊倒對手的成員時，如果造成300點以上的傷害，將自己牌組上方的4張牌放到holo能量區。",
+        "ja": "このアーツで相手のホロメンを撃破した場合、３００点以上のダメージを与えたなら、自分のデッキの上から４枚をホロエネルギーエリアに置く。",
+        "en": "When this Arts is used to Knock Out an opponent's Member, if 300 or more damage was dealt, place the top 4 cards of your Deck into the Holo Energy Zone.\n",
+        "fr": "Lorsque vous utilisez cette Arts pour mettre K.O. un Membre adverse, si les dégâts infligés sont de 300 ou plus, placez 4 cartes du dessus de votre Deck dans la zone Holo Power.",
+        "es": "Cuando usas esta Arts para derrotar a un Miembro del oponente, si infliges 300 o más de daño, pon las 4 cartas superiores de tu Mazo en la Zona Holo Power."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-019",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-019_SR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-020_C.png",
@@ -75824,6 +76670,45 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-024_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-024_SR.png",
+    "name": "アユンダ・リス",
+    "type": "成員",
+    "tag": "#ID / #ID1期生 / #ケモミミ / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 150,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "可憐な旅人",
+      "effect": {
+        "zh-TW": "可以將這個成員的1張吶喊卡放到存檔區：查看自己牌組上方的4張牌。展示1張「アユンダ・リス」並加入手牌。其餘依照喜歡的順序放回牌組下方。",
+        "ja": "このホロメンのエールカードを１枚アーカイブに置く：自分のデッキの上から４枚のカードを見る。１枚「アユンダ・リス」を公開し手札に加える。残りは好きな順番でデッキの下に戻す。",
+        "en": "You may place 1 Cheer card of this Member into the Archive: Look at the top 4 cards of your Deck. Reveal 1 \"アユンダ・リス\" and add it to your Hand. Return the rest to the bottom of your Deck in any order.\n",
+        "fr": "Placez 1 carte d'encouragement de ce Membre dans l'Archive : Regardez les 4 cartes du dessus de votre Deck. Montrez 1 \"Ayunda Ris\" et ajoutez-la à votre Main. Replacez le reste sous votre Deck dans l'ordre de votre choix.",
+        "es": "Pon 1 carta Cheer de este Miembro en el Archivo: Mira las 4 cartas superiores de tu Mazo. Muestra 1 \"アユンダ・リス\" y añádela a tu Mano. Devuelve el resto al fondo de tu Mazo en el orden que prefieras."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_green.png",
+        "icons/arts_null.png"
+      ],
+      "name": "魔法の森まで一緒にどう？",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-024",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-024_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-025_U.png",
     "name": "アユンダ・リス",
     "type": "成員",
@@ -75919,6 +76804,106 @@
     "extra": null,
     "id": "hBP10-026",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-026_RR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-026_SR.png",
+    "name": "アユンダ・リス",
+    "type": "成員",
+    "tag": "#ID / #ID1期生 / #ケモミミ / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "The Rise of the NUT Warrior",
+      "effect": {
+        "zh-TW": "如果自己吶喊牌組的張數為0，這個成員的藝能傷害不會被減少。",
+        "ja": "自分のエールデッキの枚数が０枚なら、このホロメンのアーツダメージは減少されない。",
+        "en": "If the number of cards in your Cheer Deck is 0, Arts damage of this Member is not reduced.\n",
+        "fr": "Si le nombre de cartes dans votre Deck d'encouragement est de 0, les dégâts des Arts de ce Membre ne seront pas réduits.",
+        "es": "Si la cantidad de cartas en tu Mazo Cheer es 0, el daño de Arts de este Miembro no se reducirá."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_green.png",
+        "icons/arts_green.png",
+        "icons/arts_blue.png",
+        "icons/arts_blue.png",
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png"
+      ],
+      "name": "エールの導き",
+      "damage": 240,
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": {
+        "zh-TW": "[限定中心位置]將這個成員的所有吶喊卡放到存檔區。從自己的牌組抽2張牌，將自己牌組上方的2張牌放到holo能量區。將自己存檔區的2張吶喊卡發送給1位標示#ID1期生的成員。",
+        "ja": "[センター限定]このホロメンのエールカード全てをアーカイブに置く。自分のデッキからカードを２枚引き、自分のデッキの上から２枚をホロエネルギーエリアに置く。自分のアーカイブの２枚のエールカードを標示#ID1期生のホロメン１人に送る。",
+        "en": "[Center Position Only] Place all Cheer cards of this Member into the Archive. Draw 2 cards from your Deck, and place the top 2 cards of your Deck into the Holo Energy Zone. Send 2 Cheer cards from your Archive to 1 Member with the #ID1期生 marker.\n",
+        "fr": "[Position Centre uniquement] Placez toutes les cartes d'encouragement de ce Membre dans l'Archive. Piochez 2 cartes de votre Deck, et placez 2 cartes du dessus de votre Deck dans la zone Holo Power. Envoyez 2 cartes d'encouragement de votre Archive à 1 Membre marqué #ID1期生.",
+        "es": "[Solo Posición Centro] Pon todas las cartas Cheer de este Miembro en el Archivo. Roba 2 cartas de tu Mazo, pon las 2 cartas superiores de tu Mazo en la Zona Holo Power. Envía 2 cartas Cheer de tu Archivo a 1 Miembro con la marca #ID1期生."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-026",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-026_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-026_UR.png",
+    "name": "アユンダ・リス",
+    "type": "成員",
+    "tag": "#ID / #ID1期生 / #ケモミミ / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "The Rise of the NUT Warrior",
+      "effect": {
+        "zh-TW": "如果自己吶喊牌組的張數為0，這個成員的藝能傷害不會被減少。",
+        "ja": "自分のエールデッキの枚数が０枚なら、このホロメンのアーツダメージは減少されない。",
+        "en": "If the number of cards in your Cheer Deck is 0, Arts damage of this Member is not reduced.\n",
+        "fr": "Si le nombre de cartes dans votre Deck d'encouragement est de 0, les dégâts des Arts de ce Membre ne seront pas réduits.",
+        "es": "Si la cantidad de cartas en tu Mazo Cheer es 0, el daño de Arts de este Miembro no se reducirá."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_green.png",
+        "icons/arts_green.png",
+        "icons/arts_blue.png",
+        "icons/arts_blue.png",
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png"
+      ],
+      "name": "エールの導き",
+      "damage": 240,
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": {
+        "zh-TW": "[限定中心位置]將這個成員的所有吶喊卡放到存檔區。從自己的牌組抽2張牌，將自己牌組上方的2張牌放到holo能量區。將自己存檔區的2張吶喊卡發送給1位標示#ID1期生的成員。",
+        "ja": "[センター限定]このホロメンのエールカード全てをアーカイブに置く。自分のデッキからカードを２枚引き、自分のデッキの上から２枚をホロエネルギーエリアに置く。自分のアーカイブの２枚のエールカードを標示#ID1期生のホロメン１人に送る。",
+        "en": "[Center Position Only] Place all Cheer cards of this Member into the Archive. Draw 2 cards from your Deck, and place the top 2 cards of your Deck into the Holo Energy Zone. Send 2 Cheer cards from your Archive to 1 Member with the #ID1期生 marker.\n",
+        "fr": "[Position Centre uniquement] Placez toutes les cartes d'encouragement de ce Membre dans l'Archive. Piochez 2 cartes de votre Deck, et placez 2 cartes du dessus de votre Deck dans la zone Holo Power. Envoyez 2 cartes d'encouragement de votre Archive à 1 Membre marqué #ID1期生.",
+        "es": "[Solo Posición Centro] Pon todas las cartas Cheer de este Miembro en el Archivo. Roba 2 cartas de tu Mazo, pon las 2 cartas superiores de tu Mazo en la Zona Holo Power. Envía 2 cartas Cheer de tu Archivo a 1 Miembro con la marca #ID1期生."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-026",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-026_UR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-027_U.png",
@@ -76056,6 +77041,51 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-029_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-029_SR.png",
+    "name": "姫森ルーナ",
+    "type": "成員",
+    "tag": "#JP / #4期生 / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 160,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "姫を守る騎士たち",
+      "effect": {
+        "zh-TW": "可以將自己舞台上的1張「ルーナイト」放到存檔區：從自己的牌組展示1張卡名包含「パソコン」的物品並加入手牌。將牌組重新洗牌。",
+        "ja": "自分のステージ上の「ルーナイト」を１枚アーカイブに置く：カード名に「パソコン」を含むアイテムを１枚デッキから公開し手札に加える。デッキをシャッフルする。",
+        "en": "You may place 1 \"ルーナイト\" from your Stage into the Archive: Reveal 1 Item card from your Deck that includes \"パソコン\" in its name and add it to your Hand. Reshuffle your Deck.\n",
+        "fr": "Placez 1 \"Luna Knight\" de votre Scène dans l'Archive : Montrez 1 Objet dont le nom contient \"パソコン\" de votre Deck et ajoutez-le à votre Main. Mélangez votre Deck.",
+        "es": "Pon 1 \"ルーナイト\" de tu Escenario en el Archivo: Muestra 1 carta de Objeto que contenga \"パソコン\" en su nombre de tu Mazo y añádela a tu Mano. Baraja tu Mazo."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_green.png",
+        "icons/arts_null.png"
+      ],
+      "name": "うむ、くるしゅうないぞ！",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "如果自己的成員帶有粉絲，將自己吶喊牌組上方的1張牌發送給自己的成員。",
+        "ja": "自分のメンバーにファンがいる場合、自分のエールデッキの上から1枚を自分のメンバーに送る。\n",
+        "en": "If your Member has a Fan, send 1 card from the top of your Cheer Deck to your Member.",
+        "fr": "Si votre Membre a des Fans, envoyez 1 carte du dessus de votre Deck d'encouragement à votre Membre.\n",
+        "es": "Si tu Miembro tiene Fans, envía 1 carta de la parte superior de tu Mazo Cheer a tu Miembro."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-029",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-029_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-030_RR.png",
     "name": "姫森ルーナ",
     "type": "成員",
@@ -76102,6 +77132,98 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-030_RR.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-030_SR.png",
+    "name": "姫森ルーナ",
+    "type": "成員",
+    "tag": "#JP / #4期生 / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "ルーナイトに捧ぐ演奏",
+      "effect": {
+        "zh-TW": "如果自己的主推為「姫森ルーナ」，可以選擇自己存檔區的1~2張「ルーナイト」，分配給自己的「姫森ルーナ」。",
+        "ja": "自分の推しが「姫森ルーナ」なら、自分のアーカイブから「ルーナイト」を１～２枚選択し、自分の「姫森ルーナ」に配ることができる。",
+        "en": "If your Oshi is \"姫森ルーナ\", you may choose 1-2 \"ルーナイト\" from your Archive and assign them to your \"姫森ルーナ\".\n",
+        "fr": "Si votre Oshi est \"Himemori Luna\", vous pouvez choisir 1 à 2 \"Luna Knight\" de votre Archive et les attribuer à votre \"Himemori Luna\".",
+        "es": "Si tu Oshi es \"姫森ルーナ\", puedes seleccionar 1~2 \"ルーナイト\" de tu Archivo y asignarlos a tu \"姫森ルーナ\"."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_green.png",
+        "icons/arts_null.png"
+      ],
+      "name": "姫は強きパソコンを所望する",
+      "damage": "100+",
+      "specialAttackImage": "icons/tokkou_50_yellow.png",
+      "effect": {
+        "zh-TW": "可以將自己手牌1~2張卡名包含「パソコン」的物品放到存檔區：每將1張物品放到存檔區，這個藝能傷害+50。",
+        "ja": "自分の手札からカード名に「パソコン」を含むアイテムを１～２枚アーカイブに置く：アイテムを１枚アーカイブに置くごとに、このアーツダメージ＋５０。",
+        "en": "You may place 1-2 Item cards from your Hand that include \"パソコン\" in their name into the Archive: For each Item card placed into the Archive, this Arts damage +50.\n",
+        "fr": "Placez 1 à 2 Objets de votre Main dont le nom contient \"パソコン\" dans l'Archive : Pour chaque Objet placé dans l'Archive, les dégâts de cette Arts +50.",
+        "es": "Pon 1~2 cartas de Objeto que contengan \"パソコン\" en su nombre de tu Mano en el Archivo: Por cada Objeto puesto en el Archivo, el daño de esta Arts +50."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-030",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-030_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-030_UR.png",
+    "name": "姫森ルーナ",
+    "type": "成員",
+    "tag": "#JP / #4期生 / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "ルーナイトに捧ぐ演奏",
+      "effect": {
+        "zh-TW": "如果自己的主推為「姫森ルーナ」，可以選擇自己存檔區的1~2張「ルーナイト」，分配給自己的「姫森ルーナ」。",
+        "ja": "自分の推しが「姫森ルーナ」なら、自分のアーカイブから「ルーナイト」を１～２枚選択し、自分の「姫森ルーナ」に配ることができる。",
+        "en": "If your Oshi is \"姫森ルーナ\", you may choose 1-2 \"ルーナイト\" from your Archive and assign them to your \"姫森ルーナ\".\n",
+        "fr": "Si votre Oshi est \"Himemori Luna\", vous pouvez choisir 1 à 2 \"Luna Knight\" de votre Archive et les attribuer à votre \"Himemori Luna\".",
+        "es": "Si tu Oshi es \"姫森ルーナ\", puedes seleccionar 1~2 \"ルーナイト\" de tu Archivo y asignarlos a tu \"姫森ルーナ\"."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_green.png",
+        "icons/arts_null.png"
+      ],
+      "name": "姫は強きパソコンを所望する",
+      "damage": "100+",
+      "specialAttackImage": "icons/tokkou_50_yellow.png",
+      "effect": {
+        "zh-TW": "可以將自己手牌1~2張卡名包含「パソコン」的物品放到存檔區：每將1張物品放到存檔區，這個藝能傷害+50。",
+        "ja": "自分の手札からカード名に「パソコン」を含むアイテムを１～２枚アーカイブに置く：アイテムを１枚アーカイブに置くごとに、このアーツダメージ＋５０。",
+        "en": "You may place 1-2 Item cards from your Hand that include \"パソコン\" in their name into the Archive: For each Item card placed into the Archive, this Arts damage +50.\n",
+        "fr": "Placez 1 à 2 Objets de votre Main dont le nom contient \"パソコン\" dans l'Archive : Pour chaque Objet placé dans l'Archive, les dégâts de cette Arts +50.",
+        "es": "Pon 1~2 cartas de Objeto que contengan \"パソコン\" en su nombre de tu Mano en el Archivo: Por cada Objeto puesto en el Archivo, el daño de esta Arts +50."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-030",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-030_UR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-031_R.png",
     "name": "セシリア・イマーグリーン",
     "type": "成員",
@@ -76140,6 +77262,46 @@
     "extra": null,
     "id": "hBP10-031",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-031_R.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-031_SR.png",
+    "name": "セシリア・イマーグリーン",
+    "type": "成員",
+    "tag": "#EN / #Justice / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 150,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "微睡みのトラウム",
+      "effect": {
+        "zh-TW": "如果自己的主推為「セシリア・イマーグリーン」，將這個成員改為休息狀態，查看自己牌組上方的2張牌。將其中的1張牌加入手牌。其餘放回牌組下方。",
+        "ja": "自分の推しが「セシリア・イマーグリーン」なら、このホロメンをレスト状態にし、自分のデッキの上から２枚のカードを見る。そのうち１枚を手札に加える。残りはデッキの下に戻す。",
+        "en": "If your Oshi is \"セシリア・イマーグリーン\", change this Member to Resting state, and look at the top 2 cards of your Deck. Add 1 of them to your Hand. Return the rest to the bottom of your Deck.\n",
+        "fr": "Si votre Oshi est \"Cecilia Imbergreen\", mettez ce Membre en état de repos, regardez les 2 cartes du dessus de votre Deck. Ajoutez 1 carte parmi elles à votre Main. Replacez le reste sous votre Deck.",
+        "es": "Si tu Oshi es \"セシリア・イマーグリーン\", pon este Miembro en estado de descanso, mira las 2 cartas superiores de tu Mazo. Añade 1 de ellas a tu Mano. Devuelve el resto al fondo de tu Mazo."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_green.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "古き時代より目覚めし者",
+      "damage": 90,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-031",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-031_SR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-032_R.png",
@@ -76192,6 +77354,58 @@
     },
     "id": "hBP10-032",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-032_R.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-032_SR.png",
+    "name": "輪堂千速",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "hp": 240,
+    "bloom": "1st Buzz",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "FLOW GLOWとしての本懐",
+      "effect": {
+        "zh-TW": "選擇這個回合放到舞台上的1位標示#FLOW GLOW的Debut成員。如果自己標示#FLOW GLOW的成員在上個對手回合中被擊倒，可以使用自己手牌的成員將剛才選擇的成員進行綻放。",
+        "ja": "このターンにステージに出た、#FLOW GLOWのDebutメンバーを１人選ぶ。選んだメンバーが、前の相手のターンにダウンしていた場合、自分の手札のメンバーを使い、選んだメンバーをブルームさせることができる。",
+        "en": "Choose 1 Debut Member with the marker #FLOW GLOW that was placed on the Stage this turn. If a Member with the marker #FLOW GLOW was Downed during your opponent's last turn, you may Bloom the Member you just chose by using a Member from your Hand.",
+        "fr": "Sélectionnez 1 Membre Debut portant le marqueur #FLOW GLOW sur votre Scène qui a été placé ce tour. Si un Membre portant le marqueur #FLOW GLOW a été mis K.O. durant le tour précédent de votre adversaire, vous pouvez effectuer un Bloom sur le Membre que vous venez de sélectionner en utilisant un Membre de votre Main.\n",
+        "es": "Selecciona 1 Holomen / Miembro Debut con la marca #FLOW GLOW en tu Escenario que fue puesto en el Escenario durante este turno. Si un Holomen / Miembro con la marca #FLOW GLOW fue K.O. en el turno anterior de tu oponente, puedes hacer Bloom al Holomen / Miembro que seleccionaste hace un momento usando un Holomen / Miembro de tu Mano.\n"
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_green.png",
+        "icons/arts_green.png"
+      ],
+      "name": "みんな、飛ばしていくよ！",
+      "damage": 60,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "將自己吶喊牌組上方的1張牌發送給這個回合綻放過且標示#FLOW GLOW的成員。",
+        "ja": "自分のエールデッキの上から1枚を、このターンにブルームした「#FLOW GLOW」のメンバーに送る。\n",
+        "en": "Send 1 card from the top of your Cheer Deck to a Member that Bloomed this turn and is marked #FLOW GLOW.",
+        "fr": "Envoyez 1 carte du dessus de votre Deck d'encouragement au Membre qui a fait Bloom pendant ce Tour et qui est marqué #FLOW GLOW.\n",
+        "es": "Envía 1 carta de la parte superior de tu Mazo Cheer al Miembro que hizo Bloom este turno y tiene la etiqueta #FLOW GLOW."
+      }
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員被擊倒時，自己的生命值-2",
+      "ja": "このメンバーがダウンした時、自分のライフ-2。\n",
+      "en": "When this Member is defeated, your Life -2.",
+      "fr": "Lorsque ce membre est K.O., vos Points de vie -2.",
+      "es": "Cuando este Miembro es K.O., la Vida de tu oponente -2."
+    },
+    "id": "hBP10-032",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-032_SR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-033_C.png",
@@ -76405,6 +77619,58 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-037_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-037_SR.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 230,
+    "bloom": "1st Buzz",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "備えは万全",
+      "effect": {
+        "zh-TW": "[限定舞台後方]如果自己舞台上的「アキ・ローゼンタール」有3位以上，對手的表演階段中，自己的生命值不會受到對手的效果影響而減少。",
+        "ja": "[バックステージ限定]自分のステージ上の「アキ・ローゼンタール」が３人以上いるなら、相手のパフォーマンスフェイズ中、自分のライフは相手の効果で減少しない。",
+        "en": "[Back Stage Only] If you have 3 or more \"アキ・ローゼンタール\" on your Stage, during your opponent's Performance Phase, your Life will not be reduced by your opponent's effects.\n",
+        "fr": "[Position Arrière uniquement] Si vous avez 3 \"Aki Rosenthal\" ou plus sur votre Scène, durant la phase de performance de votre adversaire, vos Points de vie ne seront pas réduits par les effets de votre adversaire.",
+        "es": "[Solo Posición Retaguardia] Si tienes 3 o más \"アキ・ローゼンタール\" en tu Escenario, durante la Fase de Actuación del oponente, tu Vida no disminuirá por efectos del oponente."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_red.png",
+        "icons/arts_red.png"
+      ],
+      "name": "全ロス回避",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "將自己存檔區的1張「アキ・ローゼンタール」返回手牌。",
+        "ja": "自分のアーカイブから「アキ・ローゼンタール」を1枚手札に戻す。\n",
+        "en": "Return 1 \"アキ・ローゼンタール\" from your Archive to your Hand.",
+        "fr": "Renvoyez 1 \"アキ・ローゼンタール\" de votre Archive à votre Main.\n",
+        "es": "Devuelve 1 \"アキ・ローゼンタール\" de tu Archivo a tu Mano."
+      }
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員被擊倒時，自己的生命值-2",
+      "ja": "このメンバーがダウンした時、自分のライフ-2。\n",
+      "en": "When this Member is defeated, your Life -2.",
+      "fr": "Lorsque ce membre est K.O., vos Points de vie -2.",
+      "es": "Cuando este Miembro es K.O., la Vida de tu oponente -2."
+    },
+    "id": "hBP10-037",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-037_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-038_U.png",
     "name": "アキ・ローゼンタール",
     "type": "成員",
@@ -76499,6 +77765,102 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-039_RR.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-039_SR.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "テイムの名手",
+      "effect": {
+        "zh-TW": "這個成員不會受到Buzz成員的藝能傷害。",
+        "ja": "このメンバーはBuzzメンバーのアーツのダメージを受けない。\n",
+        "en": "This Member takes no damage from Buzz Members' Arts.",
+        "fr": "Ce Membre ne subit pas les dégâts d'Arts des Membres Buzz.\n",
+        "es": "Este Miembro no recibe daño de Arts de Miembros Buzz."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_red.png",
+        "icons/arts_red.png",
+        "icons/arts_null.png"
+      ],
+      "name": "恐竜ちゃんたち、やっちゃって！",
+      "damage": 170,
+      "specialAttackImage": "icons/tokkou_50_green.png",
+      "effect": {
+        "zh-TW": "[限定中心位置]如果這個成員帶有「ティラノサウルス」，給予對手的中心成員與聯動成員50點特殊傷害。",
+        "ja": "[センター限定]このホロメンが「ティラノサウルス」を持っているなら、相手のセンターホロメンとコラボホロメンに５０点特殊ダメージを与える。",
+        "en": "[Center Position Only] If this Member has \"ティラノサウルス\", deal 50 Special damage to your opponent's Center Member and Collab Member.\n",
+        "fr": "[Position Centre uniquement] Si ce Membre porte \"Tyrannosaurus\", infligez 50 dégâts spéciaux au Membre Centre et Membre Collab de votre adversaire.",
+        "es": "[Solo Posición Centro] Si este Miembro lleva \"ティラノサウルス\", inflige 50 de daño especial al Miembro Centro y Miembro Collab del oponente."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-039",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-039_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-039_UR.png",
+    "name": "アキ・ローゼンタール",
+    "type": "成員",
+    "tag": "#JP / #1期生 / #ハーフエルフ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "テイムの名手",
+      "effect": {
+        "zh-TW": "這個成員不會受到Buzz成員的藝能傷害。",
+        "ja": "このメンバーはBuzzメンバーのアーツのダメージを受けない。\n",
+        "en": "This Member takes no damage from Buzz Members' Arts.",
+        "fr": "Ce Membre ne subit pas les dégâts d'Arts des Membres Buzz.\n",
+        "es": "Este Miembro no recibe daño de Arts de Miembros Buzz."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_red.png",
+        "icons/arts_red.png",
+        "icons/arts_null.png"
+      ],
+      "name": "恐竜ちゃんたち、やっちゃって！",
+      "damage": 170,
+      "specialAttackImage": "icons/tokkou_50_green.png",
+      "effect": {
+        "zh-TW": "[限定中心位置]如果這個成員帶有「ティラノサウルス」，給予對手的中心成員與聯動成員50點特殊傷害。",
+        "ja": "[センター限定]このホロメンが「ティラノサウルス」を持っているなら、相手のセンターホロメンとコラボホロメンに５０点特殊ダメージを与える。",
+        "en": "[Center Position Only] If this Member has \"ティラノサウルス\", deal 50 Special damage to your opponent's Center Member and Collab Member.\n",
+        "fr": "[Position Centre uniquement] Si ce Membre porte \"Tyrannosaurus\", infligez 50 dégâts spéciaux au Membre Centre et Membre Collab de votre adversaire.",
+        "es": "[Solo Posición Centro] Si este Miembro lleva \"ティラノサウルス\", inflige 50 de daño especial al Miembro Centro y Miembro Collab del oponente."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-039",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-039_UR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-040_R.png",
     "name": "さくらみこ",
     "type": "成員",
@@ -76533,6 +77895,42 @@
     "extra": null,
     "id": "hBP10-040",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-040_R.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-040_SR.png",
+    "name": "さくらみこ",
+    "type": "成員",
+    "tag": "#JP / #0期生 / #ベイビー",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 180,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_red.png",
+        "icons/arts_null.png"
+      ],
+      "name": "これがみことみんなの絆にぇ！",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "從自己的牌組展示「金時」、「マグチ」、「みこだにぇー」與「35P」合計2張並加入手牌。將牌組重新洗牌。",
+        "ja": "自分のデッキから「金時」、「マグチ」、「みこだにぇー」、「35P」を合計2枚公開し手札に加える。デッキをシャッフルする。\n",
+        "en": "Reveal 2 cards from \"金時\", \"マグチ\", \"みこだにぇー\", and \"35P\" combined from your Deck and add them to your Hand. Shuffle your Deck.",
+        "fr": "Montrez 2 cartes parmi \"金時\", \"マグチ\", \"みこだにぇー\" et \"35P\" de votre Deck et ajoutez-les à votre Main. Mélangez votre Deck.\n",
+        "es": "Muestra 2 cartas en total de \"金時\", \"マグチ\", \"みこだにぇー\" y \"35P\" de tu Mazo y añádelas a tu Mano. Baraja tu Mazo."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-040",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-040_SR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-041_U.png",
@@ -76619,6 +78017,52 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-042_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-042_SR.png",
+    "name": "モココ・アビスガード",
+    "type": "成員",
+    "tag": "#EN / #Advent / #ケモミミ",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "モココたちはいつも一緒！",
+      "effect": {
+        "zh-TW": "將自己存檔區1~2張與自己的主推相同卡名且標示#Advent的成員返回手牌。",
+        "ja": "自分のアーカイブから「#Advent」のメンバーを1～2枚、自分の推しと同じカード名で手札に戻す。\n",
+        "en": "Return 1 to 2 Members marked #Advent from your Archive to your Hand, with the same name as your Oshi Member.",
+        "fr": "Renvoyez 1 à 2 Membres de votre Archive dont le nom de carte est identique à celui de votre Oshi et qui sont marqués #Advent à votre Main.\n",
+        "es": "Devuelve 1-2 Miembros de tu Archivo con el mismo nombre que tu Oshi y la etiqueta #Advent a tu Mano."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "シンクロドロー",
+      "damage": 120,
+      "specialAttackImage": "icons/tokkou_50_green.png",
+      "effect": {
+        "zh-TW": "如果自己的中心成員與自己的主推相同卡名，從自己的牌組抽1張牌。",
+        "ja": "自分のセンターホロメンと自分の推しが同じカード名なら、自分のデッキからカードを１枚引く。",
+        "en": "If your Center Member has the same name as your Oshi, draw 1 card from your Deck.\n",
+        "fr": "Si votre Membre Centre porte le même nom que votre Oshi, piochez 1 carte de votre Deck.",
+        "es": "Si tu Miembro Centro tiene el mismo nombre que tu Oshi, roba 1 carta de tu Mazo."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-042",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-042_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-043_C.png",
     "name": "百灯キョーコ",
     "type": "成員",
@@ -76696,6 +78140,45 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-044_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-044_SR.png",
+    "name": "百灯キョーコ",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 180,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "休憩もそろそろ終わりかな",
+      "effect": {
+        "zh-TW": "[限定中心位置][每個回合一次]這個成員受到了藝能傷害時，可以將自己吶喊牌組上方的1張牌發送給自己標示#アソビ★まわり隊！的後台成員。",
+        "ja": "[センター限定][各ターン１回]このホロメンがエールダメージを受けたなら、自分のエールデッキの上から１枚を自分の標示#アソビ★まわり隊！のバックホロメンに送ることができる。",
+        "en": "[Center Position Only][Once per turn] When this Member takes Cheer damage, you may send the top card of your Cheer Deck to your Back Member with the #アソビ★まわり隊！ marker.\n",
+        "fr": "[Position Centre uniquement] [Chaque tour, une fois] Lorsque ce Membre subit des dégâts d'encouragement, vous pouvez envoyer 1 carte du dessus de votre Deck d'encouragement à votre Membre Arrière marqué #アソビ★まわり隊！.",
+        "es": "[Solo Posición Centro][Cada turno una vez] Cuando este Miembro recibe daño de Arts, puedes enviar la carta superior de tu Mazo Cheer a tu Miembro de Retaguardia con la marca #アソビ★まわり隊！."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_red.png",
+        "icons/arts_null.png"
+      ],
+      "name": "情熱チャージ完了",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-044",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-044_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-045_RR.png",
     "name": "百灯キョーコ",
     "type": "成員",
@@ -76742,6 +78225,102 @@
     "extra": null,
     "id": "hBP10-045",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-045_RR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-045_SR.png",
+    "name": "百灯キョーコ",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "お困りごとは解決あるのみ",
+      "effect": {
+        "zh-TW": "如果自己的主推為「百灯キョーコ」，可以將自己存檔區的1~2張吶喊卡發送給這個成員。",
+        "ja": "自分の推しが「百灯キョーコ」なら、自分のアーカイブから１～２枚のエールカードをこのホロメンに送ることができる。",
+        "en": "If your Oshi is \"百灯キョーコ\", you may send 1-2 Cheer cards from your Archive to this Member.\n",
+        "fr": "Si votre Oshi est \"Hyakutou Kyoko\", vous pouvez envoyer 1 à 2 cartes d'encouragement de votre Archive à ce Membre.",
+        "es": "Si tu Oshi es \"百灯キョーコ\", puedes enviar 1~2 cartas Cheer de tu Archivo a este Miembro."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_red.png",
+        "icons/arts_red.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "ほとばしる情熱",
+      "damage": 150,
+      "specialAttackImage": "icons/tokkou_50_purple.png",
+      "effect": {
+        "zh-TW": "從自己的牌組抽牌，直到手牌張數與自己舞台上的吶喊卡張數相同。",
+        "ja": "自分のデッキから、手札の枚数が自分のステージのエールカードの枚数と同じになるまでカードを引く。\n",
+        "en": "Draw cards from your Deck until the number of cards in your Hand is equal to the number of Cheer cards on your Stage.",
+        "fr": "Piochez des cartes de votre Deck jusqu'à ce que le nombre de cartes en Main soit égal au nombre de cartes d'Encouragement sur votre Scène.\n",
+        "es": "Roba cartas de tu Mazo hasta que la cantidad de cartas en tu Mano sea igual a la cantidad de cartas Cheer en tu Escenario."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-045",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-045_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-045_UR.png",
+    "name": "百灯キョーコ",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "お困りごとは解決あるのみ",
+      "effect": {
+        "zh-TW": "如果自己的主推為「百灯キョーコ」，可以將自己存檔區的1~2張吶喊卡發送給這個成員。",
+        "ja": "自分の推しが「百灯キョーコ」なら、自分のアーカイブから１～２枚のエールカードをこのホロメンに送ることができる。",
+        "en": "If your Oshi is \"百灯キョーコ\", you may send 1-2 Cheer cards from your Archive to this Member.\n",
+        "fr": "Si votre Oshi est \"Hyakutou Kyoko\", vous pouvez envoyer 1 à 2 cartes d'encouragement de votre Archive à ce Membre.",
+        "es": "Si tu Oshi es \"百灯キョーコ\", puedes enviar 1~2 cartas Cheer de tu Archivo a este Miembro."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_red.png",
+        "icons/arts_red.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "ほとばしる情熱",
+      "damage": 150,
+      "specialAttackImage": "icons/tokkou_50_purple.png",
+      "effect": {
+        "zh-TW": "從自己的牌組抽牌，直到手牌張數與自己舞台上的吶喊卡張數相同。",
+        "ja": "自分のデッキから、手札の枚数が自分のステージのエールカードの枚数と同じになるまでカードを引く。\n",
+        "en": "Draw cards from your Deck until the number of cards in your Hand is equal to the number of Cheer cards on your Stage.",
+        "fr": "Piochez des cartes de votre Deck jusqu'à ce que le nombre de cartes en Main soit égal au nombre de cartes d'Encouragement sur votre Scène.\n",
+        "es": "Roba cartas de tu Mazo hasta que la cantidad de cartas en tu Mano sea igual a la cantidad de cartas Cheer en tu Escenario."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-045",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-045_UR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-046_C.png",
@@ -76944,6 +78523,44 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-050_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-050_SR.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 130,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "湧き出る知識",
+      "effect": {
+        "zh-TW": "如果自己的holo能量有5張以上，從自己的牌組抽2張牌，將1張手牌放到holo能量區。「湧き出る知識」每個回合只能使用一次。",
+        "ja": "自分のホロエネルギーが５枚以上なら、自分のデッキからカードを２枚引き、手札を１枚ホロエネルギーエリアに置く。「湧き出る知識」は各ターン１回のみ使用できる。",
+        "en": "If you have 5 or more Holo Energy, draw 2 cards from your Deck, and place 1 card from your Hand into the Holo Energy Zone. \"湧き出る知識\" can only be used once per turn.\n",
+        "fr": "Si vous avez 5 Holo Power ou plus, piochez 2 cartes de votre Deck, et placez 1 carte de votre Main dans la zone Holo Power. \"湧き出る知識\" ne peut être utilisé qu'une fois par tour.",
+        "es": "Si tienes 5 o más Holo Power, roba 2 cartas de tu Mazo, pon 1 carta de tu Mano en la Zona Holo Power. \"湧き出る知識\" solo puede usarse una vez por turno."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_blue.png"
+      ],
+      "name": "まだまだ語り足りません",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-050",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-050_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-051_U.png",
     "name": "儒烏風亭らでん",
     "type": "成員",
@@ -77038,6 +78655,102 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-052_RR.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-052_SR.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 220,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "風情に誘われて",
+      "effect": {
+        "zh-TW": "自己回合中，這個成員從holo能量區被放到存檔區時，將這個成員加入手牌。",
+        "ja": "自分のターン中、このメンバーがホロパワーエリアからアーカイブに置かれた時、このメンバーを手札に加える。\n",
+        "en": "When this Member is moved from the Holo Energy Zone to the Archive during your turn, add this Member to your Hand.",
+        "fr": "Pendant votre Tour, lorsque ce Membre est envoyé de la zone Holo Power à l'Archive, ajoutez ce Membre à votre Main.\n",
+        "es": "Cuando este Miembro es enviado de tu Zona Holo Power a tu Archivo durante tu turno, añade este Miembro a tu Mano."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_blue.png",
+        "icons/arts_blue.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "マジ雅じゃんそれ～！",
+      "damage": 120,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "如果自己的主推為「儒烏風亭らでん」，可以將自己的3張holo能量放到存檔區：如果自己的存檔區有5張以上標示#文化的支援卡，給予對手Debut以外的2位成員100點特殊傷害。",
+        "ja": "自分の推しが「儒烏風亭らでん」なら、自分のホロエネルギーを３枚アーカイブに置く：自分のアーカイブに標示#文化のサポートカードが５枚以上あるなら、相手のDebut以外のホロメン２人に１００点特殊ダメージを与える。",
+        "en": "If your Oshi is \"儒烏風亭らでん\", you may place 3 Holo Energy from your own into the Archive: If you have 5 or more Support cards with the #文化 marker in your Archive, deal 100 Special damage to 2 of your opponent's Members other than Debut Members.\n",
+        "fr": "Si votre Oshi est \"Uruu Futei Raden\", placez 3 Holo Power de votre côté dans l'Archive : Si vous avez 5 cartes Support marquées #文化 ou plus dans votre Archive, infligez 100 dégâts spéciaux à 2 Membres de votre adversaire autres que Debut.",
+        "es": "Si tu Oshi es \"儒烏風亭らでん\", puedes poner 3 Holo Power de tu posesión en el Archivo: Si tienes 5 o más cartas de Soporte con la marca #文化 en tu Archivo, inflige 100 de daño especial a 2 Miembros del oponente que no sean Debut."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-052",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-052_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-052_UR.png",
+    "name": "儒烏風亭らでん",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 220,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "風情に誘われて",
+      "effect": {
+        "zh-TW": "自己回合中，這個成員從holo能量區被放到存檔區時，將這個成員加入手牌。",
+        "ja": "自分のターン中、このメンバーがホロパワーエリアからアーカイブに置かれた時、このメンバーを手札に加える。\n",
+        "en": "When this Member is moved from the Holo Energy Zone to the Archive during your turn, add this Member to your Hand.",
+        "fr": "Pendant votre Tour, lorsque ce Membre est envoyé de la zone Holo Power à l'Archive, ajoutez ce Membre à votre Main.\n",
+        "es": "Cuando este Miembro es enviado de tu Zona Holo Power a tu Archivo durante tu turno, añade este Miembro a tu Mano."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_blue.png",
+        "icons/arts_blue.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "マジ雅じゃんそれ～！",
+      "damage": 120,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "如果自己的主推為「儒烏風亭らでん」，可以將自己的3張holo能量放到存檔區：如果自己的存檔區有5張以上標示#文化的支援卡，給予對手Debut以外的2位成員100點特殊傷害。",
+        "ja": "自分の推しが「儒烏風亭らでん」なら、自分のホロエネルギーを３枚アーカイブに置く：自分のアーカイブに標示#文化のサポートカードが５枚以上あるなら、相手のDebut以外のホロメン２人に１００点特殊ダメージを与える。",
+        "en": "If your Oshi is \"儒烏風亭らでん\", you may place 3 Holo Energy from your own into the Archive: If you have 5 or more Support cards with the #文化 marker in your Archive, deal 100 Special damage to 2 of your opponent's Members other than Debut Members.\n",
+        "fr": "Si votre Oshi est \"Uruu Futei Raden\", placez 3 Holo Power de votre côté dans l'Archive : Si vous avez 5 cartes Support marquées #文化 ou plus dans votre Archive, infligez 100 dégâts spéciaux à 2 Membres de votre adversaire autres que Debut.",
+        "es": "Si tu Oshi es \"儒烏風亭らでん\", puedes poner 3 Holo Power de tu posesión en el Archivo: Si tienes 5 o más cartas de Soporte con la marca #文化 en tu Archivo, inflige 100 de daño especial a 2 Miembros del oponente que no sean Debut."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-052",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-052_UR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-053_U.png",
     "name": "常闇トワ",
     "type": "成員",
@@ -77127,6 +78840,51 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-054_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-054_SR.png",
+    "name": "シオリ・ノヴェラ",
+    "type": "成員",
+    "tag": "#EN / #Advent",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 170,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "魅力的な収集物",
+      "effect": {
+        "zh-TW": "可以將自己手牌的2張支援卡放到存檔區：從自己的牌組展示1張「シオリ・ノヴェラ」並加入手牌。將牌組重新洗牌。",
+        "ja": "自分の手札から２枚のサポートカードをアーカイブに置く：１枚「シオリ・ノヴェラ」をデッキから公開し手札に加える。デッキをシャッフルする。",
+        "en": "You may place 2 Support cards from your Hand into the Archive: Reveal 1 \"シオリ・ノヴェラ\" from your Deck and add it to your Hand. Reshuffle your Deck.\n",
+        "fr": "Placez 2 cartes Support de votre Main dans l'Archive : Montrez 1 \"Shiori Novella\" de votre Deck et ajoutez-la à votre Main. Mélangez votre Deck.",
+        "es": "Pon 2 cartas de Soporte de tu Mano en el Archivo: Muestra 1 \"シオリ・ノヴェラ\" de tu Mazo y añádela a tu Mano. Baraja tu Mazo."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_blue.png",
+        "icons/arts_blue.png"
+      ],
+      "name": "コレクションの対価",
+      "damage": "40+",
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "如果自己存檔區的支援卡有4張以上，這個藝能傷害+40。",
+        "ja": "自分のアーカイブのサポートカードが４枚以上なら、このアーツダメージ＋４０。",
+        "en": "If there are 4 or more Support cards in your Archive, this Arts damage +40.\n",
+        "fr": "Si vous avez 4 cartes Support ou plus dans votre Archive, les dégâts de cette Arts +40.",
+        "es": "Si tienes 4 o más cartas de Soporte en tu Archivo, el daño de esta Arts +40."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-054",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-054_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-055_R.png",
     "name": "フワワ・アビスガード",
     "type": "成員",
@@ -77171,6 +78929,52 @@
     "extra": null,
     "id": "hBP10-055",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-055_R.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-055_SR.png",
+    "name": "フワワ・アビスガード",
+    "type": "成員",
+    "tag": "#EN / #Advent / #ケモミミ",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "フワワたちはいつも仲良し！",
+      "effect": {
+        "zh-TW": "可以將自己存檔區的1~2張吶喊卡發送給1位與自己的主推相同卡名且標示#Advent的成員。",
+        "ja": "自分のアーカイブから１～２枚のエールカードを標示#Adventの、自分の推しと同じカード名のホロメン１人に送る。",
+        "en": "You may send 1-2 Cheer cards from your Archive to 1 Member with the same name as your Oshi and the #Advent marker.\n",
+        "fr": "Envoyez 1 à 2 cartes d'encouragement de votre Archive à 1 Membre marqué #Advent portant le même nom que votre Oshi.",
+        "es": "Envía 1~2 cartas Cheer de tu Archivo a 1 Miembro con la marca #Advent y el mismo nombre que tu Oshi."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "シンクロアタック",
+      "damage": 100,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "如果自己的中心成員與自己的主推相同卡名，給予對手的1位成員30點特殊傷害。",
+        "ja": "自分のセンターホロメンと自分の推しが同じカード名なら、相手のホロメン１人に３０点特殊ダメージを与える。",
+        "en": "If your Center Member has the same name as your Oshi, deal 30 Special damage to 1 of your opponent's Members.\n",
+        "fr": "Si votre Membre Centre porte le même nom que votre Oshi, infligez 30 dégâts spéciaux à 1 Membre de votre adversaire.",
+        "es": "Si tu Miembro Centro tiene el mismo nombre que tu Oshi, inflige 30 de daño especial a 1 Miembro del oponente."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-055",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-055_SR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-056_C.png",
@@ -77263,6 +79067,58 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-057_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-057_SR.png",
+    "name": "水宮枢",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 240,
+    "bloom": "1st Buzz",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "重き愛を背負え！",
+      "effect": {
+        "zh-TW": "[限定中心位置]如果對手的中心成員交棒需要的無色吶喊卡數量為3以上，對手的中心成員藝能需要的無色吶喊卡數量+1。",
+        "ja": "[センター限定]相手のセンターホロメンのバトンに必要な無色エールカードの枚数が３枚以上なら、相手のセンターホロメンのアーツに必要な無色エールカードの枚数＋１。",
+        "en": "[Center Position Only] If the number of colorless Cheer cards required for your opponent's Center Member's handover is 3 or more, the number of colorless Cheer cards required for your opponent's Center Member's Arts +1.\n",
+        "fr": "[Position Centre uniquement] Si le nombre de cartes d'encouragement incolores nécessaires pour le relais du Membre Centre de votre adversaire est de 3 ou plus, le nombre de cartes d'encouragement incolores nécessaires pour les Arts du Membre Centre de votre adversaire +1.",
+        "es": "[Solo Posición Centro] Si la cantidad de cartas Cheer incoloras necesarias para el relevo del Miembro Centro del oponente es 3 o más, la cantidad de cartas Cheer incoloras necesarias para las Arts del Miembro Centro del oponente +1."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_blue.png",
+        "icons/arts_blue.png"
+      ],
+      "name": "SNSに載せるからみんな集合！",
+      "damage": 40,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "查看自己牌組上方的3張牌。展示1張標示#FLOW GLOW的成員並加入手牌。其餘依照喜歡的順序放回牌組下方。",
+        "ja": "自分のデッキの上から3枚を確認する。 「#FLOW GLOW」のメンバーを1枚公開し手札に加える。残りは好きな順番でデッキの下に戻す。\n",
+        "en": "Look at the top 3 cards of your Deck. Reveal 1 Member marked #FLOW GLOW and add it to your Hand. Place the rest at the bottom of your Deck in any order.",
+        "fr": "Regardez les 3 cartes du dessus de votre Deck. Montrez 1 Membre marqué #FLOW GLOW et ajoutez-le à votre Main. Placez le reste en bas de votre Deck dans l'ordre de votre choix.\n",
+        "es": "Mira las 3 cartas superiores de tu Mazo. Muestra 1 Miembro con la etiqueta #FLOW GLOW y añádelo a tu Mano. Coloca el resto debajo de tu Mazo en el orden que prefieras."
+      }
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員被擊倒時，自己的生命值-2",
+      "ja": "このメンバーがダウンした時、自分のライフ-2。\n",
+      "en": "When this Member is defeated, your Life -2.",
+      "fr": "Lorsque ce membre est K.O., vos Points de vie -2.",
+      "es": "Cuando este Miembro es K.O., la Vida de tu oponente -2."
+    },
+    "id": "hBP10-057",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-057_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-058_RR.png",
     "name": "水宮枢",
     "type": "成員",
@@ -77306,6 +79162,96 @@
     "extra": null,
     "id": "hBP10-058",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-058_RR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-058_SR.png",
+    "name": "水宮枢",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "もちうまい",
+      "effect": {
+        "zh-TW": "選擇對手1位HP減少100以上的後台成員。將該成員與對手的中心成員進行替換。",
+        "ja": "相手のバックメンバーでHPが100以上減少しているメンバーを1人選択する。そのメンバーと相手のセンターメンバーを入れ替える。\n",
+        "en": "Choose 1 of your opponent's Back Members with 100 or more reduced HP. Swap that Member with your opponent's Center Member.",
+        "fr": "Sélectionnez 1 Membre d'Arrière de votre adversaire dont les PV sont de 100 ou plus. Échangez ce Membre avec le Membre Centre de votre adversaire.\n",
+        "es": "Selecciona 1 Miembro de Retaguardia del oponente cuya Vida sea 100 o más. Intercambia ese Miembro con el Miembro Centro del oponente."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_blue.png"
+      ],
+      "name": "ぴゃーーーーーーーー",
+      "damage": 50,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "將自己存檔區的1張「けはい」附加給這個成員。之後，如果對手的中心成員交棒需要的無色吶喊卡數量為5以上，從自己的牌組抽1張牌。",
+        "ja": "自分のアーカイブから「けはい」を1枚このメンバーに付ける。その後、相手のセンターメンバーの交代に必要な無色エールカードの枚数が5以上の場合、自分のデッキからカードを1枚引く。\n",
+        "en": "Attach 1 \"けはい\" from your Archive to this Member. Then, if your opponent's Center Member requires 5 or more colorless Cheer cards to pass, draw 1 card from your Deck.",
+        "fr": "Attachez 1 \"けはい\" de votre Archive à ce Membre. Ensuite, si le nombre de cartes d'Encouragement incolores nécessaires pour le Centre de votre adversaire est de 5 ou plus, piochez 1 carte de votre Deck.\n",
+        "es": "Adjunta 1 \"けはい\" de tu Archivo a este Miembro. Después, si la cantidad de cartas Cheer incoloras necesarias para el relevo del Miembro Centro del oponente es 5 o más, roba 1 carta de tu Mazo."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-058",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-058_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-058_UR.png",
+    "name": "水宮枢",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "もちうまい",
+      "effect": {
+        "zh-TW": "選擇對手1位HP減少100以上的後台成員。將該成員與對手的中心成員進行替換。",
+        "ja": "相手のバックメンバーでHPが100以上減少しているメンバーを1人選択する。そのメンバーと相手のセンターメンバーを入れ替える。\n",
+        "en": "Choose 1 of your opponent's Back Members with 100 or more reduced HP. Swap that Member with your opponent's Center Member.",
+        "fr": "Sélectionnez 1 Membre d'Arrière de votre adversaire dont les PV sont de 100 ou plus. Échangez ce Membre avec le Membre Centre de votre adversaire.\n",
+        "es": "Selecciona 1 Miembro de Retaguardia del oponente cuya Vida sea 100 o más. Intercambia ese Miembro con el Miembro Centro del oponente."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_blue.png"
+      ],
+      "name": "ぴゃーーーーーーーー",
+      "damage": 50,
+      "specialAttackImage": "icons/tokkou_50_red.png",
+      "effect": {
+        "zh-TW": "將自己存檔區的1張「けはい」附加給這個成員。之後，如果對手的中心成員交棒需要的無色吶喊卡數量為5以上，從自己的牌組抽1張牌。",
+        "ja": "自分のアーカイブから「けはい」を1枚このメンバーに付ける。その後、相手のセンターメンバーの交代に必要な無色エールカードの枚数が5以上の場合、自分のデッキからカードを1枚引く。\n",
+        "en": "Attach 1 \"けはい\" from your Archive to this Member. Then, if your opponent's Center Member requires 5 or more colorless Cheer cards to pass, draw 1 card from your Deck.",
+        "fr": "Attachez 1 \"けはい\" de votre Archive à ce Membre. Ensuite, si le nombre de cartes d'Encouragement incolores nécessaires pour le Centre de votre adversaire est de 5 ou plus, piochez 1 carte de votre Deck.\n",
+        "es": "Adjunta 1 \"けはい\" de tu Archivo a este Miembro. Después, si la cantidad de cartas Cheer incoloras necesarias para el relevo del Miembro Centro del oponente es 5 o más, roba 1 carta de tu Mazo."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-058",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-058_UR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-059_C.png",
@@ -77563,6 +79509,44 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-063_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-063_SR.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 170,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "社長からの招集",
+      "effect": {
+        "zh-TW": "查看自己牌組上方的3張牌。展示1張標示#ReGLOSS的成員並加入手牌。其餘依照喜歡的順序放回牌組下方。",
+        "ja": "自分のデッキの上から3枚を確認する。 「#ReGLOSS」のメンバーを1枚公開し手札に加える。残りは好きな順番でデッキの下に戻す。\n",
+        "en": "Look at the top 3 cards of your Deck. Reveal 1 Member marked #ReGLOSS and add it to your Hand. Place the rest at the bottom of your Deck in any order.",
+        "fr": "Regardez les 3 cartes du dessus de votre Deck. Montrez 1 Membre marqué #ReGLOSS et ajoutez-le à votre Main. Placez le reste en bas de votre Deck dans l'ordre de votre choix.\n",
+        "es": "Mira las 3 cartas superiores de tu Mazo. Muestra 1 Miembro con la etiqueta #ReGLOSS y añádelo a tu Mano. Coloca el resto debajo de tu Mazo en el orden que prefieras."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_purple.png"
+      ],
+      "name": "いいこと思いついた！！",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-063",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-063_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-064_U.png",
     "name": "一条莉々華",
     "type": "成員",
@@ -77657,6 +79641,100 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-065_RR.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-065_SR.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "酔っぱらいわかめ",
+      "effect": {
+        "zh-TW": "[限定中心位置]如果自己的生命值比初始生命值減少4點以上，將對手中心成員的1張吶喊卡放回吶喊牌組下方。如果將牌放回吶喊牌組，將自己吶喊牌組上方的1張牌發送給這個成員。",
+        "ja": "[センター限定]自分のライフが初期ライフより４点以上減少しているなら、相手センターホロメンのエールカードを１枚エールデッキの下に戻す。エールデッキに戻した場合、自分のエールデッキの上から１枚をこのホロメンに送る。",
+        "en": "[Center Position Only] If your Life has decreased by 4 or more from your initial Life, return 1 Cheer card of your opponent's Center Member to the bottom of their Cheer Deck. If a card is returned to the Cheer Deck, send the top card of your Cheer Deck to this Member.\n",
+        "fr": "[Position Centre uniquement] Si vos Points de vie ont diminué de 4 ou plus par rapport à vos Points de vie de départ, replacez 1 carte d'encouragement du Membre Centre de votre adversaire sous son Deck d'encouragement. Si vous replacez une carte dans le Deck d'encouragement, envoyez 1 carte du dessus de votre Deck d'encouragement à ce Membre.",
+        "es": "[Solo Posición Centro] Si tu Vida ha disminuido en 4 o más puntos respecto a tu Vida inicial, devuelve 1 carta Cheer del Miembro Centro del oponente al fondo de su Mazo Cheer. Si devuelves una carta al Mazo Cheer, envía la carta superior de tu Mazo Cheer a este Miembro."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_purple.png",
+        "icons/arts_purple.png",
+        "icons/arts_null.png"
+      ],
+      "name": "ろんとうにすみせまんでした。",
+      "damage": "120+",
+      "specialAttackImage": "icons/tokkou_50_yellow.png",
+      "effect": {
+        "zh-TW": "如果自己的生命值比初始生命值減少4點以上，這個藝能傷害+60。如果減少6點以上，則這個藝能傷害+100。",
+        "ja": "自分のライフが初期ライフから4以上減少している場合、このアーツのダメージを+60する。6以上減少している場合、このアーツのダメージを+100する。\n",
+        "en": "If your Life is reduced by 4 or more from your initial Life, this Arts' damage +60. If reduced by 6 or more, this Arts' damage +100.",
+        "fr": "Si vos Points de vie sont inférieurs de 4 ou plus à vos Points de vie de départ, les dégâts de cet Arts +60. S'ils sont inférieurs de 6 ou plus, les dégâts de cet Arts +100.\n",
+        "es": "Si tu Vida ha disminuido en 4 o más puntos respecto a tu Vida inicial, el daño de este Arts aumenta en 60. Si ha disminuido en 6 o más puntos, el daño de este Arts aumenta en 100."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-065",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-065_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-065_UR.png",
+    "name": "一条莉々華",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #料理 / #語学",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "酔っぱらいわかめ",
+      "effect": {
+        "zh-TW": "[限定中心位置]如果自己的生命值比初始生命值減少4點以上，將對手中心成員的1張吶喊卡放回吶喊牌組下方。如果將牌放回吶喊牌組，將自己吶喊牌組上方的1張牌發送給這個成員。",
+        "ja": "[センター限定]自分のライフが初期ライフより４点以上減少しているなら、相手センターホロメンのエールカードを１枚エールデッキの下に戻す。エールデッキに戻した場合、自分のエールデッキの上から１枚をこのホロメンに送る。",
+        "en": "[Center Position Only] If your Life has decreased by 4 or more from your initial Life, return 1 Cheer card of your opponent's Center Member to the bottom of their Cheer Deck. If a card is returned to the Cheer Deck, send the top card of your Cheer Deck to this Member.\n",
+        "fr": "[Position Centre uniquement] Si vos Points de vie ont diminué de 4 ou plus par rapport à vos Points de vie de départ, replacez 1 carte d'encouragement du Membre Centre de votre adversaire sous son Deck d'encouragement. Si vous replacez une carte dans le Deck d'encouragement, envoyez 1 carte du dessus de votre Deck d'encouragement à ce Membre.",
+        "es": "[Solo Posición Centro] Si tu Vida ha disminuido en 4 o más puntos respecto a tu Vida inicial, devuelve 1 carta Cheer del Miembro Centro del oponente al fondo de su Mazo Cheer. Si devuelves una carta al Mazo Cheer, envía la carta superior de tu Mazo Cheer a este Miembro."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_purple.png",
+        "icons/arts_purple.png",
+        "icons/arts_null.png"
+      ],
+      "name": "ろんとうにすみせまんでした。",
+      "damage": "120+",
+      "specialAttackImage": "icons/tokkou_50_yellow.png",
+      "effect": {
+        "zh-TW": "如果自己的生命值比初始生命值減少4點以上，這個藝能傷害+60。如果減少6點以上，則這個藝能傷害+100。",
+        "ja": "自分のライフが初期ライフから4以上減少している場合、このアーツのダメージを+60する。6以上減少している場合、このアーツのダメージを+100する。\n",
+        "en": "If your Life is reduced by 4 or more from your initial Life, this Arts' damage +60. If reduced by 6 or more, this Arts' damage +100.",
+        "fr": "Si vos Points de vie sont inférieurs de 4 ou plus à vos Points de vie de départ, les dégâts de cet Arts +60. S'ils sont inférieurs de 6 ou plus, les dégâts de cet Arts +100.\n",
+        "es": "Si tu Vida ha disminuido en 4 o más puntos respecto a tu Vida inicial, el daño de este Arts aumenta en 60. Si ha disminuido en 6 o más puntos, el daño de este Arts aumenta en 100."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-065",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-065_UR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-066_R.png",
     "name": "鷹嶺ルイ",
     "type": "成員",
@@ -77700,6 +79778,51 @@
     "extra": null,
     "id": "hBP10-066",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-066_R.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-066_SR.png",
+    "name": "鷹嶺ルイ",
+    "type": "成員",
+    "tag": "#JP / #秘密結社holoX / #トリ / #お酒",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "交渉成立",
+      "effect": {
+        "zh-TW": "如果自己的主推為「鷹嶺ルイ」，且自己的成員在上個對手回合中被擊倒，自己的主要階段，可以使用手牌的這個成員將自己的Debut成員無視綻放等級進行綻放。",
+        "ja": "自分の推しが「鷹嶺ルイ」なら、かつ自分のホロメンが前の相手ターンに撃破されたなら、自分のメインフェイズ、手札のこのホロメンを使用し自分のDebutホロメンをブルームレベルを無視してブルームさせる。",
+        "en": "If your Oshi is \"鷹嶺ルイ\", and your Member was Knocked Out during the last opponent's turn, during your Main Phase, you may use this Member from your Hand to Bloom your Debut Member, ignoring the Bloom level.\n",
+        "fr": "Si votre Oshi est \"Takanashi Kiara\", et si votre Membre a été mis K.O. durant le dernier tour de l'adversaire, durant votre phase principale, vous pouvez utiliser ce Membre de votre Main pour faire un Bloom à votre Membre Debut en ignorant son niveau de Bloom.",
+        "es": "Si tu Oshi es \"鷹嶺ルイ\", y tu Miembro fue derrotado en el turno anterior del oponente, durante tu Fase Principal, puedes usar este Miembro de tu Mano para hacer que tu Miembro Debut realice Bloom ignorando su nivel de Bloom."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_purple.png"
+      ],
+      "name": "ﾊｯﾊｰ↑",
+      "damage": "70+",
+      "specialAttackImage": "icons/tokkou_50_yellow.png",
+      "effect": {
+        "zh-TW": "[限定中心位置]如果這個成員在這個回合有進行綻放，這個藝能傷害+70。",
+        "ja": "[センター限定]このホロメンがこのターンにブルームを行ったなら、このアーツダメージ＋７０。",
+        "en": "[Center Position Only] If this Member has Bloomed this turn, this Arts damage +70.\n",
+        "fr": "[Position Centre uniquement] Si ce Membre a effectué un Bloom durant ce tour, les dégâts de cette Arts +70.",
+        "es": "[Solo Posición Centro] Si este Miembro ha realizado un Bloom durante este turno, el daño de esta Arts +70."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-066",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-066_SR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-067_R.png",
@@ -77748,6 +79871,54 @@
     "extra": null,
     "id": "hBP10-067",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-067_R.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-067_SR.png",
+    "name": "一伊那尓栖",
+    "type": "成員",
+    "tag": "#EN / #Myth / #絵 / #海",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "「変な本」の加護",
+      "effect": {
+        "zh-TW": "如果對手舞台上的所有成員都與其主推不同顏色，這個成員的藝能可以選擇對手舞台後方的2nd成員為對象。",
+        "ja": "相手のステージ上の全てのホロメンが、自身の推しと異なる色なら、このホロメンのアーツは相手ステージ後方の２ndホロメンを対象に選択できる。",
+        "en": "If all Members on your opponent's Stage have a different color from their Oshi, this Member's Arts can target 2nd Members in the opponent's Back Stage.\n",
+        "fr": "Si tous les Membres sur la Scène de votre adversaire ont une couleur différente de leur Oshi, les Arts de ce Membre peuvent choisir comme cible les Membres 2nd à l'Arrière de la Scène de votre adversaire.",
+        "es": "Si todos los Miembros en el Escenario del oponente tienen un color diferente al de su Oshi, las Arts de este Miembro pueden tener como objetivo a Miembros 2nd en la Retaguardia del oponente."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_purple.png",
+        "icons/arts_purple.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "縦横無尽な触手",
+      "damage": 150,
+      "specialAttackImage": "icons/tokkou_50_green.png",
+      "effect": {
+        "zh-TW": "如果對手舞台上的所有成員都與其主推不同顏色，給予對手的1位成員50點特殊傷害。",
+        "ja": "相手のステージ上の全てのホロメンが、自身の推しと異なる色なら、相手のホロメン１人に５０点特殊ダメージを与える。",
+        "en": "If all Members on your opponent's Stage have a different color from their Oshi, deal 50 Special damage to 1 of your opponent's Members.\n",
+        "fr": "Si tous les Membres sur la Scène de votre adversaire ont une couleur différente de leur Oshi, infligez 50 dégâts spéciaux à 1 Membre de votre adversaire.",
+        "es": "Si todos los Miembros en el Escenario del oponente tienen un color diferente al de su Oshi, inflige 50 de daño especial a 1 Miembro del oponente."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-067",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-067_SR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-068_U.png",
@@ -77884,6 +80055,50 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-070_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-070_SR.png",
+    "name": "熱千めら",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 160,
+    "bloom": "1st",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "火消しの心意気",
+      "effect": {
+        "zh-TW": "從自己的牌組將1~3張持有天賦效果的成員放到存檔區。將牌組重新洗牌。",
+        "ja": "自分のデッキからギフト効果を持つメンバーを1～3枚アーカイブに置く。デッキをシャッフルする。\n",
+        "en": "Place 1 to 3 Members with a Gift effect from your Deck into your Archive. Shuffle your Deck.",
+        "fr": "Placez 1 à 3 Membres avec un effet Don de votre Deck dans votre Archive. Mélangez votre Deck.\n",
+        "es": "Pon 1-3 Miembros con efecto Don de tu Mazo en tu Archivo. Baraja tu Mazo."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_purple.png"
+      ],
+      "name": "見回りタイム",
+      "damage": 30,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "如果自己的存檔區有4張以上持有天賦效果的成員，從自己的牌組抽1張牌。",
+        "ja": "自分のアーカイブにギフト効果を持つメンバーが4枚以上ある場合、自分のデッキからカードを1枚引く。\n",
+        "en": "If your Archive has 4 or more Members with a Gift effect, draw 1 card from your Deck.",
+        "fr": "Si votre Archive contient 4 Membres avec un effet Don ou plus, piochez 1 carte de votre Deck.\n",
+        "es": "Si tu Archivo tiene 4 o más Miembros con efecto Don, roba 1 carta de tu Mazo."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-070",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-070_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-071_RR.png",
     "name": "熱千めら",
     "type": "成員",
@@ -77929,6 +80144,100 @@
     "extra": null,
     "id": "hBP10-071",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-071_RR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-071_SR.png",
+    "name": "熱千めら",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "タダでは転ばない",
+      "effect": {
+        "zh-TW": "這個成員被擊倒時，可以將自己存檔區的1張「熱千めら」返回手牌。",
+        "ja": "このメンバーがダウンした時、自分のアーカイブから「熱千めら」を1枚手札に戻すことができる。\n",
+        "en": "When this Member is Knocked Out, you may return 1 \"熱千めら\" from your Archive to your Hand.",
+        "fr": "Lorsque ce Membre est mis K.O., vous pouvez renvoyer 1 \"熱千めら\" de votre Archive à votre Main.\n",
+        "es": "Cuando este Miembro es K.O., puedes devolver 1 \"熱千めら\" de tu Archivo a tu Mano."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_purple.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "わしは負けんのじゃー！",
+      "damage": 150,
+      "specialAttackImage": "icons/tokkou_50_green.png",
+      "effect": {
+        "zh-TW": "可以將自己存檔區20張持有天賦效果的成員放回牌組重新洗牌：對手的生命值-1。",
+        "ja": "自分のアーカイブからギフト効果を持つホロメンを２０枚デッキに戻しシャッフルする：相手のライフ－１。",
+        "en": "You may shuffle 20 Members with Gift effects from your Archive back into your Deck: Your opponent's Life -1.\n",
+        "fr": "Replacez 20 Membres de votre Archive possédant l'effet Don dans votre Deck et mélangez-les : Les Points de vie de votre adversaire -1.",
+        "es": "Pon 20 Miembros con efecto Don de tu Archivo de vuelta en tu Mazo y baraja: La Vida del oponente -1."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-071",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-071_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-071_UR.png",
+    "name": "熱千めら",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 210,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "タダでは転ばない",
+      "effect": {
+        "zh-TW": "這個成員被擊倒時，可以將自己存檔區的1張「熱千めら」返回手牌。",
+        "ja": "このメンバーがダウンした時、自分のアーカイブから「熱千めら」を1枚手札に戻すことができる。\n",
+        "en": "When this Member is Knocked Out, you may return 1 \"熱千めら\" from your Archive to your Hand.",
+        "fr": "Lorsque ce Membre est mis K.O., vous pouvez renvoyer 1 \"熱千めら\" de votre Archive à votre Main.\n",
+        "es": "Cuando este Miembro es K.O., puedes devolver 1 \"熱千めら\" de tu Archivo a tu Mano."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_purple.png",
+        "icons/arts_null.png",
+        "icons/arts_null.png"
+      ],
+      "name": "わしは負けんのじゃー！",
+      "damage": 150,
+      "specialAttackImage": "icons/tokkou_50_green.png",
+      "effect": {
+        "zh-TW": "可以將自己存檔區20張持有天賦效果的成員放回牌組重新洗牌：對手的生命值-1。",
+        "ja": "自分のアーカイブからギフト効果を持つホロメンを２０枚デッキに戻しシャッフルする：相手のライフ－１。",
+        "en": "You may shuffle 20 Members with Gift effects from your Archive back into your Deck: Your opponent's Life -1.\n",
+        "fr": "Replacez 20 Membres de votre Archive possédant l'effet Don dans votre Deck et mélangez-les : Les Points de vie de votre adversaire -1.",
+        "es": "Pon 20 Miembros con efecto Don de tu Archivo de vuelta en tu Mazo y baraja: La Vida del oponente -1."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-071",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-071_UR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-072_C.png",
@@ -78145,6 +80454,58 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-076_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-076_SR.png",
+    "name": "鈴鳴つづり",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 250,
+    "bloom": "1st Buzz",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "ヤギの郵便屋さん",
+      "effect": {
+        "zh-TW": "對手的表演階段結束時，如果自己舞台上的吶喊卡數量比對手少，將自己存檔區的1張吶喊卡發送給這個成員。",
+        "ja": "相手のパフォーマンスフェイズ終了時、自分のステージのエールカードの枚数が相手より少ない場合、自分のアーカイブからエールカードを1枚このメンバーに送る。\n",
+        "en": "At the end of your opponent's Performance Phase, if the number of Cheer cards on your Stage is less than your opponent's, send 1 Cheer card from your Archive to this Member.",
+        "fr": "À la fin de la Phase de Performance de votre adversaire, si le nombre de cartes d'Encouragement sur votre Scène est inférieur à celui de votre adversaire, envoyez 1 carte d'Encouragement de votre Archive à ce Membre.\n",
+        "es": "Al final de la Fase de Arts del oponente, si la cantidad de cartas Cheer en tu Escenario es menor que la del oponente, envía 1 carta Cheer de tu Archivo a este Miembro."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_yellow.png",
+        "icons/arts_null.png"
+      ],
+      "name": "お届け物は丁寧にっ…！？",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "查看自己牌組上方的4張牌。展示1張「鈴鳴つづり」並加入手牌。其餘依照喜歡的順序放回牌組下方。",
+        "ja": "自分のデッキの上から4枚を確認する。「鈴鳴つづり」を1枚公開し手札に加える。残りは好きな順番でデッキの下に戻す。\n",
+        "en": "Look at the top 4 cards of your Deck. Reveal 1 \"鈴鳴つづり\" and add it to your Hand. Place the rest at the bottom of your Deck in any order.",
+        "fr": "Regardez les 4 cartes du dessus de votre Deck. Montrez 1 \"鈴鳴つづり\" et ajoutez-la à votre Main. Placez le reste en bas de votre Deck dans l'ordre de votre choix.\n",
+        "es": "Mira las 4 cartas superiores de tu Mazo. Muestra 1 \"鈴鳴つづり\" y añádelo a tu Mano. Coloca el resto debajo de tu Mazo en el orden que prefieras."
+      }
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員被擊倒時，自己的生命值-2",
+      "ja": "このメンバーがダウンした時、自分のライフ-2。\n",
+      "en": "When this Member is defeated, your Life -2.",
+      "fr": "Lorsque ce membre est K.O., vos Points de vie -2.",
+      "es": "Cuando este Miembro es K.O., la Vida de tu oponente -2."
+    },
+    "id": "hBP10-076",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-076_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-077_U.png",
     "name": "鈴鳴つづり",
     "type": "成員",
@@ -78236,6 +80597,98 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-078_RR.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-078_SR.png",
+    "name": "鈴鳴つづり",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "暗躍する運び屋",
+      "effect": {
+        "zh-TW": "[限定中心位置]對手回合中，如果自己舞台上的吶喊卡數量比對手少，這個成員受到的藝能傷害-20。",
+        "ja": "[センター限定]相手ターン中、自分のステージ上のエールカードの枚数が相手より少ないなら、このホロメンが受けるエールダメージ－２０。",
+        "en": "[Center Position Only] During your opponent's turn, if the number of Cheer cards on your Stage is less than your opponent's, Cheer damage taken by this Member -20.\n",
+        "fr": "[Position Centre uniquement] Durant le tour de l'adversaire, si le nombre de cartes d'encouragement sur votre Scène est inférieur à celui de votre adversaire, les dégâts d'encouragement subis par ce Membre -20.",
+        "es": "[Solo Posición Centro] Durante el turno del oponente, si la cantidad de Cheers en tu Escenario es menor que la del oponente, el daño de Arts recibido por este Miembro -20."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png"
+      ],
+      "name": "「よしよし」担当",
+      "damage": "110+",
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": {
+        "zh-TW": "如果對手舞台上的吶喊卡有5張以上，這個藝能傷害+50。如果對手舞台上的吶喊卡有7張以上，則這個藝能傷害+80。",
+        "ja": "相手のステージ上のエールカードが５枚以上なら、このアーツダメージ＋５０。相手のステージ上のエールカードが７枚以上なら、このアーツダメージ＋８０。",
+        "en": "If there are 5 or more Cheer cards on your opponent's Stage, this Arts damage +50. If there are 7 or more Cheer cards on your opponent's Stage, then this Arts damage +80.\n",
+        "fr": "Si vous avez 5 cartes d'encouragement ou plus sur votre Scène, les dégâts de cette Arts +50. Si vous avez 7 cartes d'encouragement ou plus sur votre Scène, alors les dégâts de cette Arts +80.",
+        "es": "Si hay 5 o más Cheers en el Escenario del oponente, el daño de esta Arts +50. Si hay 7 o más Cheers en el Escenario del oponente, entonces el daño de esta Arts +80."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-078",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-078_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-078_UR.png",
+    "name": "鈴鳴つづり",
+    "type": "成員",
+    "tag": "#アソビ★まわり隊！",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 200,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "暗躍する運び屋",
+      "effect": {
+        "zh-TW": "[限定中心位置]對手回合中，如果自己舞台上的吶喊卡數量比對手少，這個成員受到的藝能傷害-20。",
+        "ja": "[センター限定]相手ターン中、自分のステージ上のエールカードの枚数が相手より少ないなら、このホロメンが受けるエールダメージ－２０。",
+        "en": "[Center Position Only] During your opponent's turn, if the number of Cheer cards on your Stage is less than your opponent's, Cheer damage taken by this Member -20.\n",
+        "fr": "[Position Centre uniquement] Durant le tour de l'adversaire, si le nombre de cartes d'encouragement sur votre Scène est inférieur à celui de votre adversaire, les dégâts d'encouragement subis par ce Membre -20.",
+        "es": "[Solo Posición Centro] Durante el turno del oponente, si la cantidad de Cheers en tu Escenario es menor que la del oponente, el daño de Arts recibido por este Miembro -20."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png"
+      ],
+      "name": "「よしよし」担当",
+      "damage": "110+",
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": {
+        "zh-TW": "如果對手舞台上的吶喊卡有5張以上，這個藝能傷害+50。如果對手舞台上的吶喊卡有7張以上，則這個藝能傷害+80。",
+        "ja": "相手のステージ上のエールカードが５枚以上なら、このアーツダメージ＋５０。相手のステージ上のエールカードが７枚以上なら、このアーツダメージ＋８０。",
+        "en": "If there are 5 or more Cheer cards on your opponent's Stage, this Arts damage +50. If there are 7 or more Cheer cards on your opponent's Stage, then this Arts damage +80.\n",
+        "fr": "Si vous avez 5 cartes d'encouragement ou plus sur votre Scène, les dégâts de cette Arts +50. Si vous avez 7 cartes d'encouragement ou plus sur votre Scène, alors les dégâts de cette Arts +80.",
+        "es": "Si hay 5 o más Cheers en el Escenario del oponente, el daño de esta Arts +50. Si hay 7 o más Cheers en el Escenario del oponente, entonces el daño de esta Arts +80."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-078",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-078_UR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-079_U.png",
     "name": "雪花ラミィ",
     "type": "成員",
@@ -78324,6 +80777,50 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-080_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-080_SR.png",
+    "name": "ジジ・ムリン",
+    "type": "成員",
+    "tag": "#EN / #Justice",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "パズルゴッド",
+      "effect": {
+        "zh-TW": "[每個回合一次]可以將1張與自己「ジジ・ムリン」重疊的成員放到存檔區：將自己的1位「ジジ・ムリン」改為活動狀態。",
+        "ja": "[各ターン１回]自分の「ジジ・ムリン」と重ねているホロメンを１枚アーカイブに置く：自分の「ジジ・ムリン」を１枚アクティブにする。",
+        "en": "[Once per turn] You may place 1 Member overlapped with your \"ジジ・ムリン\" into the Archive: Activate 1 of your \"ジジ・ムリン\" that is overlapped.\n",
+        "fr": "[Chaque tour, une fois] Vous pouvez placer 1 Membre superposé à votre \"Jiji Murin\" dans l'Archive : Mettez 1 de vos \"Jiji Murin\" en état d'activité.",
+        "es": "[Cada turno una vez] Puedes poner 1 Miembro superpuesto con tu \"ジジ・ムリン\" en el Archivo: Pon 1 de tus \"ジジ・ムリン\" en estado activo."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_yellow.png"
+      ],
+      "name": "グレムリンイリュージョン",
+      "damage": 50,
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": {
+        "zh-TW": "如果與這個成員重疊的成員為0張，給予對手的聯動成員或1位後台成員30點特殊傷害。",
+        "ja": "このメンバーに重ねられているメンバーが0人の場合、相手のコラボメンバーかバックメンバー1人に30点特殊ダメージを与える。\n",
+        "en": "If the number of Members overlapped with this Member is 0, deal 30 Special Damage to your opponent's Collab Member or 1 Back Member.",
+        "fr": "Si le nombre de Membres superposés à ce Membre est de 0, infligez 30 points de dégâts spéciaux au Membre Collab ou à 1 Membre d'Arrière de votre adversaire.\n",
+        "es": "Si el número de Miembros superpuestos a este Miembro es 0, inflige 30 puntos de daño especial a 1 Miembro Collab o 1 Miembro de Retaguardia del oponente."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-080",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-080_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-081_R.png",
     "name": "音乃瀬奏",
     "type": "成員",
@@ -78369,6 +80866,53 @@
     "extra": null,
     "id": "hBP10-081",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-081_R.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-081_SR.png",
+    "name": "音乃瀬奏",
+    "type": "成員",
+    "tag": "#DEV_IS / #ReGLOSS / #歌",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "ﾎﾎｯ",
+      "effect": {
+        "zh-TW": "[限定聯動位置]這個成員擊倒對手的成員時，如果自己的主推為「音乃瀬奏」，將這個成員移動到舞台後方。",
+        "ja": "[バック限定]このホロメンが相手のホロメンを撃破したなら、自分の推しが「音乃瀬奏」なら、このホロメンをステージの後方に移動させる。",
+        "en": "[Collab Position Only] When this Member Knocks Out an opponent's Member, if your Oshi is \"音乃瀬奏\", move this Member to the Back Stage.\n",
+        "fr": "[Position Collab uniquement] Lorsque ce Membre met K.O. un Membre adverse, si votre Oshi est \"Otonose Kanade\", déplacez ce Membre vers l'Arrière de la Scène.",
+        "es": "[Solo Posición Collab] Cuando este Miembro derrota a un Miembro del oponente, si tu Oshi es \"音乃瀬奏\", mueve este Miembro a la Retaguardia del Escenario."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png"
+      ],
+      "name": "おまえら、見たか！",
+      "damage": "100+",
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": {
+        "zh-TW": "如果自己舞台上的吶喊卡數量比對手多，這個藝能傷害+50。",
+        "ja": "自分のステージのエールカードの枚数が相手より多い場合、このアーツのダメージを+50する。\n",
+        "en": "If the number of Cheer cards on your Stage is greater than your opponent's, this Arts' damage +50.",
+        "fr": "Si le nombre de cartes d'Encouragement sur votre Scène est supérieur à celui de votre adversaire, les dégâts de cet Arts +50.\n",
+        "es": "Si la cantidad de cartas Cheer en tu Escenario es mayor que la del oponente, el daño de este Arts aumenta en 50."
+      }
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-081",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-081_SR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-082_C.png",
@@ -78461,6 +81005,58 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-083_R.png"
   },
   {
+    "image": "cardListImages/hBP10/hBP10-083_SR.png",
+    "name": "虎金妃笑虎",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 250,
+    "bloom": "1st Buzz",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": {
+      "name": "仲間たちに笑顔を",
+      "effect": {
+        "zh-TW": "可以選擇自己舞台上的1~2張吶喊卡，分配給這個成員以外標示#FLOW GLOW的成員。",
+        "ja": "自分のステージ上のエールカードを１～２枚選択し、このホロメン以外の標示#FLOW GLOWのホロメンに配ることができる。",
+        "en": "You may choose 1-2 Cheer cards from your Stage and assign them to Members with the #FLOW GLOW marker other than this Member.\n",
+        "fr": "Vous pouvez choisir 1 à 2 cartes d'encouragement sur votre Scène et les attribuer à un Membre marqué #FLOW GLOW autre que ce Membre.",
+        "es": "Puedes seleccionar 1~2 cartas Cheer de tu Escenario y asignarlas a Miembros con la marca #FLOW GLOW aparte de este Miembro."
+      }
+    },
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png"
+      ],
+      "name": "笑いに捧げた人生",
+      "damage": 50,
+      "specialAttackImage": null,
+      "effect": {
+        "zh-TW": "可以將這個成員的2張吶喊卡放到存檔區：從自己的牌組抽2張牌。",
+        "ja": "このメンバーの吶喊カードを2枚アーカイブに置くことができる：自分のデッキからカードを2枚引く。\n",
+        "en": "You can send 2 Cheer cards of this Member to the Archive: Draw 2 cards from your Deck.\n",
+        "fr": "Vous pouvez placer 2 cartes Encouragement de ce Membre dans votre Archive : piochez 2 cartes de votre Deck.",
+        "es": "Puedes poner 2 Cheers de este Miembro en tu Archivo: Roba 2 cartas de tu Mazo."
+      }
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員被擊倒時，自己的生命值-2",
+      "ja": "このメンバーがダウンした時、自分のライフ-2。\n",
+      "en": "When this Member is defeated, your Life -2.",
+      "fr": "Lorsque ce membre est K.O., vos Points de vie -2.",
+      "es": "Cuando este Miembro es K.O., la Vida de tu oponente -2."
+    },
+    "id": "hBP10-083",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-083_SR.png"
+  },
+  {
     "image": "cardListImages/hBP10/hBP10-084_RR.png",
     "name": "虎金妃笑虎",
     "type": "成員",
@@ -78500,6 +81096,88 @@
     "extra": null,
     "id": "hBP10-084",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-084_RR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-084_SR.png",
+    "name": "虎金妃笑虎",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "自分を虎だと思ってる成人女性",
+      "effect": {
+        "zh-TW": "自己的表演階段中，自己中心成員「虎金妃笑虎」的所有黃色吶喊卡視為2張。",
+        "ja": "自分のパフォーマンスフェイズ中、自分のセンターメンバー「虎金妃笑虎」の全ての黄エールカードは2枚として扱う。\n",
+        "en": "During your Performance Phase, all yellow Cheer cards for your Center Member \"虎金妃笑虎\" count as 2.",
+        "fr": "Pendant votre Phase de Performance, toutes les cartes d'Encouragement jaunes de votre Membre Centre \"虎金妃笑虎\" comptent comme 2.\n",
+        "es": "Durante tu Fase de Arts, todas las cartas Cheer amarillas de tu Miembro Centro \"虎金妃笑虎\" cuentan como 2."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png"
+      ],
+      "name": "研ぎ澄まされるセンス",
+      "damage": 140,
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-084",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-084_SR.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hBP10-084_UR.png",
+    "name": "虎金妃笑虎",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 190,
+    "bloom": "2nd",
+    "batonImage": [
+      "icons/arts_null.png",
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": {
+      "name": "自分を虎だと思ってる成人女性",
+      "effect": {
+        "zh-TW": "自己的表演階段中，自己中心成員「虎金妃笑虎」的所有黃色吶喊卡視為2張。",
+        "ja": "自分のパフォーマンスフェイズ中、自分のセンターメンバー「虎金妃笑虎」の全ての黄エールカードは2枚として扱う。\n",
+        "en": "During your Performance Phase, all yellow Cheer cards for your Center Member \"虎金妃笑虎\" count as 2.",
+        "fr": "Pendant votre Phase de Performance, toutes les cartes d'Encouragement jaunes de votre Membre Centre \"虎金妃笑虎\" comptent comme 2.\n",
+        "es": "Durante tu Fase de Arts, todas las cartas Cheer amarillas de tu Miembro Centro \"虎金妃笑虎\" cuentan como 2."
+      }
+    },
+    "art1": {
+      "image": [
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png",
+        "icons/arts_yellow.png"
+      ],
+      "name": "研ぎ澄まされるセンス",
+      "damage": 140,
+      "specialAttackImage": "icons/tokkou_50_blue.png",
+      "effect": null
+    },
+    "art2": null,
+    "extra": null,
+    "id": "hBP10-084",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hBP10-084_UR.png"
   },
   {
     "image": "cardListImages/hBP10/hBP10-085_C.png",
@@ -87858,6 +90536,41 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hSD10-007_C_02.png"
   },
   {
+    "image": "cardListImages/hBP10/hSD10-007_HR.png",
+    "name": "綺々羅々ヴィヴィ",
+    "type": "成員",
+    "tag": "#DEV_IS / #FLOW GLOW",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "hp": 120,
+    "bloom": "Debut",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": null,
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png"
+      ],
+      "name": "ん〜〜〜〜〜ッヴィヴィ〜！",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員沒有張數限制",
+      "ja": "このメンバーに枚数制限はない。\n",
+      "en": "There is no limit to the number of this Member.",
+      "fr": "Ce membre n'a pas de limite de nombre.",
+      "es": "Este Miembro no tiene límite de cantidad."
+    },
+    "id": "hSD10-007",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hSD10-007_HR.png"
+  },
+  {
     "image": "cardListImages/hSD10/hSD10-008_C.png",
     "name": "綺々羅々ヴィヴィ",
     "type": "成員",
@@ -89983,6 +92696,50 @@
     },
     "id": "hSD13-008",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hSD13/hSD13-008_C.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hSD13-008_HR.png",
+    "name": "ジジ・ムリン",
+    "type": "成員",
+    "tag": "#EN / #Justice",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "hp": 100,
+    "bloom": "Debut",
+    "batonImage": [
+      "icons/arts_null.png"
+    ],
+    "effectC": {
+      "name": "For Justice! -GG-",
+      "effect": {
+        "zh-TW": "將自己存檔區的1張吶喊卡發送給自己標示#Justice的成員。",
+        "ja": "自分のアーカイブからチアカードを1枚、#Justiceを持つ自分のメンバーに送る。\n",
+        "en": "Send 1 Cheer card from your Archive to your Member marked #Justice.",
+        "fr": "Envoyez 1 carte d'encouragement de votre archive à votre membre marqué #Justice.",
+        "es": "Envía 1 carta Cheer de tu Archivo a un Miembro tuyo con la etiqueta #Justice."
+      }
+    },
+    "effectB": null,
+    "effectG": null,
+    "art1": {
+      "image": [
+        "icons/arts_null.png"
+      ],
+      "name": "GI MURIN!!!!",
+      "damage": 20,
+      "specialAttackImage": null,
+      "effect": null
+    },
+    "art2": null,
+    "extra": {
+      "zh-TW": "這個成員沒有張數限制",
+      "ja": "このメンバーに枚数制限はない。\n",
+      "en": "There is no limit to the number of this Member.",
+      "fr": "Ce membre n'a pas de limite de nombre.",
+      "es": "Este Miembro no tiene límite de cantidad."
+    },
+    "id": "hSD13-008",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hSD13-008_HR.png"
   },
   {
     "image": "cardListImages/hSD13/hSD13-009_C.png",
@@ -93593,6 +96350,16 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY01-015_SY.png"
   },
   {
+    "image": "cardListImages/hBP10/hY01-016_SY.png",
+    "name": "白エール",
+    "type": "吶喊",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "白",
+    "yellEffect": null,
+    "id": "hY01-016",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY01-016_SY.png"
+  },
+  {
     "image": "cardListImages/hPR/hY01-018_P.png",
     "name": "白エール",
     "type": "吶喊",
@@ -93776,6 +96543,16 @@
     "yellEffect": null,
     "id": "hY02-013",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY02-013_SY.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hY02-014_SY.png",
+    "name": "緑エール",
+    "type": "吶喊",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "綠",
+    "yellEffect": null,
+    "id": "hY02-014",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY02-014_SY.png"
   },
   {
     "image": "cardListImages/hY0/hY03-001_C.png",
@@ -93974,6 +96751,16 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY03-018_P.png"
   },
   {
+    "image": "cardListImages/hBP10/hY03-019_SY.png",
+    "name": "赤エール",
+    "type": "吶喊",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紅",
+    "yellEffect": null,
+    "id": "hY03-019",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY03-019_SY.png"
+  },
+  {
     "image": "cardListImages/hPR/hY03-021_P.png",
     "name": "赤エール",
     "type": "吶喊",
@@ -94167,6 +96954,16 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hY0/hY04-015_P.png"
   },
   {
+    "image": "cardListImages/hBP10/hY04-016_SY.png",
+    "name": "青エール",
+    "type": "吶喊",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "藍",
+    "yellEffect": null,
+    "id": "hY04-016",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY04-016_SY.png"
+  },
+  {
     "image": "cardListImages/hPR/hY04-018_P.png",
     "name": "青エール",
     "type": "吶喊",
@@ -94331,6 +97128,16 @@
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY05-012_SY.png"
   },
   {
+    "image": "cardListImages/hBP10/hY05-013_SY.png",
+    "name": "紫エール",
+    "type": "吶喊",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "紫",
+    "yellEffect": null,
+    "id": "hY05-013",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY05-013_SY.png"
+  },
+  {
     "image": "cardListImages/hPR/hY05-015_P.png",
     "name": "紫エール",
     "type": "吶喊",
@@ -94471,6 +97278,16 @@
     "yellEffect": null,
     "id": "hY06-012",
     "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP09/hY06-012_SY.png"
+  },
+  {
+    "image": "cardListImages/hBP10/hY06-013_SY.png",
+    "name": "黄エール",
+    "type": "吶喊",
+    "product": "補充包「グローリー・エコー (hBP10)」",
+    "color": "黃",
+    "yellEffect": null,
+    "id": "hY06-013",
+    "imageUrl": "https://hololive-cardgame.github.io/cards/cardListImages/hBP10/hY06-013_SY.png"
   },
   {
     "image": "cardListImages/hPR/hY06-015_P.png",

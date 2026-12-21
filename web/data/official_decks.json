@@ -8430,6 +8430,960 @@
     "deck_id": "official-aki-rosenthal-deck"
   },
   {
+    "title": "Recommended Deck Introduction: Suzunari Tsuzuri",
+    "description": "",
+    "url": "https://hololive-official-cardgame.com/deck/hbp10-006/",
+    "oshi": "Suzunari Tsuzuri",
+    "oshi_card_id": "hBP10-006",
+    "oshi_image": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-006_OSR.png",
+    "main_deck": [
+      {
+        "card_id": "hBP10-072",
+        "count": 7,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-072_C.png"
+      },
+      {
+        "card_id": "hBP10-073",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-073_U.png"
+      },
+      {
+        "card_id": "hBP10-074",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-074_C.png"
+      },
+      {
+        "card_id": "hBP10-075",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-075_U.png"
+      },
+      {
+        "card_id": "hBP10-076",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-076_R.png"
+      },
+      {
+        "card_id": "hBP10-077",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-077_U.png"
+      },
+      {
+        "card_id": "hBP10-078",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-078_RR.png"
+      },
+      {
+        "card_id": "hSD14-010",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-010_C.png"
+      },
+      {
+        "card_id": "hBP01-104",
+        "count": 3,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+      },
+      {
+        "card_id": "hBP05-074",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_C.png"
+      },
+      {
+        "card_id": "hSD20-012",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-012_U.png"
+      },
+      {
+        "card_id": "hSD20-013",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD20/hSD20-013_U.png"
+      },
+      {
+        "card_id": "hBP10-088",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-088_U.png"
+      },
+      {
+        "card_id": "hBP10-102",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-102_C.png"
+      }
+    ],
+    "cheer_deck": [
+      {
+        "card_id": "hY06-001",
+        "count": 20,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hY06-001_C.png"
+      }
+    ],
+    "main_deck_count": 50,
+    "cheer_deck_count": 20,
+    "strategy": [
+      {
+        "text": {
+          "ja": "序盤はhBP01-104〈ふつうのパソコン〉やhBP05-074〈フレンドリーパソコン〉を使ってDebutホロメンをステージに展開していきましょう。後攻の場合、hBP10-073〈鈴鳴つづり〉のコラボエフェクトで、相手のエールデッキの上から1枚を相手のホロメンに送りつつ、デッキから〈鈴鳴つづり〉2枚を手札に加えましょう。相手のコラボホロメンにエールを送れば次の相手のターンにはお休み状態でバックポジションに移動するので、送ったエールを有効活用されにくくなります。",
+          "zh-TW": "在序盤，請使用hBP01-104〈ふつうのパソコン〉或hBP05-074〈フレンドリーパソコン〉，將Debut成員展開至舞台。若為後攻，則可透過hBP10-073〈鈴鳴つづり〉的聯動效果，將對方吶喊牌組上方1張牌送給對方成員，同時從牌組中加入2張〈鈴鳴つづり〉至手牌。若將吶喊送給對方聯動成員，則在對方下個回合會處於休息狀態並移動至後方位置，使其難以有效利用所送出的吶喊。\n",
+          "en": "In the early game, deploy Debut Holomen to the Stage using hBP01-104 <Ordinary Computer> or hBP05-074 <Friendly Computer>.\nIf going second, the Collab Effect of hBP10-073 <Suzunari Tsuzuri> allows you to send 1 card from the top of the opponent's Cheer Deck to the opponent's Holomen, and add 2 <Suzunari Tsuzuri> cards from the Deck to Hand.\nIf you send Cheer to the opponent's Collab Holomen, they will move to the Back position in a resting state on the next turn, making it difficult for the sent Cheer to be effectively used.",
+          "fr": "En début de partie, utilisez hBP01-104 〈Ordinary Computer〉 ou hBP05-074 〈Friendly Computer〉 pour déployer vos Membres de Holo Debut sur la Scène. Si vous jouez en second, l'effet Collab de hBP10-073 〈Suzunari Suzume〉 vous permet d'envoyer 1 carte du dessus du Deck d'encouragement adverse à un Membre de Holo adverse, tout en ajoutant 2 〈Suzunari Suzume〉 de votre deck à votre main. Si vous envoyez un Encouragement au Membre de Holo Collab adverse, il sera en état de repos au tour suivant de l'adversaire et se déplacera en position arrière, rendant difficile l'utilisation efficace de l'Encouragement envoyé.",
+          "es": "Al principio, usa hBP01-104〈Ordinary Computer〉 o hBP05-074〈Friendly Computer〉 para desplegar Holomen Debut en el Escenario. Si vas segundo, el efecto Collab de hBP10-073〈Suzunari Suzuri〉 te permite enviar 1 carta de la parte superior del Mazo Cheer del oponente a su Holomen, y al mismo tiempo añadir 2〈Suzunari Suzuri〉de tu mazo a tu mano. Si envías Cheers al Holomen Collab del oponente, se moverá a la posición de Retaguardia en estado de descanso en el siguiente turno del oponente, lo que dificultará que se aprovechen de los Cheers enviados."
+        },
+        "phase": "early"
+      },
+      {
+        "text": {
+          "ja": "中盤はDebutホロメンを1stホロメンにBloomさせ、次のターンに活躍する2ndの〈鈴鳴つづり〉を手札に用意することを意識しましょう。hBP10-006〈鈴鳴つづり〉の推しスキルを使うことで、相手のホロメンにエール2枚を送りつつ2枚引くことができます。また、自分のステージのエールの数が相手より少ないなら、hBP10-074〈鈴鳴つづり〉のコラボエフェクトをより強力に使うことができる点にも注目です。hBP10-076〈鈴鳴つづり〉は、HPが高いBuzzホロメンなことに加えて、アーツによりデッキの上から4枚見て、〈鈴鳴つづり〉を手札に加えることができます。アーツを使い、ダメージを与えながら2ndの〈鈴鳴つづり〉を手札に加え、次のターンへの準備をしましょう。",
+          "zh-TW": "在中盤，請將Debut成員綻放為1st成員，並注意準備好能在下回合活躍的2nd〈鈴鳴つづり〉至手牌。使用hBP10-006〈鈴鳴つづり〉的推技能，可對對方成員送出2張吶喊並抽2張牌。此外，若我方舞台的吶喊數量比對方少，則能更強大地使用hBP10-074〈鈴鳴つづり〉的聯動效果，這一點也值得關注。hBP10-076〈鈴鳴つづり〉不僅是HP高的Buzz成員，還能透過藝能查看牌組上方4張牌，並將〈鈴鳴つづり〉加入手牌。請使用藝能，在造成傷害的同時將2nd〈鈴鳴つづり〉加入手牌，為下回合做準備。\n",
+          "en": "In the mid-game, Bloom Debut Holomen into 1st Holomen and aim to prepare 2nd <Suzunari Tsuzuri> in Hand for the next turn.\nBy using the Oshi Skill of hBP10-006 <Suzunari Tsuzuri>, you can send 2 Cheers to the opponent's Holomen and draw 2 cards.\nAlso, note that if the number of Cheers on your Stage is less than the opponent's, you can use the Collab Effect of hBP10-074 <Suzunari Tsuzuri> more powerfully.\nhBP10-076 <Suzunari Tsuzuri> has high HP as a Buzz Holomen, and additionally, its Arts allow you to look at the top 4 cards of the Deck and add <Suzunari Tsuzuri> to Hand.\nUse Arts, deal damage, and add 2nd <Suzunari Tsuzuri> to Hand to prepare for the next turn.",
+          "fr": "En milieu de partie, faites Bloom votre Membre de Holo Debut en Membre de Holo 1st et préparez-vous à utiliser le 〈Suzunari Suzume〉 2nd qui sera actif au tour suivant. En utilisant la Compétence Oshi de hBP10-006 〈Suzunari Suzume〉, vous pouvez envoyer 2 Encouragements à un Membre de Holo adverse tout en piochant 2 cartes. De plus, si le nombre d'Encouragements sur votre Scène est inférieur à celui de l'adversaire, vous pouvez utiliser l'effet Collab de hBP10-074 〈Suzunari Suzume〉 de manière plus puissante. hBP10-076 〈Suzunari Suzume〉 est un Membre de Holo Buzz avec des PV élevés, et en plus, ses Arts vous permettent de regarder les 4 cartes du dessus de votre deck et d'ajouter 〈Suzunari Suzume〉 à votre main. Utilisez ses Arts pour infliger des dégâts tout en ajoutant le 〈Suzunari Suzume〉 2nd à votre main, et préparez-vous pour le tour suivant.",
+          "es": "A mitad de partida, haz Bloom de Holomen Debut a Holomen 1st y prepárate para tener〈Suzunari Suzuri〉de 2nd en tu mano para el siguiente turno. Usando la Habilidad Oshi de hBP10-006〈Suzunari Suzuri〉, puedes enviar 2 Cheers a los Holomen del oponente y robar 2 cartas. Además, si el número de Cheers en tu Escenario es menor que el del oponente, puedes usar el efecto Collab de hBP10-074〈Suzunari Suzuri〉 de manera más poderosa. hBP10-076〈Suzunari Suzuri〉 es un Holomen Buzz con un HP alto, y además, sus Arts te permiten ver las 4 cartas superiores de tu mazo y añadir〈Suzunari Suzuri〉 a tu mano. Usa Arts, inflige daño y añade〈Suzunari Suzuri〉 de 2nd a tu mano para prepararte para el siguiente turno."
+        },
+        "phase": "mid"
+      },
+      {
+        "text": {
+          "ja": "終盤は2ndホロメンにBloomさせて強力なアーツを使いましょう。hBP10-078〈鈴鳴つづり〉は自分のステージのエールの数が相手より少ないなら受けるアーツダメージを-20できるので、相手のホロメンのアーツをしっかりと受け止めることができます。さらに、アーツは相手のステージにエールが5枚以上あると+50、7枚以上あると+80されます。相手のステージのエールをできるだけ増やしてからアーツを使いましょう。また、終盤はhBP10-006〈鈴鳴つづり〉のSP推しスキルで付いているエール1枚につき特殊ダメージ30を与えることができるので、SP推しスキルとアーツの両方を使って相手のホロメンを一斉にダウンさせることもできます。",
+          "zh-TW": "終盤時，請將2nd成員綻放，使用強力藝能。hBP10-078〈鈴鳴つづり〉若我方舞台的吶喊數量比對方少，則受到的藝能傷害-20，能確實承受對方成員的藝能。此外，若對方舞台有5張以上吶喊，藝能+50；若有7張以上，則+80。請盡量增加對方舞台的吶喊數量後再使用藝能。另外，終盤時透過hBP10-006〈鈴鳴つづり〉的SP推技能，每張附帶的吶喊可給予30點特殊傷害，因此可同時使用SP推技能與藝能，一舉擊倒對方成員。\n",
+          "en": "In the late game, Bloom into 2nd Holomen and use powerful Arts.\nhBP10-078 <Suzunari Tsuzuri> can reduce Arts damage taken by -20 if the number of Cheers on your Stage is less than the opponent's, allowing you to firmly withstand the opponent's Holomen's Arts.\nFurthermore, Arts are increased by +50 if there are 5 or more Cheers on the opponent's Stage, and by +80 if there are 7 or more.\nUse Arts after increasing the number of Cheers on the opponent's Stage as much as possible.\nAlso, in the late game, with the SP Oshi Skill of hBP10-006 <Suzunari Tsuzuri>, you can deal 30 special damage per attached Cheer, so you can aim to Down the opponent's Holomen simultaneously using both the SP Oshi Skill and Arts.",
+          "fr": "En fin de partie, faites Bloom en un Membre de Holo 2nd et utilisez des Arts puissants. hBP10-078 〈Suzunari Suzume〉 peut réduire les dégâts d'Arts reçus de -20 si le nombre d'Encouragements sur votre Scène est inférieur à celui de l'adversaire, vous permettant ainsi d'encaisser solidement les Arts des Membres de Holo adverses. De plus, les Arts sont augmentés de +50 s'il y a 5 ou plus Encouragements sur la Scène adverse, et de +80 s'il y en a 7 ou plus. Utilisez vos Arts après avoir augmenté autant que possible les Encouragements sur la Scène adverse. De plus, en fin de partie, grâce à la Compétence Oshi SP de hBP10-006 〈Suzunari Suzume〉, vous pouvez infliger 30 dégâts spéciaux par Encouragement attaché, vous permettant ainsi de K.O. simultanément les Membres de Holo adverses en utilisant à la fois la Compétence Oshi SP et les Arts.",
+          "es": "Al final de la partida, haz Bloom a Holomen 2nd y usa Arts poderosos. hBP10-078〈Suzunari Suzuri〉puede reducir el daño de Arts recibido en -20 si el número de Cheers en tu Escenario es menor que el del oponente, permitiéndote resistir firmemente los Arts de los Holomen del oponente. Además, sus Arts aumentan en +50 si hay 5 o más Cheers en el Escenario del oponente, y en +80 si hay 7 o más. ¡Usa Arts después de aumentar las Cheers en el Escenario del oponente tanto como sea posible! Además, al final de la partida, puedes infligir daño especial de 30 por cada Cheer adjunta con la Habilidad Oshi SP de hBP10-006〈Suzunari Suzuri〉, lo que te permite K.O.tear a múltiples Holomen del oponente simultáneamente usando tanto la Habilidad Oshi SP como Arts."
+        },
+        "phase": "late"
+      }
+    ],
+    "key_cards": [
+      {
+        "name": "Suzunari Tsuzuri [2nd]",
+        "card_id": "hBP10-078",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-078_RR.png",
+        "text": {
+          "ja": "ギフトで相手のホロメンのアーツダメージを防ぎ、アーツで相手のホロメンのダウンを狙うことができるこのデッキの要となる2ndホロメンです。常に相手のステージのエールの数を7枚以上にしておくことでアーツを最大限強力な状態に保つことができます。",
+          "zh-TW": "這是此牌組的關鍵2nd成員，能透過天賦防禦對方成員的藝能傷害，並透過藝能使對方成員被擊倒。只要持續將對方舞台的吶喊數量維持在7張以上，就能讓藝能保持在最強狀態。\n",
+          "en": "This is the core 2nd Holomen of this Deck, capable of preventing Arts damage to the opponent's Holomen with a Gift and aiming for the opponent's Holomen's Down with Arts.\nBy always keeping the number of Cheers on the opponent's Stage at 7 or more, you can maintain Arts at their maximum power.",
+          "fr": "C'est le Membre de Holo 2nd qui est le cœur de ce deck, capable de prévenir les dégâts d'Arts des Membres de Holo adverses avec un Don et de viser le K.O. des Membres de Holo adverses avec des Arts. En gardant toujours 7 ou plus Encouragements sur la Scène adverse, vous pouvez maintenir la puissance maximale de vos Arts.",
+          "es": "Es un Holomen 2nd clave en este mazo que puede prevenir el daño de Arts de los Holomen del oponente con un Don y apuntar a K.O.tear a los Holomen del oponente con Arts. Manteniendo siempre 7 o más Cheers en el Escenario del oponente, puedes mantener tus Arts en su estado más poderoso."
+        }
+      },
+      {
+        "name": "Suzunari Tsuzuri's Rifle",
+        "card_id": "hBP10-102",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-102_C.png",
+        "text": {
+          "ja": "アーツを+10しつつ、このカードが付いている1st以上の〈鈴鳴つづり〉がアーツを使った時、相手のエールが3枚以上付いているホロメン1人に特殊ダメージ20を与えることができます。アーツダメージに加えて〈鈴鳴つづり〉の能力でエールを付けた相手のホロメンにダメージを与えてダウンを狙いましょう。",
+          "zh-TW": "在提升藝能+10的同時，當裝備此卡片的1st以上〈鈴鳴つづり〉使用藝能時，可對對方有3張以上吶喊的1位成員給予20點特殊傷害。除了藝能傷害外，還可透過〈鈴鳴つづり〉的能力，對已附上吶喊的對方成員造成傷害並使其被擊倒。\n",
+          "en": "While increasing Arts by +10, when a 1st Generation or higher <Suzunari Tsuzuri> with this card attached uses Arts, you can deal 20 special damage to 1 opponent's Holomen with 3 or more Cheers attached.\nIn addition to Arts damage, aim for a Down by dealing damage to the opponent's Holomen with Cheers attached using <Suzunari Tsuzuri>'s ability.",
+          "fr": "Tout en augmentant les Arts de +10, lorsque le 〈Suzunari Suzume〉 1st ou supérieur auquel cette carte est attachée utilise des Arts, vous pouvez infliger 20 dégâts spéciaux à 1 Membre de Holo adverse qui a 3 ou plus Encouragements attachés. En plus des dégâts d'Arts, visez le K.O. des Membres de Holo adverses en infligeant des dégâts grâce à la capacité de 〈Suzunari Suzume〉 qui attache des Encouragements.",
+          "es": "Mientras aumentas tus Arts en +10, cuando un〈Suzunari Suzuri〉de 1st o superior al que está adjunta esta carta usa Arts, puedes infligir 20 de daño especial a 1 Holomen del oponente que tenga 3 o más Cheers adjuntas. Además del daño de Arts, apunta a K.O.tear al Holomen del oponente al que le has adjuntado Cheers usando la habilidad de〈Suzunari Suzuri〉."
+        }
+      }
+    ],
+    "date": "2026-12-16",
+    "source": "official",
+    "source_lang": "ja",
+    "deck_id": "official-hbp10-006"
+  },
+  {
+    "title": "Recommended Deck Introduction: Ichijou Ririka",
+    "description": "",
+    "url": "https://hololive-official-cardgame.com/deck/hbp10-005/",
+    "oshi": "Ichijou Ririka",
+    "oshi_card_id": "hBP10-005",
+    "oshi_image": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-005_OSR.png",
+    "main_deck": [
+      {
+        "card_id": "hBP04-032",
+        "count": 6,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP04-032_C_02.png"
+      },
+      {
+        "card_id": "hBP10-059",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-059_C.png"
+      },
+      {
+        "card_id": "hBP10-060",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-060_U.png"
+      },
+      {
+        "card_id": "hBP10-061",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-061_C.png"
+      },
+      {
+        "card_id": "hBP10-062",
+        "count": 3,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-062_U.png"
+      },
+      {
+        "card_id": "hBP10-063",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-063_R.png"
+      },
+      {
+        "card_id": "hBP10-064",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-064_U.png"
+      },
+      {
+        "card_id": "hBP10-065",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-065_RR.png"
+      },
+      {
+        "card_id": "hBP01-104",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+      },
+      {
+        "card_id": "hBP04-091",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP04/hBP04-091_U.png"
+      },
+      {
+        "card_id": "hBP08-096",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-096_U.png"
+      },
+      {
+        "card_id": "hBP08-101",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-101_U.png"
+      },
+      {
+        "card_id": "hBP10-097",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-097_U.png"
+      },
+      {
+        "card_id": "hBP10-098",
+        "count": 1,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-098_C.png"
+      }
+    ],
+    "cheer_deck": [
+      {
+        "card_id": "hY05-001",
+        "count": 20,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY05-001_C.png"
+      }
+    ],
+    "main_deck_count": 50,
+    "cheer_deck_count": 20,
+    "strategy": [
+      {
+        "text": {
+          "ja": "序盤はhBP01-104〈ふつうのパソコン〉を中心に、Debutホロメンをステージに展開していきましょう。後攻の場合、hBP10-060〈一条莉々華〉のコラボエフェクトで、デッキから1stの〈一条莉々華〉とhBP04-091〈限界飯〉をそれぞれ1枚手札に加えることができます。ライフが3より多い状態でターンを終える時は、hBP10-005〈一条莉々華〉の推しステージスキルにより自分のライフの上から1枚をエールデッキの下に戻すことを忘れないようにしましょう。",
+          "zh-TW": "在序盤，請以hBP01-104〈ふつうのパソコン〉為中心，將Debut成員展開至舞台。若為後攻，則可透過hBP10-060〈一条莉々華〉的聯動效果，分別從牌組中加入1張1st〈一条莉々華〉與hBP04-091〈限界飯〉至手牌。若結束回合時生命值大於3，請別忘了透過hBP10-005〈一条莉々華〉的推技能舞台效果，將我方生命值上方的1張牌送回吶喊牌組下方。\n",
+          "en": "In the early game, deploy Debut Holomen to the Stage, mainly using hBP01-104 <Ordinary Computer>.\nIf going second, the Collab Effect of hBP10-060 <Ichijou Ririka> allows you to add 1st <Ichijou Ririka> and hBP04-091 <Genkai Meshi> from the Deck to Hand, one of each.\nWhen ending your turn with Life greater than 3, don't forget to return 1 card from the top of your Life to the bottom of the Cheer Deck with the Oshi Stage Skill of hBP10-005 <Ichijou Ririka>.",
+          "fr": "En début de partie, concentrez-vous sur hBP01-104 〈Ordinary Computer〉 pour déployer vos Membres de Holo Debut sur la Scène. Si vous jouez en second, l'effet Collab de hBP10-060 〈Ichijo Ririka〉 vous permet d'ajouter respectivement 1 〈Ichijo Ririka〉 1st et 1 hBP04-091 〈Genkai Meshi〉 de votre deck à votre main. Lorsque vous terminez un tour avec plus de 3 PV, n'oubliez pas de renvoyer 1 de vos PV du dessus au bas du Deck d'encouragement grâce à la Compétence Oshi Scène de hBP10-005 〈Ichijo Ririka〉.",
+          "es": "Al principio, usa principalmente hBP01-104〈Ordinary Computer〉 para desplegar Holomen Debut en el Escenario. Si vas segundo, el efecto Collab de hBP10-060〈Ichijou Ririka〉 te permite añadir 1〈Ichijou Ririka〉de 1st y 1 hBP04-091〈Genkai Meshi〉de tu mazo a tu mano. Cuando termines el turno con más de 3 de Vida, ¡no olvides devolver 1 carta de la parte superior de tu Vida al fondo de tu Mazo Cheer según la Habilidad Oshi de Escenario de hBP10-005〈Ichijou Ririka〉!"
+        },
+        "phase": "early"
+      },
+      {
+        "text": {
+          "ja": "中盤はDebutホロメンを1stホロメンにBloomさせ、アーツを使いましょう。hBP04-091〈限界飯〉は、〈一条莉々華〉のアーツに必要な無色エールを-1することができるので、センターホロメンとコラボホロメンからアーツを使うことができるようになります。さらに、hBP04-091〈限界飯〉を使っていればhBP10-005〈一条莉々華〉の推しスキルで3枚引くことができます。hBP04-091〈限界飯〉を毎ターン使い続け、ホロパワーの準備ができたら推しスキルをこまめに使うことを心がけましょう。",
+          "zh-TW": "在中盤，請將Debut成員綻放為1st成員並使用藝能。hBP04-091〈限界飯〉能將〈一条莉々華〉藝能所需的無色吶喊-1，因此能從中心位成員與聯動成員使用藝能。此外，若使用hBP04-091〈限界飯〉，還能透過hBP10-005〈一条莉々華〉的推技能抽3張牌。請持續使用hBP04-091〈限界飯〉，並在準備好Holo Power後，勤於使用推技能。\n",
+          "en": "In the mid-game, Bloom Debut Holomen into 1st Holomen and use Arts.\nhBP04-091 <Genkai Meshi> can reduce the colorless Cheer required for <Ichijou Ririka>'s Arts by -1, allowing you to use Arts from the Center Holomen and Collab Holomen.\nFurthermore, if you use hBP04-091 <Genkai Meshi>, you can draw 3 cards with the Oshi Skill of hBP10-005 <Ichijou Ririka>.\nMake sure to use hBP04-091 <Genkai Meshi> every turn and frequently use your Oshi Skill when Holo Power is ready.",
+          "fr": "En milieu de partie, faites Bloom votre Membre de Holo Debut en Membre de Holo 1st et utilisez vos Arts. hBP04-091 〈Genkai Meshi〉 peut réduire de -1 les Encouragements incolores nécessaires aux Arts de 〈Ichijo Ririka〉, vous permettant ainsi d'utiliser les Arts à partir du Membre de Holo central et du Membre de Holo Collab. De plus, si vous utilisez hBP04-091 〈Genkai Meshi〉, vous pouvez piocher 3 cartes grâce à la Compétence Oshi de hBP10-005 〈Ichijo Ririka〉. Continuez à utiliser hBP04-091 〈Genkai Meshi〉 chaque tour et utilisez fréquemment votre Compétence Oshi une fois que vous avez préparé votre Holo Power.",
+          "es": "A mitad de partida, haz Bloom de Holomen Debut a Holomen 1st y usa Arts. hBP04-091〈Genkai Meshi〉 puede reducir en -1 los Cheers incoloros necesarios para los Arts de〈Ichijou Ririka〉, permitiéndote usar Arts desde el Holomen del Centro y el Holomen Collab. Además, si usas hBP04-091〈Genkai Meshi〉, puedes robar 3 cartas con la Habilidad Oshi de hBP10-005〈Ichijou Ririka〉. Asegúrate de usar hBP04-091〈Genkai Meshi〉 cada turno y de usar tu Habilidad Oshi con frecuencia una vez que tengas Holo Power preparada."
+        },
+        "phase": "mid"
+      },
+      {
+        "text": {
+          "ja": "終盤はhBP10-065〈一条莉々華〉のような強力な2ndホロメンにBloomさせてアーツを使いましょう。hBP10-065〈一条莉々華〉は、ブルームエフェクトで自分のライフが初期ライフから4以上減っている(残りのライフが6以下)状態だと相手のセンターホロメンのエール1枚をエールデッキの下に戻せるうえに、戻したならエール1枚をこのホロメンに送ることができます。このブルームエフェクトとhBP04-091〈限界飯〉を組み合わせることで非常に効率よくアーツを使うことができるようになります。さらに、アーツはライフが4以上減っていると+60、6以上減っていると+100されるので、終盤になればなるほど強力になっていきます。強力なアーツとhBP04-091〈限界飯〉の合わせ技で最後まで攻めきりましょう。",
+          "zh-TW": "終盤時，請將如hBP10-065〈一条莉々華〉等強力2nd成員綻放，使用藝能。hBP10-065〈一条莉々華〉的綻放效果，若我方生命值已比初始生命值減少4以上（剩餘生命值為6以下），則能將對方中心位成員的1張吶喊送回吶喊牌組下方，若成功送回，則可將1張吶喊送給此成員。此綻放效果與hBP04-091〈限界飯〉組合，能非常有效率地使用藝能。此外，若生命值已減少4以上，藝能+60；若減少6以上，則+100，因此越到終盤越強力。請以強力藝能與hBP04-091〈限界飯〉的組合技，一路進攻至最後。\n",
+          "en": "In the late game, Bloom into a powerful 2nd Holomen like hBP10-065 <Ichijou Ririka> and use Arts.\nhBP10-065 <Ichijou Ririka>, with its Bloom Effect, can return 1 Cheer from the opponent's Center Holomen to the bottom of the Cheer Deck if your Life has decreased by 4 or more from the initial Life (remaining Life is 6 or less), and if you do, you can send 1 Cheer to this Holomen.\nCombining this Bloom Effect with hBP04-091 <Genkai Meshi> allows for very efficient Arts usage.\nFurthermore, Arts are increased by +60 if Life has decreased by 4 or more, and by +100 if decreased by 6 or more, becoming more powerful as the game progresses.\nFinish the game with the combined power of strong Arts and hBP04-091 <Genkai Meshi>.",
+          "fr": "En fin de partie, faites Bloom en un Membre de Holo 2nd puissant comme hBP10-065 〈Ichijo Ririka〉 et utilisez ses Arts. hBP10-065 〈Ichijo Ririka〉, grâce à son effet Bloom, si vos PV sont réduits de 4 ou plus par rapport à vos PV de départ (il vous reste 6 PV ou moins), vous pouvez renvoyer 1 Encouragement du Membre de Holo central adverse au bas du Deck d'encouragement, et si vous le faites, vous pouvez envoyer 1 Encouragement à ce Membre de Holo. En combinant cet effet Bloom avec hBP04-091 〈Genkai Meshi〉, vous pourrez utiliser vos Arts très efficacement. De plus, les Arts sont augmentés de +60 si vos PV sont réduits de 4 ou plus, et de +100 s'ils sont réduits de 6 ou plus, devenant ainsi plus puissants à mesure que la partie avance. Attaquez jusqu'à la fin avec la combinaison des Arts puissants et de hBP04-091 〈Genkai Meshi〉.",
+          "es": "Al final de la partida, haz Bloom a un poderoso Holomen 2nd como hBP10-065〈Ichijou Ririka〉y usa Arts. hBP10-065〈Ichijou Ririka〉, con su efecto Bloom, puede devolver 1 Cheer del Holomen del Centro del oponente al fondo de tu Mazo Cheer si tu Vida ha disminuido en 4 o más desde la Vida inicial (Vida restante 6 o menos), y si lo hace, puede enviar 1 Cheer a este Holomen. Combinando este efecto Bloom con hBP04-091〈Genkai Meshi〉, podrás usar Arts de manera muy eficiente. Además, sus Arts aumentan en +60 si tu Vida ha disminuido en 4 o más, y en +100 si ha disminuido en 6 o más, volviéndose más poderosos cuanto más avanzado esté el juego. ¡Ataca hasta el final con la combinación de Arts poderosos y hBP04-091〈Genkai Meshi〉!"
+        },
+        "phase": "late"
+      }
+    ],
+    "key_cards": [
+      {
+        "name": "Ichijou Ririka [2nd]",
+        "card_id": "hBP10-065",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-065_RR.png",
+        "text": {
+          "ja": "このデッキの要となる2ndホロメンです。ブルームエフェクトで自分のライフが初期ライフから4以上減っている(残りのライフが6以下)状態だと相手のセンターホロメンのエール1枚をエールデッキの下に戻し、戻したならエールを1枚このホロメンに送ることができます。さらに、アーツはライフが4以上減っていると+60、6以上減っていると+100され、中盤は180、終盤には220にまでアーツを上昇させることができます。",
+          "zh-TW": "這是此牌組的關鍵2nd成員。透過綻放效果，若我方生命值已比初始生命值減少4以上（剩餘生命值為6以下），則可將對手中心位成員的1張吶喊送回吶喊牌組下方，若成功送回，則可將1張吶喊送給此成員。此外，若生命值已減少4以上，藝能+60；若減少6以上，則+100，在中盤可將藝能提升至180，終盤則可達220。\n",
+          "en": "This is the 2nd Holomen that is the core of this Deck. With the Bloom Effect, if your Life has decreased by 4 or more from the initial Life (remaining Life is 6 or less), you can return 1 Cheer from the opponent's Center Holomen to the bottom of the Cheer Deck, and if you do, you can send 1 Cheer to this Holomen.\nFurthermore, Arts are increased by +60 if Life has decreased by 4 or more, and by +100 if decreased by 6 or more, allowing Arts to increase to 180 in the mid-game and up to 220 in the late-game.",
+          "fr": "C'est le Membre de Holo 2nd qui est le cœur de ce deck. Avec son effet Bloom, si vos PV sont réduits de 4 ou plus par rapport à vos PV de départ (il vous reste 6 PV ou moins), vous pouvez renvoyer 1 Encouragement du Membre de Holo central adverse au bas du Deck d'encouragement, et si vous le faites, vous pouvez envoyer 1 Encouragement à ce Membre de Holo. De plus, les Arts sont augmentés de +60 si vos PV sont réduits de 4 ou plus, et de +100 s'ils sont réduits de 6 ou plus, permettant d'augmenter les Arts à 180 en milieu de partie et jusqu'à 220 en fin de partie.",
+          "es": "Es el Holomen 2nd que es la clave de este mazo. Con su efecto Bloom, si tu Vida ha disminuido en 4 o más desde la Vida inicial (Vida restante 6 o menos), puedes devolver 1 Cheer del Holomen del Centro del oponente al fondo de tu Mazo Cheer y, si lo haces, puedes enviar 1 Cheer a este Holomen. Además, sus Arts aumentan en +60 si tu Vida ha disminuido en 4 o más, y en +100 si ha disminuido en 6 o más, permitiendo que sus Arts aumenten a 180 a mitad de partida y hasta 220 al final de la partida."
+        }
+      },
+      {
+        "name": "Ichijou Ririka [1st]",
+        "card_id": "hBP10-061",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-061_C.png",
+        "text": {
+          "ja": "高いHPと2種類のアーツにより、中盤～終盤を支えてくれるカードです。アーツ「リスクをバネに」は、ライフが減っている終盤であればあるほど非常に強力に働きます。残りライフが2以下の時は2ndの〈一条莉々華〉だけでなく、このホロメンのアーツが輝くタイミングがあります。",
+          "zh-TW": "擁有高HP與2種藝能，是支撐中盤～終盤的卡片。藝能「將風險化為動力」在生命值減少的終盤時，會發揮極強的效果。當剩餘生命值為2以下時，不僅是2nd〈一条莉々華〉，此成員的藝能也會有發光發熱的時機。\n",
+          "en": "With high HP and two types of Arts, this card supports the mid-to-late game.\nThe Arts \"Risk as Springboard\" works extremely powerfully the lower your Life gets in the late game.\nWhen remaining Life is 2 or less, there are times when not only 2nd <Ichijou Ririka> but also this Holomen's Arts shine.",
+          "fr": "Avec ses PV élevés et ses 2 types d'Arts, c'est une carte qui soutient le milieu et la fin de partie. L'Art \"Risk as a Springboard\" est particulièrement puissant en fin de partie lorsque vos PV sont bas. Lorsque vos PV restants sont de 2 ou moins, il y a des moments où non seulement le 〈Ichijo Ririka〉 2nd, mais aussi les Arts de ce Membre de Holo brillent.",
+          "es": "Con su alto HP y 2 tipos de Arts, es una carta que te apoyará a mitad y final de partida. El Art \"Usando el Riesgo como Impulso\" es extremadamente poderoso cuanto más baja sea tu Vida al final de la partida. Cuando te queden 2 o menos de Vida, no solo〈Ichijou Ririka〉de 2nd, sino también los Arts de este Holomen tendrán un momento para brillar."
+        }
+      }
+    ],
+    "date": "2026-12-16",
+    "source": "official",
+    "source_lang": "ja",
+    "deck_id": "official-hbp10-005"
+  },
+  {
+    "title": "Recommended Deck Introduction: Urufuutei Raden",
+    "description": "",
+    "url": "https://hololive-official-cardgame.com/deck/hbp10-004/",
+    "oshi": "Urufuutei Raden",
+    "oshi_card_id": "hBP10-004",
+    "oshi_image": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-004_OSR.png",
+    "main_deck": [
+      {
+        "card_id": "hBP04-020",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP04-020_C_02.png"
+      },
+      {
+        "card_id": "hBP10-046",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-046_C.png"
+      },
+      {
+        "card_id": "hBP10-047",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-047_U.png"
+      },
+      {
+        "card_id": "hBP10-048",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-048_C.png"
+      },
+      {
+        "card_id": "hBP10-049",
+        "count": 3,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-049_U.png"
+      },
+      {
+        "card_id": "hBP10-050",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-050_R.png"
+      },
+      {
+        "card_id": "hBP10-051",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-051_U.png"
+      },
+      {
+        "card_id": "hBP10-052",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-052_RR.png"
+      },
+      {
+        "card_id": "hBP01-104",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+      },
+      {
+        "card_id": "hBP05-074",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_C.png"
+      },
+      {
+        "card_id": "hBP06-087",
+        "count": 1,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP06-087_U.png"
+      },
+      {
+        "card_id": "hBP07-094",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP07/hBP07-094_U.png"
+      },
+      {
+        "card_id": "hBP08-101",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-101_U.png"
+      },
+      {
+        "card_id": "hBP10-093",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-093_U.png"
+      },
+      {
+        "card_id": "hBP10-094",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-094_C.png"
+      }
+    ],
+    "cheer_deck": [
+      {
+        "card_id": "hY04-001",
+        "count": 20,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY04-001_C.png"
+      }
+    ],
+    "main_deck_count": 50,
+    "cheer_deck_count": 20,
+    "strategy": [
+      {
+        "text": {
+          "ja": "まずはゲームを開始する際に、hBP10-004〈儒烏風亭らでん〉の推しステージスキルでホロパワー10枚を用意しましょう。",
+          "zh-TW": "首先，在遊戲開始時，請透過hBP10-004〈儒烏風亭らでん〉的推技能舞台效果準備10張Holo Power。",
+          "en": "First, when starting the game, prepare 10 Holo Power with the Oshi Stage Skill of hBP10-004 <Uruu Futei Raden>.",
+          "fr": "Tout d'abord, au début de la partie, préparez 10 Holo Power grâce à la Compétence Oshi Scène de hBP10-004 〈Uruu Futei Raden〉.",
+          "es": "Primero, al comenzar el juego, prepara 10 cartas de Holo Power con la Habilidad Oshi de Escenario de hBP10-004〈Uruu Futei Raden〉."
+        }
+      },
+      {
+        "text": {
+          "ja": "序盤はhBP01-104〈ふつうのパソコン〉を中心に、Debutホロメンをステージに展開していきましょう。hBP10-047〈儒烏風亭らでん〉のコラボエフェクトはホロパワーを見て、その中から#文化を持つサポート1枚を手札に加えることができます。さらに後攻の場合は1枚引くことができるので、序盤はこのホロメンをコラボさせましょう。このデッキはゲーム開始時からホロパワーが10枚あるので、序盤から推しスキルを使ってカードを手札に加えましょう。もし推しスキルによってホロパワーからhBP10-052〈儒烏風亭らでん〉がアーカイブされた時は、ギフトによって手札に加えることができます。",
+          "zh-TW": "在序盤，請以hBP01-104〈ふつうのパソコン〉為中心，將Debut成員展開至舞台。hBP10-047〈儒烏風亭らでん〉的聯動效果可查看Holo Power，並從中加入1張擁有#文化特質的支援卡至手牌。此外，若為後攻則可抽1張牌，因此請在序盤聯動此成員。此牌組在遊戲開始時即有10張Holo Power，因此請從序盤開始使用推技能來加入卡片至手牌。若透過推技能將hBP10-052〈儒烏風亭らでん〉從Holo Power歸入存檔區時，可透過天賦加入手牌。\n",
+          "en": "In the early game, deploy Debut Holomen to the Stage, mainly using hBP01-104 <Ordinary Computer>.\nThe Collab Effect of hBP10-047 <Uruu Futei Raden> allows you to look at Holo Power and add 1 Support with #Culture from among them to Hand.\nFurthermore, if going second, you can draw 1 card, so Collab with this Holomen in the early game.\nThis Deck has 10 Holo Power from the start of the game, so use your Oshi Skill from the early game to add cards to Hand.\nIf hBP10-052 <Uruu Futei Raden> is Archived from Holo Power by your Oshi Skill, it can be added to Hand by Gift.",
+          "fr": "En début de partie, concentrez-vous sur hBP01-104 〈Ordinary Computer〉 pour déployer vos Membres de Holo Debut sur la Scène. L'effet Collab de hBP10-047 〈Uruu Futei Raden〉 vous permet de regarder votre Holo Power et d'ajouter 1 Support avec #Culture parmi eux à votre main. De plus, si vous jouez en second, vous pouvez piocher 1 carte, donc en début de partie, faites un Collab avec ce Membre de Holo. Ce deck a 10 Holo Power dès le début de la partie, donc utilisez votre Compétence Oshi dès le début pour ajouter des cartes à votre main. Si hBP10-052 〈Uruu Futei Raden〉 est archivé depuis Holo Power par votre Compétence Oshi, vous pouvez l'ajouter à votre main grâce à un Don.",
+          "es": "Al principio, usa principalmente hBP01-104〈Ordinary Computer〉 para desplegar Holomen Debut en el Escenario. El efecto Collab de hBP10-047〈Uruu Futei Raden〉 te permite ver tu Holo Power y añadir 1 Soporte con #Cultura de entre ellos a tu mano. Además, si vas segundo, puedes robar 1 carta, así que haz Collab con este Holomen al principio. Este mazo tiene 10 cartas de Holo Power al inicio del juego, así que usa tu Habilidad Oshi desde el principio para añadir cartas a tu mano. Si hBP10-052〈Uruu Futei Raden〉 se archiva desde Holo Power debido a tu Habilidad Oshi, puedes añadirla a tu mano gracias al Don."
+        },
+        "phase": "early"
+      },
+      {
+        "text": {
+          "ja": "中盤はDebutホロメンを1stホロメンにBloomさせましょう。hBP10-049〈儒烏風亭らでん〉のように、このデッキの主力となるホロメンはアーカイブに#文化を持つサポートが複数枚あるとより強力になります。#文化を持つhBP10-093〈儒烏風亭らでんの博物館巡り〉やhBP10-094〈儒烏風亭らでんの美術館巡り〉が手札にある場合は積極的に使いましょう。",
+          "zh-TW": "在中盤，請將Debut成員綻放為1st成員。如同hBP10-049〈儒烏風亭らでん〉，此牌組的主力成員在存檔區有多張擁有#文化特質的支援卡時會更加強大。若手牌中有擁有#文化特質的hBP10-093〈儒烏風亭らでんの博物館巡り〉或hBP10-094〈儒烏風亭らでんの美術館巡り〉，請積極使用。\n",
+          "en": "In the mid-game, Bloom Debut Holomen into 1st Holomen.\nLike hBP10-049 <Uruu Futei Raden>, the main Holomen of this Deck become more powerful if there are multiple Supports with #Culture in the Archive.\nIf you have hBP10-093 <Uruu Futei Raden's Museum Tour> or hBP10-094 <Uruu Futei Raden's Art Museum Tour> with #Culture in Hand, use them actively.",
+          "fr": "En milieu de partie, faites Bloom votre Membre de Holo Debut en Membre de Holo 1st. Comme pour hBP10-049 〈Uruu Futei Raden〉, les Membres de Holo principaux de ce deck deviennent plus puissants s'il y a plusieurs Supports avec #Culture dans votre Archive. Si vous avez hBP10-093 〈Uruu Futei Raden's Museum Tour〉 ou hBP10-094 〈Uruu Futei Raden's Art Museum Tour〉 avec #Culture dans votre main, utilisez-les activement.",
+          "es": "A mitad de partida, haz Bloom de Holomen Debut a Holomen 1st. Al igual que con hBP10-049〈Uruu Futei Raden〉, los Holomen principales de este mazo se vuelven más poderosos si hay varios Soportes con #Cultura en tu Archivo. Si tienes hBP10-093〈Uruu Futei Raden's Museum Tour〉 o hBP10-094〈Uruu Futei Raden's Art Museum Tour〉 con #Cultura en tu mano, ¡úsalo activamente!"
+        },
+        "phase": "mid"
+      },
+      {
+        "text": {
+          "ja": "終盤は2ndホロメンにBloomさせて強力なアーツを使いましょう。hBP10-052〈儒烏風亭らでん〉は勝利の鍵となる重要な2ndホロメンです。ホロパワー3枚をアーカイブし、アーカイブに#文化を持つサポートが5枚以上あるなら相手のDebut以外のホロメン2人に特殊ダメージ100を与えることができます。相手のセンターホロメンやコラボホロメンだけでなく、バックホロメンにも大ダメージを与えることができるので、このアーツを中心に相手のホロメンの一斉ダウンを狙いましょう。",
+          "zh-TW": "終盤時，請將2nd成員綻放，使用強力藝能。hBP10-052〈儒烏風亭らでん〉是決定勝負的關鍵2nd成員。歸入3張Holo Power至存檔區，若存檔區有5張以上擁有#文化特質的支援卡，則可對對方2位非Debut成員給予100點特殊傷害。此藝能不僅能對對方中心位成員與聯動成員造成傷害，也能對後方成員造成巨大傷害，請以此藝能為中心，以一舉擊倒對方成員為目標。\n",
+          "en": "In the late game, Bloom into 2nd Holomen and use powerful Arts.\nhBP10-052 <Uruu Futei Raden> is an important 2nd Holomen that is key to victory.\nBy archiving 3 Holo Power, if there are 5 or more Supports with #Culture in the Archive, you can deal 100 special damage to 2 of the opponent's non-Debut Holomen.\nThis Arts can deal massive damage not only to the opponent's Center and Collab Holomen but also to Back Holomen, so aim for simultaneous Down-ing of the opponent's Holomen centered around this Arts.",
+          "fr": "En fin de partie, faites Bloom en un Membre de Holo 2nd et utilisez des Arts puissants. hBP10-052 〈Uruu Futei Raden〉 est un Membre de Holo 2nd crucial pour la victoire. En archivant 3 Holo Power, si vous avez 5 ou plus Supports avec #Culture dans votre Archive, vous pouvez infliger 100 dégâts spéciaux à 2 Membres de Holo adverses autres que Debut. Vous pouvez infliger d'énormes dégâts non seulement aux Membres de Holo centraux et de Collab adverses, mais aussi aux Membres de Holo à l'arrière, donc visez le K.O. simultané des Membres de Holo adverses en vous concentrant sur ces Arts.",
+          "es": "Al final de la partida, haz Bloom a Holomen 2nd y usa Arts poderosos. hBP10-052〈Uruu Futei Raden〉es un Holomen 2nd crucial para la victoria. Al archivar 3 Holo Power, si hay 5 o más Soportes con #Cultura en tu Archivo, puedes infligir 100 de daño especial a 2 Holomen del oponente que no sean Debut. Puedes infligir un gran daño no solo a los Holomen del Centro y Collab del oponente, sino también a los Holomen de Retaguardia, así que apunta a K.O.tear a múltiples Holomen del oponente simultáneamente con estos Arts como centro."
+        },
+        "phase": "late"
+      }
+    ],
+    "key_cards": [
+      {
+        "name": "Urufuutei Raden [2nd]",
+        "card_id": "hBP10-052",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-052_RR.png",
+        "text": {
+          "ja": "ホロパワーからアーカイブに置かれた時にギフトによって手札に加えることができるので、hBP10-004〈儒烏風亭らでん〉の推しスキルとの相性が非常に良い1枚です。アーツはアーカイブに#文化を持つサポートが5枚以上あるなら相手のDebut以外のホロメン2人に特殊ダメージ100を与えることができるので、相手の強力なホロメンをダウンさせることはもちろん、バックホロメンに特殊ダメージを与えることができ、複数のホロメンを一斉にダウンさせることも可能です。",
+          "zh-TW": "從Holo Power歸入存檔區時，可透過天賦加入手牌，因此與hBP10-004〈儒烏風亭らでん〉的推技能相性極佳。藝能方面，若存檔區有5張以上擁有#文化特質的支援卡，則可對對方2位非Debut成員給予100點特殊傷害，不僅能擊倒對方強力成員，還能對後方成員給予特殊傷害，一次擊倒多位成員也是可能的。\n",
+          "en": "When placed in the Archive from Holo Power, it can be added to Hand by Gift, making it a card with excellent synergy with the Oshi Skill of hBP10-004 <Uruu Futei Raden>.\nArts can deal 100 special damage to 2 of the opponent's non-Debut Holomen if there are 5 or more Supports with #Culture in the Archive, making it possible to Down the opponent's powerful Holomen, as well as deal special damage to Back Holomen, and Down multiple Holomen simultaneously.",
+          "fr": "Lorsqu'elle est placée de Holo Power dans l'Archive, elle peut être ajoutée à votre main grâce à un Don, ce qui en fait une carte qui s'associe très bien avec la Compétence Oshi de hBP10-004 〈Uruu Futei Raden〉. Ses Arts peuvent infliger 100 dégâts spéciaux à 2 Membres de Holo adverses autres que Debut si vous avez 5 ou plus Supports avec #Culture dans votre Archive, vous permettant non seulement de K.O. les Membres de Holo adverses puissants, mais aussi d'infliger des dégâts spéciaux aux Membres de Holo à l'arrière, et de K.O. plusieurs Membres de Holo simultanément.",
+          "es": "Cuando se coloca en el Archivo desde Holo Power, se puede añadir a la mano gracias al Don, lo que la hace muy compatible con la Habilidad Oshi de hBP10-004〈Uruu Futei Raden〉. Sus Arts pueden infligir 100 de daño especial a 2 Holomen del oponente que no sean Debut si hay 5 o más Soportes con #Cultura en el Archivo, lo que no solo te permite K.O.tear a los poderosos Holomen del oponente, sino también infligir daño especial a los Holomen de Retaguardia, permitiéndote K.O.tear a múltiples Holomen simultáneamente."
+        }
+      },
+      {
+        "name": "Urufuutei Raden's Museum Tour",
+        "card_id": "hBP10-093",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-093_U.png",
+        "text": {
+          "ja": "#文化を持つサポートでありつつ、このデッキで大活躍するLIMITEDのサポートです。デッキを2枚引き、手札1枚をホロパワーにする能力に加え、アーカイブに#文化を持つサポートが3枚以上あるとエールデッキの上から1枚を自分の#ReGLOSSを持つホロメンに送ることができます。このデッキは常にホロパワーをたくさん使うデッキなので、このカードのようにホロパワーを追加できるカードは非常に重要です。手札に来た時は積極的に使いましょう。",
+          "zh-TW": "身為擁有#文化特質的支援卡，同時也是在此牌組中大放異彩的LIMITED支援卡。除了能讓你抽2張牌並將1張手牌變為Holo Power之外，若你的存檔區有3張以上擁有#文化特質的支援卡，還能從你的吶喊牌組上方送1張牌給擁有#ReGLOSS特質的成員。此牌組是個不斷消耗Holo Power的牌組，因此像這張卡一樣能補充Holo Power的卡片非常重要。來到手牌時請積極使用。",
+          "en": "While being a Support with #Culture, this is a LIMITED Support that is very active in this Deck. In addition to the ability to draw 2 cards and turn 1 card in Hand into Holo Power, if there are 3 or more Supports with #Culture in the Archive, you can send 1 card from the top of the Cheer Deck to your Member with #ReGLOSS.\nThis Deck is always a Deck that uses a lot of Holo Power, so cards that can add Holo Power like this card are extremely important. When it comes to Hand, let's actively use it.",
+          "fr": "En tant que Support avec #Culture, c'est un Support LIMITED qui sera très utile dans ce deck. En plus de sa capacité à piocher 2 cartes et à transformer 1 carte de votre main en Holo Power, si vous avez 3 ou plus Supports avec #Culture dans votre Archive, vous pouvez envoyer 1 carte du dessus de votre Deck d'encouragement à votre Membre de Holo avec #ReGLOSS. Ce deck utilise toujours beaucoup de Holo Power, donc les cartes qui peuvent ajouter du Holo Power, comme celle-ci, sont très importantes. N'hésitez pas à l'utiliser activement lorsqu'elle arrive dans votre main.",
+          "es": "Es un Soporte LIMITED que, además de ser un Soporte con #Cultura, es muy útil en este mazo. Además de su habilidad para robar 2 cartas y convertir 1 carta de tu mano en Holo Power, si tienes 3 o más Soportes con #Cultura en tu Archivo, puedes enviar 1 carta de la parte superior de tu Mazo Cheer a tu Holomen con #ReGLOSS. Este mazo utiliza mucha Holo Power constantemente, por lo que cartas que puedan añadir Holo Power, como esta, son muy importantes. ¡Úsala activamente cuando la tengas en tu mano!"
+        }
+      }
+    ],
+    "date": "2026-12-16",
+    "source": "official",
+    "source_lang": "ja",
+    "deck_id": "official-hbp10-004"
+  },
+  {
+    "title": "Recommended Deck Introduction: Aki Rosenthal",
+    "description": "",
+    "url": "https://hololive-official-cardgame.com/deck/hbp10-003/",
+    "oshi": "Aki Rosenthal",
+    "oshi_card_id": "hBP10-003",
+    "oshi_image": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-003_OSR.png",
+    "main_deck": [
+      {
+        "card_id": "hBP01-032",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP01-032_C_03.png"
+      },
+      {
+        "card_id": "hBP05-025",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-025_C.png"
+      },
+      {
+        "card_id": "hBP10-033",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-033_C.png"
+      },
+      {
+        "card_id": "hBP10-034",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-034_U.png"
+      },
+      {
+        "card_id": "hBP08-028",
+        "count": 1,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP08/hBP08-028_R.png"
+      },
+      {
+        "card_id": "hBP10-035",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-035_C.png"
+      },
+      {
+        "card_id": "hBP10-036",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-036_U.png"
+      },
+      {
+        "card_id": "hBP10-037",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-037_R.png"
+      },
+      {
+        "card_id": "hBP10-038",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-038_U.png"
+      },
+      {
+        "card_id": "hBP10-039",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-039_RR.png"
+      },
+      {
+        "card_id": "hSD14-010",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-010_C.png"
+      },
+      {
+        "card_id": "hBP01-104",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+      },
+      {
+        "card_id": "hBP05-080",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-080_U.png"
+      },
+      {
+        "card_id": "hBP10-100",
+        "count": 3,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-100_C.png"
+      },
+      {
+        "card_id": "hBP10-101",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-101_U.png"
+      }
+    ],
+    "cheer_deck": [
+      {
+        "card_id": "hY03-001",
+        "count": 20,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY03-001_C.png"
+      }
+    ],
+    "main_deck_count": 50,
+    "cheer_deck_count": 20,
+    "strategy": [
+      {
+        "text": {
+          "ja": "序盤はhBP01-104〈ふつうのパソコン〉を使ってDebutホロメンをステージに展開していきましょう。後攻の場合、hBP10-034〈アキ・ローゼンタール〉のコラボエフェクトでデッキから2ndの〈アキ・ローゼンタール〉とツールを1枚ずつ手札に加えることができます。ツールは、〈アキ・ローゼンタール〉を手札に加えることができるhBP10-101〈プテラノドン〉か終盤の要であるhBP10-100〈ティラノサウルス〉のどちらかを状況に応じて手札に加えましょう。",
+          "zh-TW": "在序盤，請使用hBP01-104〈ふつうのパソコン〉，將Debut成員展開至舞台。若為後攻，則可透過hBP10-034〈アキ・ローゼンタール〉的聯動效果，分別從牌組中加入1張2nd〈アキ・ローゼンタール〉與1張道具至手牌。道具方面，請視情況加入能將〈アキ・ローゼンタール〉加入手牌的hBP10-101〈プテラノドン〉，或是終盤的關鍵卡hBP10-100〈ティラノサウルス〉。\n",
+          "en": "In the early game, deploy Debut Holomen to the Stage using hBP01-104 <Ordinary Computer>.\nIf going second, the Collab Effect of hBP10-034 <Aki Rosenthal> allows you to add 2nd <Aki Rosenthal> and 1 Tool from the Deck to Hand, one of each.\nDepending on the situation, add either hBP10-101 <Pteranodon>, which can add <Aki Rosenthal> to Hand, or hBP10-100 <Tyrannosaurus>, the core of the late game, to Hand.",
+          "fr": "En début de partie, utilisez hBP01-104 〈Ordinary Computer〉 pour déployer vos Membres de Holo Debut sur la Scène. Si vous jouez en second, l'effet Collab de hBP10-034 〈Aki Rosenthal〉 vous permet d'ajouter respectivement 1 〈Aki Rosenthal〉 2nd et 1 Outil de votre deck à votre main. Ajoutez l'outil qui correspond le mieux à la situation : soit hBP10-101 〈Pteranodon〉, qui peut ajouter 〈Aki Rosenthal〉 à votre main, soit hBP10-100 〈Tyrannosaurus〉, qui est essentiel en fin de partie.",
+          "es": "Al principio, usa hBP01-104〈Ordinary Computer〉 para desplegar Holomen Debut en el Escenario. Si vas segundo, el efecto Collab de hBP10-034〈Aki Rosenthal〉 te permite añadir 1〈Aki Rosenthal〉de 2nd y 1 Herramienta de tu mazo a tu mano. Añade a tu mano la Herramienta que mejor se adapte a la situación: hBP10-101〈Pteranodon〉, que te permite añadir〈Aki Rosenthal〉a tu mano, o hBP10-100〈Tyrannosaurus〉, que es clave al final de la partida."
+        },
+        "phase": "early"
+      },
+      {
+        "text": {
+          "ja": "中盤はDebutホロメンを1stホロメンにBloomさせましょう。hBP10-101〈プテラノドン〉が手札にある場合は〈アキ・ローゼンタール〉に付けてコラボすることでデッキの上から4枚を見て、その中から〈アキ・ローゼンタール〉を手札に加えることができます。",
+          "zh-TW": "在中盤，請將Debut成員綻放為1st成員。若手牌中有hBP10-101〈プテラノドン〉，將其裝備在〈アキ・ローゼンタール〉上進行聯動，可查看牌組上方4張牌，並從中將〈アキ・ローゼンタール〉加入手牌。\n",
+          "en": "In the mid-game, Bloom Debut Holomen into 1st Holomen.\nIf you have hBP10-101 <Pteranodon> in Hand, attach it to <Aki Rosenthal> and Collab to look at the top 4 cards of the Deck, and add <Aki Rosenthal> from among them to Hand.",
+          "fr": "En milieu de partie, faites Bloom votre Membre de Holo Debut en Membre de Holo 1st. Si vous avez hBP10-101 〈Pteranodon〉 dans votre main, vous pouvez le coller à 〈Aki Rosenthal〉 pour un Collab, regarder les 4 cartes du dessus de votre deck, et ajouter 〈Aki Rosenthal〉 à votre main parmi elles.",
+          "es": "A mitad de partida, haz Bloom de Holomen Debut a Holomen 1st. Si tienes hBP10-101〈Pteranodon〉 en tu mano, puedes adjuntarlo a〈Aki Rosenthal〉para hacer Collab y ver las 4 cartas superiores de tu mazo, añadiendo〈Aki Rosenthal〉a tu mano."
+        },
+        "phase": "mid"
+      },
+      {
+        "text": {
+          "ja": "終盤に備えて2ndの〈アキ・ローゼンタール〉を手札に用意できるようにしておきましょう。また、hBP10-003〈アキ・ローゼンタール〉の推しスキルで異なるカード名の#恐竜を持つツール2枚をデッキから手札に加えることができます。hBP10-100〈ティラノサウルス〉とhBP10-101〈プテラノドン〉を手札に加えましょう。終盤は2ndの〈アキ・ローゼンタール〉にBloomさせ、hBP10-100〈ティラノサウルス〉を付けましょう。hBP10-100〈ティラノサウルス〉は、2ndの〈アキ・ローゼンタール〉に付いているとHPを+300できます。合計HP500のホロカ史上最高HPを誇る〈アキ・ローゼンタール〉で相手のホロメンからのアーツをしっかりと受け止めつつ、派手なアーツで相手のホロメンをダウンさせていきましょう。",
+          "zh-TW": "請準備好2nd〈アキ・ローゼンタール〉至手牌，以備終盤之用。此外，透過hBP10-003〈アキ・ローゼンタール〉的推技能，可從牌組中加入2張不同卡名的擁有#恐龍特質的道具至手牌。請將hBP10-100〈ティラノサウルス〉與hBP10-101〈プテラノドン〉加入手牌。終盤時，請將Debut成員綻放為1st成員，並裝備hBP10-100〈ティラノサウルス〉。hBP10-100〈ティラノサウルス〉若裝備在2nd〈アキ・ローゼンタール〉上，可使其HP+300。合計HP500，擁有hOCG史上最高HP的〈アキ・ローゼンタール〉，能確實承受對方成員的藝能，同時透過華麗的藝能擊倒對方成員。\n",
+          "en": "Prepare 2nd <Aki Rosenthal> in Hand for the late game.\nAlso, with the Oshi Skill of hBP10-003 <Aki Rosenthal>, you can add 2 Tools with #Dinosaur in their card names from the Deck to Hand. Add hBP10-100 <Tyrannosaurus> and hBP10-101 <Pteranodon> to Hand.\nIn the late game, Bloom into 2nd <Aki Rosenthal> and attach hBP10-100 <Tyrannosaurus>.\nhBP10-100 <Tyrannosaurus> increases HP by +300 when attached to 2nd <Aki Rosenthal>.\nWith <Aki Rosenthal>'s total HP of 500, the highest in HoloCa history, firmly withstand Arts from the opponent's Holomen while Down-ing the opponent's Holomen with flashy Arts.",
+          "fr": "Préparez le 〈Aki Rosenthal〉 2nd dans votre main pour la fin de partie. De plus, grâce à la Compétence Oshi de hBP10-003 〈Aki Rosenthal〉, vous pouvez ajouter 2 Outils avec #Dinosaur de noms de cartes différents de votre deck à votre main. Ajoutez hBP10-100 〈Tyrannosaurus〉 et hBP10-101 〈Pteranodon〉 à votre main. En fin de partie, faites Bloom en 〈Aki Rosenthal〉 2nd et attachez hBP10-100 〈Tyrannosaurus〉. hBP10-100 〈Tyrannosaurus〉 peut augmenter les PV de +300 s'il est attaché à 〈Aki Rosenthal〉 2nd. Avec les PV totaux de 500, les plus élevés de l'histoire de hOCG, 〈Aki Rosenthal〉 encaissera solidement les Arts des Membres de Holo adverses tout en K.O. les Membres de Holo adverses avec des Arts spectaculaires.",
+          "es": "Prepárate para tener〈Aki Rosenthal〉de 2nd en tu mano para el final de la partida. Además, con la Habilidad Oshi de hBP10-003〈Aki Rosenthal〉, puedes añadir 2 Herramientas con el nombre #Dinosaurio de diferente nombre desde tu mazo a tu mano. Añade hBP10-100〈Tyrannosaurus〉y hBP10-101〈Pteranodon〉a tu mano. Al final de la partida, haz Bloom a〈Aki Rosenthal〉de 2nd y adjúntale hBP10-100〈Tyrannosaurus〉. hBP10-100〈Tyrannosaurus〉aumenta el HP en +300 cuando está adjunto a〈Aki Rosenthal〉de 2nd. Con el HP total de 500, el HP más alto en la historia de hOCG, de〈Aki Rosenthal〉, resiste firmemente los Arts de los Holomen del oponente mientras los K.O.teas con Arts espectaculares."
+        },
+        "phase": "late"
+      }
+    ],
+    "key_cards": [
+      {
+        "name": "Aki Rosenthal",
+        "card_id": "hBP10-003",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-003_OSR.png",
+        "text": {
+          "ja": "推しスキルで異なるカード名の#恐竜を持つツール2枚をデッキから手札に加えることができます。このデッキにとって#恐竜を持つツールは非常に重要なので、手札にないようであれば積極的に使ってhBP10-100〈ティラノサウルス〉とhBP10-101〈プテラノドン〉を手札に加えておきましょう。SP推しスキルは、#恐竜のツールが付いていないセンターホロメンとコラボホロメンに特殊ダメージ100を与えることができます。自分のホロメンにはなるべくたくさん#恐竜のツールを付けておくことで、自分のホロメンを守りつつ相手のホロメンに大ダメージを与えることができます。",
+          "zh-TW": "透過推技能，可從牌組中加入2張不同卡名的擁有#恐龍特質的道具至手牌。由於擁有#恐龍特質的道具對此牌組而言非常重要，若手牌中沒有，請積極使用以加入hBP10-100〈ティラノサウルス〉與hBP10-101〈プテラノドン〉至手牌。SP推技能則能對未裝備擁有#恐龍特質道具的中心位成員與聯動成員給予100點特殊傷害。盡量在我方成員身上裝備大量擁有#恐龍特質的道具，即可在保護我方成員的同時，對對方成員造成巨大傷害。\n",
+          "en": "With the Oshi Skill, you can add 2 Tools with #Dinosaur in their card names from the Deck to Hand.\nTools with #Dinosaur are extremely important for this Deck, so if you don't have them in Hand, actively use this to add hBP10-100 <Tyrannosaurus> and hBP10-101 <Pteranodon> to Hand.\nThe SP Oshi Skill can deal 100 special damage to Center and Collab Holomen that do not have a #Dinosaur Tool attached.\nBy attaching as many #Dinosaur Tools as possible to your own Holomen, you can protect your Holomen while dealing massive damage to the opponent's Holomen.",
+          "fr": "Grâce à sa Compétence Oshi, vous pouvez ajouter 2 Outils avec #Dinosaur de noms de cartes différents de votre deck à votre main. Les Outils avec #Dinosaur sont très importants pour ce deck, donc si vous ne les avez pas en main, utilisez-la activement pour ajouter hBP10-100 〈Tyrannosaurus〉 et hBP10-101 〈Pteranodon〉 à votre main. La Compétence Oshi SP peut infliger 100 dégâts spéciaux aux Membres de Holo centraux et de Collab qui n'ont pas d'Outil #Dinosaur attaché. En attachant autant d'Outils #Dinosaur que possible à vos propres Membres de Holo, vous pouvez protéger vos Membres de Holo tout en infligeant d'énormes dégâts aux Membres de Holo adverses.",
+          "es": "Con su Habilidad Oshi, puedes añadir 2 Herramientas con el nombre #Dinosaurio de diferente nombre desde tu mazo a tu mano. Dado que las Herramientas con #Dinosaurio son muy importantes para este mazo, úsalas activamente si no las tienes en tu mano para añadir hBP10-100〈Tyrannosaurus〉y hBP10-101〈Pteranodon〉a tu mano. La Habilidad Oshi SP puede infligir 100 de daño especial a Holomen del Centro y Collab que no tengan Herramientas de #Dinosaurio adjuntas. Al adjuntar tantas Herramientas de #Dinosaurio como sea posible a tus propios Holomen, puedes proteger a tus Holomen mientras infliges un gran daño a los Holomen del oponente."
+        }
+      },
+      {
+        "name": "Tyrannosaurus",
+        "card_id": "hBP10-100",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-100_C.png",
+        "text": {
+          "ja": "2ndの〈アキ・ローゼンタール〉に付いているとHPを+300できます。2ndの〈アキ・ローゼンタール〉の元々のHPと合わせて500 の超高HPで相手のホロメンからのアーツダメージをしっかりと受け止めることができます。HPを大幅に上げることができる分、ダウンしてしまった時に自分のライフがさらに-2される点には注意しましょう。",
+          "zh-TW": "若裝備在2nd的〈アキ・ローゼンタール〉上，可使其HP+300。與2nd的〈アキ・ローゼンタール〉原有的HP合計為500，擁有超高HP，能確實承受對手成員的藝能傷害。雖然能大幅提升HP，但要注意在被擊倒時，我方生命值會再-2。",
+          "en": "When attached to 2nd <Aki Rosenthal>, you can increase HP by +300. Combined with the original HP of 2nd <Aki Rosenthal>, you can firmly withstand Arts damage from the opponent's Holomen with an extremely high HP of 500. While you can significantly increase HP, be aware that your Life will be further reduced by -2 when Downed.",
+          "fr": "Si elle est attachée à la 2nd 〈Aki Rosenthal〉, elle peut augmenter ses PV de +300. Combiné avec les PV d'origine de la 2nd 〈Aki Rosenthal〉, vous pouvez encaisser les dégâts d'Arts des Membres de Holo adverses avec des PV extrêmement élevés de 500. Bien que vous puissiez augmenter considérablement les PV, faites attention au fait que vos PV diminuent de -2 supplémentaires lorsque vous êtes K.O.",
+          "es": "Si está adjunta a la 2nd〈Aki Rosenthal〉, puedes aumentar su HP en +300. Combinado con el HP original de la 2nd〈Aki Rosenthal〉, puedes resistir firmemente el daño de Arts de los Holomen del oponente con un HP súper alto de 500. Dado que puedes aumentar significativamente el HP, ten cuidado con el hecho de que tu Vida se reducirá en -2 adicionales cuando te K.O. te."
+        }
+      }
+    ],
+    "date": "2026-12-16",
+    "source": "official",
+    "source_lang": "ja",
+    "deck_id": "official-hbp10-003"
+  },
+  {
+    "title": "Recommended Deck Introduction: Ayunda Risu",
+    "description": "",
+    "url": "https://hololive-official-cardgame.com/deck/hbp10-002/",
+    "oshi": "Ayunda Risu",
+    "oshi_card_id": "hBP10-002",
+    "oshi_image": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-002_OSR.png",
+    "main_deck": [
+      {
+        "card_id": "hBP03-073",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP03-073_C_02.png"
+      },
+      {
+        "card_id": "hBP10-020",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-020_C.png"
+      },
+      {
+        "card_id": "hBP10-021",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-021_U.png"
+      },
+      {
+        "card_id": "hBP03-076",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-076_U.png"
+      },
+      {
+        "card_id": "hBP09-089",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP09/hBP09-089_R.png"
+      },
+      {
+        "card_id": "hBP10-022",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-022_C.png"
+      },
+      {
+        "card_id": "hBP10-023",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-023_U.png"
+      },
+      {
+        "card_id": "hBP10-024",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-024_R.png"
+      },
+      {
+        "card_id": "hBP10-025",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-025_U.png"
+      },
+      {
+        "card_id": "hBP10-026",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-026_RR.png"
+      },
+      {
+        "card_id": "hSD14-010",
+        "count": 3,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD14/hSD14-010_C.png"
+      },
+      {
+        "card_id": "hBP01-104",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+      },
+      {
+        "card_id": "hBP05-074",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_C.png"
+      },
+      {
+        "card_id": "hBP06-095",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP06/hBP06-095_U.png"
+      },
+      {
+        "card_id": "hBP10-086",
+        "count": 1,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-086_B_U.png"
+      },
+      {
+        "card_id": "hBP10-096",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-096_C.png"
+      }
+    ],
+    "cheer_deck": [
+      {
+        "card_id": "hY02-001",
+        "count": 6,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY02-001_C.png"
+      },
+      {
+        "card_id": "hY04-001",
+        "count": 8,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY04-001_C.png"
+      },
+      {
+        "card_id": "hY06-001",
+        "count": 6,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD07/hY06-001_C.png"
+      }
+    ],
+    "main_deck_count": 50,
+    "cheer_deck_count": 20,
+    "strategy": [
+      {
+        "text": {
+          "ja": "hBP10-002〈アユンダ・リス〉の推しステージスキルによりエールステップを2回行うことができます。まずはセンターの〈アユンダ・リス〉にエールを送りましょう。その後、hBP01-104〈ふつうのパソコン〉やhBP05-074〈フレンドリーパソコン〉を使ってDebutホロメンをステージに展開していきましょう。後攻の場合、hBP10-021〈アユンダ・リス〉のコラボエフェクトで、エールデッキの上から2枚を見て1枚を自分のホロメンに送ることができます。",
+          "zh-TW": "透過hBP10-002〈アユンダ・リス〉的推技能舞台效果，可以進行2次吶喊階段。首先，請向中心位的〈アユンダ・リス〉送出吶喊。接著，使用hBP01-104〈ふつうのパソコン〉或hBP05-074〈フレンドリーパソコン〉，將Debut成員展開至舞台。若為後攻，則可透過hBP10-021〈アユンダ・リス〉的聯動效果，查看吶喊牌組上方2張牌並將其中1張送給我方成員。",
+          "en": "With the Oshi Stage Skill of hBP10-002 <Ayunda Risu>, you can perform Cheer Step twice. First, send Cheer to the Center <Ayunda Risu>. After that, let's deploy Debut Holomen to the Stage using hBP01-104 <Ordinary Computer> or hBP05-074 <Friendly Computer>.\nIf going second, the Collab Effect of hBP10-021 <Ayunda Risu> allows you to look at the top 2 cards of the Cheer Deck and send 1 to your Holomen.",
+          "fr": "Grâce à la Compétence Oshi Scène de hBP10-002 〈Ayunda Risu〉, vous pouvez effectuer 2 étapes d'encouragement. Tout d'abord, envoyez un Encouragement au Centre 〈Ayunda Risu〉. Ensuite, utilisez hBP01-104 〈Ordinary Computer〉 ou hBP05-074 〈Friendly Computer〉 pour déployer des Membres de Holo Debut sur la Scène. Si vous jouez en second, l'effet Collab de hBP10-021 〈Ayunda Risu〉 vous permet de regarder les 2 cartes du dessus du Deck d'encouragement et d'en envoyer 1 à votre Membre de Holo.",
+          "es": "Gracias a la Habilidad Oshi de Escenario de hBP10-002〈Ayunda Risu〉, puedes realizar el Paso Cheer 2 veces. Primero, envía Cheers a la〈Ayunda Risu〉 del Centro. Después, usa hBP01-104〈Ordinary Computer〉 o hBP05-074〈Friendly Computer〉 para desplegar Holomen Debut en el Escenario. Si vas segundo, el efecto Collab de hBP10-021〈Ayunda Risu〉 te permite ver las 2 cartas superiores de tu Mazo Cheer y enviar 1 a tu Holomen."
+        }
+      },
+      {
+        "text": {
+          "ja": "中盤はDebutホロメンを1stホロメンにBloomさせましょう。hBP10-023〈アユンダ・リス〉のアーツでさらにステージにエールを用意したり、hBP10-024〈アユンダ・リス〉のブルームエフェクトで2ndの〈アユンダ・リス〉を手札に準備できるようにしましょう。",
+          "zh-TW": "在中盤，請將Debut成員綻放為1st成員。透過hBP10-023〈アユンダ・リス〉的藝能進一步準備舞台上的吶喊，或透過hBP10-024〈アユンダ・リス〉的綻放效果，以便將2nd〈アユンダ・リス〉準備至手牌。\n",
+          "en": "In the mid-game, Bloom Debut Holomen into 1st Holomen.\nUse the Arts of hBP10-023 <Ayunda Risu> to further prepare Cheer on the Stage, or use the Bloom Effect of hBP10-024 <Ayunda Risu> to prepare 2nd <Ayunda Risu> in Hand.",
+          "fr": "En milieu de partie, faites Bloom votre Membre de Holo Debut en Membre de Holo 1st. Utilisez les Arts de hBP10-023 〈Ayunda Risu〉 pour préparer davantage d'Encouragements sur la Scène, ou utilisez l'effet Bloom de hBP10-024 〈Ayunda Risu〉 pour préparer le 〈Ayunda Risu〉 2nd dans votre main.",
+          "es": "A mitad de partida, haz Bloom de Holomen Debut a Holomen 1st. Usa los Arts de hBP10-023〈Ayunda Risu〉 para preparar más Cheers en el Escenario, o usa el efecto Bloom de hBP10-024〈Ayunda Risu〉 para poder preparar〈Ayunda Risu〉de 2nd en tu mano."
+        },
+        "phase": "mid"
+      },
+      {
+        "text": {
+          "ja": "終盤は2ndの〈アユンダ・リス〉にBloomさせ、さらに相手のホロメンのダウンを狙いましょう。このデッキの要であるhBP10-026〈アユンダ・リス〉は240の特大ダメージに加え、エールをすべてアーカイブすることでデッキから2枚引き、デッキの上から2枚をホロパワーにし、アーカイブからエール2枚を#ID1期生を持つホロメン1人に送ることができる破格のアーツを持っています。ステージのエールが少なくなってきたらhBP10-002〈アユンダ・リス〉の推しスキルを使いましょう。アーカイブの緑、青、黄エールをすべて自分のセンターホロメンに送ることができます。自分のステージにエールが10枚以上あると〈アユンダ・リス〉全員のアーツを+50することができるので、さらにアーツを強力にすることができます。常に破格の威力を持ったアーツを使い続けて相手のホロメンをダウンさせ、勝利を目指しましょう。",
+          "zh-TW": "終盤時，請將2nd〈アユンダ・リス〉綻放，並進一步以擊倒對方成員為目標。此牌組的關鍵卡hBP10-026〈アユンダ・リス〉擁有240點的特大傷害，此外，透過將所有吶喊歸入存檔區，還能從牌組抽2張牌、將牌組上方2張牌變為Holo Power，並從存檔區將2張吶喊送給1位擁有#ID1期生特質的成員，擁有破格的藝能。當舞台上的吶喊變少時，請使用hBP10-002〈アユンダ・リス〉的推技能。可將存檔區的綠、藍、黃吶喊全部送給我方中心位成員。若我方舞台有10張以上吶喊，則能使所有〈アユンダ・リス〉的藝能+50，進一步強化藝能。請持續使用擁有破格威力的藝能，擊倒對方成員並爭取勝利。\n",
+          "en": "In the late game, Bloom into 2nd <Ayunda Risu> and aim to Down the opponent's Holomen further.\nhBP10-026 <Ayunda Risu>, the core of this Deck, has an exceptional Arts that deals 240 massive damage, and by archiving all Cheer, you can draw 2 cards from the Deck, turn the top 2 cards of the Deck into Holo Power, and send 2 cards from the Archive to 1 Holomen with #ID1st Generation.\nWhen Cheer on the Stage becomes scarce, use the Oshi Skill of hBP10-002 <Ayunda Risu>.\nYou can send all Archive Green, Blue, and Yellow Cheers to your Center Holomen.\nIf there are 10 or more Cheers on your Stage, you can increase the Arts of all <Ayunda Risu> by +50, making Arts even more powerful.\nContinuously use Arts of exceptional power to Down the opponent's Holomen and aim for victory.",
+          "fr": "En fin de partie, faites Bloom en 〈Ayunda Risu〉 2nd et visez le K.O. des Membres de Holo adverses. hBP10-026 〈Ayunda Risu〉, le cœur de ce deck, possède des Arts exceptionnels qui infligent 240 dégâts massifs, et en archivant tous les Encouragements, vous pouvez piocher 2 cartes du deck, transformer les 2 cartes du dessus du deck en Holo Power, et envoyer 2 Encouragements de l'Archive à 1 Membre de Holo avec #ID1期生. Si les Encouragements sur la Scène diminuent, utilisez la Compétence Oshi de hBP10-002 〈Ayunda Risu〉. Vous pouvez envoyer tous les Encouragements verts, bleus et jaunes de l'Archive à votre Membre de Holo central. Si vous avez 10 ou plus Encouragements sur votre Scène, vous pouvez augmenter les Arts de tous les 〈Ayunda Risu〉 de +50, les rendant encore plus puissants. Continuez à utiliser des Arts d'une puissance exceptionnelle pour K.O. les Membres de Holo adverses et visez la victoire.",
+          "es": "Al final de la partida, haz Bloom a〈Ayunda Risu〉de 2nd y apunta a K.O.tear a los Holomen del oponente. hBP10-026〈Ayunda Risu〉, la clave de este mazo, tiene Arts con un daño masivo de 240, y al archivar todas tus Cheers, puedes robar 2 cartas de tu mazo, convertir las 2 cartas superiores de tu mazo en Holo Power, y enviar 2 Cheers del Archivo a 1 Holomen con #ID1st Gen. Si las Cheers en tu Escenario se agotan, usa la Habilidad Oshi de hBP10-002〈Ayunda Risu〉. Puedes enviar todas las Cheers verdes, azules y amarillas de tu Archivo a tu Holomen del Centro. Si tienes 10 o más Cheers en tu Escenario, puedes aumentar los Arts de todos los〈Ayunda Risu〉en +50, haciéndolos aún más poderosos. ¡Sigue usando Arts de poder sin precedentes para K.O.tear a los Holomen del oponente y apunta a la victoria!"
+        },
+        "phase": "late"
+      }
+    ],
+    "key_cards": [
+      {
+        "name": "Ayunda Risu [2nd]",
+        "card_id": "hBP10-026",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-026_RR.png",
+        "text": {
+          "ja": "240の特大アーツダメージに加え、エールすべてをアーカイブすることで「2枚引く」、「デッキの上から2枚をホロパワーにする」、「アーカイブのエール2枚を#ID1期生を持つホロメン1人に送る」能力を一気に使うことができます。アーツを使うためには緑、青、黄エールが2枚ずつ必要なのでhBP10-002〈アユンダ・リス〉の推しステージスキルやhBP03-076〈アユンダ・リス〉のブルームエフェクトなどのエールを増やすことが得意なカードと組み合わせてバランスよくエールを揃えましょう。",
+          "zh-TW": "除了240點的特大藝能傷害外，還能一口氣使用將所有吶喊歸入存檔區，並發動「抽2張牌」、「將牌組上方2張牌變為Holo Power」、「將存檔區的2張吶喊送給1位擁有#ID1期生特質的成員」等能力。發動藝能需要各2張綠、藍、黃吶喊，因此請與擅長增加吶喊的卡片組合，例如hBP10-002〈アユンダ・リス〉的推技能舞台效果或hBP03-076〈アユンダ・リス〉的綻放效果，來均衡地湊齊吶喊。",
+          "en": "In addition to 240 massive Arts damage, you can simultaneously use the abilities to \"draw 2 cards\", \"turn the top 2 cards of the Deck into Holo Power\", and \"send 2 cards from the Archive to 1 Member with #ID1st Generation\" by archiving all Cheer.\nTo use Arts, you need 2 each of Green, Blue, and Yellow Cheer, so let's combine it with cards good at increasing Cheer, such as the Oshi Stage Skill of hBP10-002 <Ayunda Risu> or the Bloom Effect of hBP03-076 <Ayunda Risu>, to balance Cheer.",
+          "fr": "En plus des 240 dégâts d'Arts massifs, vous pouvez utiliser simultanément toutes vos capacités \"piocher 2 cartes\", \"transformer les 2 cartes du dessus du deck en Holo Power\" et \"envoyer 2 cartes d'encouragement de l'Archive à 1 Membre de Holo avec #ID1期生\". Pour utiliser les Arts, vous avez besoin de 2 Encouragements verts, bleus et jaunes chacun. Assurez-vous donc de les combiner avec des cartes qui excellent à augmenter les Encouragements, comme la Compétence Oshi Scène de hBP10-002 〈Ayunda Risu〉 ou l'effet Bloom de hBP03-076 〈Ayunda Risu〉, pour obtenir un bon équilibre d'Encouragements.",
+          "es": "Además de un daño de Arts de 240, puedes usar todas tus Cheers al Archivo para activar simultáneamente las habilidades de \"robar 2 cartas\", \"convertir las 2 cartas superiores del mazo en Holo Power\" y \"enviar 2 Cheers del Archivo a 1 Holomen con #ID1st Gen\". Para usar Arts, necesitas 2 Cheers verdes, 2 azules y 2 amarillas, así que combínala con cartas que sean buenas para aumentar Cheers, como la Habilidad Oshi de Escenario de hBP10-002〈Ayunda Risu〉 o el efecto Bloom de hBP03-076〈Ayunda Risu〉, para conseguir un equilibrio de Cheers."
+        }
+      },
+      {
+        "name": "Ayunda Risu [1st/Buzz]",
+        "card_id": "hBP10-023",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-023_U.png",
+        "text": {
+          "ja": "中盤～終盤に活躍するBuzzホロメンです。アーツによりエールをさらに増やすことができるだけでなく、このホロメンに緑、青、黄エールが合計10枚以上付いているとアーツが+200されます。中盤はエールを増やす役割として活躍させながら、終盤はhBP10-002〈アユンダ・リス〉の推しスキルなどでエールをたくさん付けて相手のホロメンのダウンを狙うこともできます。",
+          "zh-TW": "這是活躍於中盤～終盤的Buzz成員。除了能透過藝能進一步增加吶喊外，若此成員身上合計有10張以上綠、藍、黃吶喊，藝能將+200。中盤時可使其活躍於增加吶喊的角色，終盤時則可透過hBP10-002〈アユンダ・リス〉的推技能等方式附上大量吶喊，以擊倒對方成員。\n",
+          "en": "This is a Buzz Holomen active in the mid-to-late game.\nNot only can you further increase Cheer with Arts, but if there are 10 or more Green, Blue, and Yellow Cheers attached to this Holomen, Arts are increased by +200.\nIn the mid-game, use it to increase Cheer, and in the late-game, use the Oshi Skill of hBP10-002 <Ayunda Risu> etc. to attach many Cheers and aim to Down the opponent's Holomen.",
+          "fr": "C'est un Membre de Holo Buzz qui sera actif en milieu et fin de partie. Non seulement ses Arts peuvent augmenter davantage les Encouragements, mais si vous avez 10 ou plus Encouragements verts, bleus et jaunes attachés à ce Membre de Holo, ses Arts sont augmentés de +200. En milieu de partie, il est utile pour augmenter les Encouragements, et en fin de partie, vous pouvez viser le K.O. des Membres de Holo adverses en attachant beaucoup d'Encouragements grâce à la Compétence Oshi de hBP10-002 〈Ayunda Risu〉, etc.",
+          "es": "Es un Holomen Buzz que es útil a mitad y final de partida. No solo puedes aumentar aún más tus Cheers con sus Arts, sino que sus Arts se incrementan en +200 si tienes 10 o más Cheers verdes, azules y amarillas combinadas adjuntas a este Holomen. A mitad de partida, úsalo para aumentar Cheers, y al final de la partida, puedes apuntar a K.O.tear a los Holomen del oponente adjuntando muchas Cheers con la Habilidad Oshi de hBP10-002〈Ayunda Risu〉, etc."
+        }
+      }
+    ],
+    "date": "2026-12-16",
+    "source": "official",
+    "source_lang": "ja",
+    "deck_id": "official-hbp10-002"
+  },
+  {
+    "title": "Recommended Deck Introduction: Shishiro Botan",
+    "description": "",
+    "url": "https://hololive-official-cardgame.com/deck/hbp10-001/",
+    "oshi": "Shishiro Botan",
+    "oshi_card_id": "hBP10-001",
+    "oshi_image": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-001_OSR.png",
+    "main_deck": [
+      {
+        "card_id": "hBP03-016",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP03-016_C_02.png"
+      },
+      {
+        "card_id": "hBP10-007",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-007_C.png"
+      },
+      {
+        "card_id": "hBP10-008",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-008_U.png"
+      },
+      {
+        "card_id": "hBP03-020",
+        "count": 3,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP03/hBP03-020_R.png"
+      },
+      {
+        "card_id": "hBP10-009",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-009_C.png"
+      },
+      {
+        "card_id": "hBP10-010",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-010_U.png"
+      },
+      {
+        "card_id": "hBP10-011",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-011_R.png"
+      },
+      {
+        "card_id": "hBP10-012",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-012_U.png"
+      },
+      {
+        "card_id": "hBP10-013",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-013_RR.png"
+      },
+      {
+        "card_id": "hSD01-017",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/hSD01-017_C.png"
+      },
+      {
+        "card_id": "hBP01-104",
+        "count": 3,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/hBP01-104_C.png"
+      },
+      {
+        "card_id": "hBP05-074",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-074_C.png"
+      },
+      {
+        "card_id": "hBP10-085",
+        "count": 2,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-085_C.png"
+      },
+      {
+        "card_id": "hBP05-080",
+        "count": 3,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP05/hBP05-080_U.png"
+      },
+      {
+        "card_id": "hBP10-092",
+        "count": 3,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-092_U.png"
+      },
+      {
+        "card_id": "hBP10-099",
+        "count": 4,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-099_C.png"
+      }
+    ],
+    "cheer_deck": [
+      {
+        "card_id": "hY01-001",
+        "count": 20,
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/hY01-001_C.png"
+      }
+    ],
+    "main_deck_count": 50,
+    "cheer_deck_count": 20,
+    "strategy": [
+      {
+        "text": {
+          "ja": "序盤はhBP01-104〈ふつうのパソコン〉やhBP05-074〈フレンドリーパソコン〉を使ってDebutホロメンをステージに展開していきましょう。後攻の場合、hBP10-008〈獅白ぼたん〉のコラボエフェクトで、デッキから、1st〈獅白ぼたん〉とhBP10-099〈獅白ぼたんのアケコン〉を1枚ずつ手札に加えることができます。hBP10-099〈獅白ぼたんのアケコン〉は、〈獅白ぼたん〉のアーツを上げることができるこのデッキのキーカードです。序盤からアーツを強化して積極的に攻めていきましょう。",
+          "zh-TW": "在序盤，請使用hBP01-104〈ふつうのパソコン〉或hBP05-074〈フレンドリーパソコン〉，將Debut成員展開至舞台。若為後攻，則可透過hBP10-008〈獅白ぼたん〉的聯動效果，從牌組中分別加入1張1st〈獅白ぼたん〉與hBP10-099〈獅白ぼたんのアケコン〉。hBP10-099〈獅白ぼたんのアケコン〉是能提升〈獅白ぼたん〉藝能的此牌組關鍵卡。請從序盤開始強化藝能，積極進攻。\n",
+          "en": "In the early game, deploy Debut Holomen to the Stage using hBP01-104 <Ordinary Computer> or hBP05-074 <Friendly Computer>.\nIf going second, the Collab Effect of hBP10-008 <Shishiro Botan> allows you to add 1st <Shishiro Botan> and hBP10-099 <Shishiro Botan's Arcade Controller> from the Deck to Hand, one of each.\n<Shishiro Botan's Arcade Controller> is the key card of this Deck that can increase <Shishiro Botan>'s Arts. Let's attack aggressively by strengthening Arts from the early game.",
+          "fr": "En début de partie, utilisez hBP01-104 〈Ordinary Computer〉 ou hBP05-074 〈Friendly Computer〉 pour déployer vos Membres de Holo Debut sur la Scène. Si vous jouez en second, l'effet Collab de hBP10-008 〈Shishiro Botan〉 vous permet d'ajouter respectivement 1 〈Shishiro Botan〉 1st et 1 hBP10-099 〈Shishiro Botan's Arcade Controller〉 de votre deck à votre main. hBP10-099 〈Shishiro Botan's Arcade Controller〉 est une carte clé de ce deck qui peut augmenter les Arts de 〈Shishiro Botan〉. Renforcez vos Arts dès le début et attaquez agressivement.",
+          "es": "Al principio, usa hBP01-104〈Ordinary Computer〉 o hBP05-074〈Friendly Computer〉 para desplegar Holomen Debut en el Escenario. Si vas segundo, el efecto Collab de hBP10-008〈Shishiro Botan〉 te permite añadir 1〈Shishiro Botan〉de 1st y 1〈Shishiro Botan's Arcade Stick〉de hBP10-099 desde tu mazo a tu mano. hBP10-099〈Shishiro Botan's Arcade Stick〉es una carta clave en este mazo que puede aumentar los Arts de〈Shishiro Botan〉. ¡Fortalece tus Arts desde el principio y ataca activamente!"
+        },
+        "phase": "early"
+      },
+      {
+        "text": {
+          "ja": "中盤はDebutホロメンを1stホロメンにBloomさせましょう。センターにhBP10-009〈獅白ぼたん〉、コラボにhBP10-011〈獅白ぼたん〉を用意できると非常に強力です。hBP10-011〈獅白ぼたん〉は、コラボエフェクトでデッキから〈獅白ぼたんのアケコン〉を〈獅白ぼたん〉に付けることができます。さらに、hBP10-011〈獅白ぼたん〉のアーツは2回連続で使うことができるので、コラボのhBP10-011〈獅白ぼたん〉でアーツを2回使った後にセンターのhBP10-009〈獅白ぼたん〉でアーツを1回使うことで大きなアーツダメージを与えることができます。この時、hBP10-001〈獅白ぼたん〉の推しステージスキルによって1枚引くことができるので、同時に手札を整えることもできます。",
+          "zh-TW": "在中盤，請將Debut成員綻放為1st成員。若能在中心位準備hBP10-009〈獅白ぼたん〉，聯動位準備hBP10-011〈獅白ぼたん〉，將會非常強大。hBP10-011〈獅白ぼたん〉的聯動效果能從牌組中將〈獅白ぼたんのアケコン〉裝備在〈獅白ぼたん〉身上。此外，hBP10-011〈獅白ぼたん〉的藝能可連續使用2次，因此在透過聯動的hBP10-011〈獅白ぼたん〉使用2次藝能後，再透過中心位的hBP10-009〈獅白ぼたん〉使用1次藝能，即可造成巨大的藝能傷害。此時，透過hBP10-001〈獅白ぼたん〉的推技能舞台效果可抽1張牌，同時也能整理手牌。\n",
+          "en": "In the mid-game, Bloom Debut Holomen into 1st Holomen.\nIt is extremely powerful if you can prepare hBP10-009 <Shishiro Botan> in the Center and hBP10-011 <Shishiro Botan> as Collab.\nhBP10-011 <Shishiro Botan> can attach <Shishiro Botan's Arcade Controller> from the Deck to <Shishiro Botan> with its Collab Effect.\nFurthermore, the Arts of hBP10-011 <Shishiro Botan> can be used twice consecutively, so by using Arts twice with the Collab hBP10-011 <Shishiro Botan>, and then using Arts once with the Center hBP10-009 <Shishiro Botan>, you can deal significant Arts damage.\nAt this time, you can also organize your Hand by drawing 1 card with the Oshi Stage Skill of hBP10-001 <Shishiro Botan>.",
+          "fr": "En milieu de partie, faites Bloom votre Membre de Holo Debut en Membre de Holo 1st. Il est extrêmement puissant si vous pouvez préparer hBP10-009 〈Shishiro Botan〉 au Centre et hBP10-011 〈Shishiro Botan〉 en Collab. hBP10-011 〈Shishiro Botan〉 peut attacher 〈Shishiro Botan's Arcade Controller〉 à 〈Shishiro Botan〉 grâce à son effet Collab. De plus, les Arts de hBP10-011 〈Shishiro Botan〉 peuvent être utilisés 2 fois de suite, donc après avoir utilisé les Arts 2 fois avec le Collab hBP10-011 〈Shishiro Botan〉, utilisez les Arts 1 fois avec le Centre hBP10-009 〈Shishiro Botan〉 pour infliger d'énormes dégâts d'Arts. À ce moment-là, grâce à la Compétence Oshi Scène de hBP10-001 〈Shishiro Botan〉, vous pouvez piocher 1 carte, vous permettant ainsi de réorganiser votre main en même temps.",
+          "es": "A mitad de partida, haz Bloom de Holomen Debut a Holomen 1st. Si puedes preparar hBP10-009〈Shishiro Botan〉 en el Centro y hBP10-011〈Shishiro Botan〉 como Collab, será extremadamente poderoso. hBP10-011〈Shishiro Botan〉 puede adjuntar〈Shishiro Botan's Arcade Stick〉a〈Shishiro Botan〉con su efecto Collab. Además, los Arts de hBP10-011〈Shishiro Botan〉 se pueden usar 2 veces consecutivas, por lo que después de usar Arts 2 veces con el Collab hBP10-011〈Shishiro Botan〉, puedes infligir un gran daño de Arts usando Arts 1 vez con el Centro hBP10-009〈Shishiro Botan〉. En este momento, puedes organizar tu mano al mismo tiempo, ya que puedes robar 1 carta con la Habilidad Oshi de Escenario de hBP10-001〈Shishiro Botan〉."
+        },
+        "phase": "mid"
+      },
+      {
+        "text": {
+          "ja": "終盤は2ndの〈獅白ぼたん〉にBloomさせ、4回アーツを使いましょう。hBP10-013〈獅白ぼたん〉は、このターンに使う3回目のアーツの時と4回目のアーツの時にそれぞれ特別な能力を発揮します。まずはhBP10-011〈獅白ぼたん〉やhBP10-012〈獅白ぼたん〉のように2回アーツが使えるコラボホロメンからアーツを2回、その後hBP10-013〈獅白ぼたん〉でアーツを2回使い、合計4回のアーツで大ダメージを与えましょう。4回目のアーツを使うことでhBP10-001〈獅白ぼたん〉の推しステージスキルでアーツをさらに+30することができます。4回目のアーツで相手のホロメンをダウンさせることが出来たらhBP10-001〈獅白ぼたん〉の推しスキルを使いましょう。自分のライフが2以上なら3枚引くことができるので、次のターンの安定性を確保できます。自分のライフが1なら相手のライフ-1できるので、ピンチな状況からの大逆転を狙うこともできます。",
+          "zh-TW": "終盤時，請將2nd〈獅白ぼたん〉綻放，並使用4次藝能。hBP10-013〈獅白ぼたん〉在該回合使用的第3次藝能與第4次藝能時，會分別發揮特殊能力。首先，請從能使用2次藝能的聯動成員，如hBP10-011〈獅白ぼたん〉或hBP10-012〈獅白ぼたん〉，使用2次藝能，接著再透過hBP10-013〈獅白ぼたん〉使用2次藝能，合計4次藝能給予大傷害。使用第4次藝能後，可透過hBP10-001〈獅白ぼたん〉的推技能舞台效果，使藝能再+30。若能透過第4次藝能擊倒對方成員，請使用hBP10-001〈獅白ぼたん〉的推技能。若我方生命值大於等於2，則可抽3張牌，確保下回合的穩定性。若生命值為1，則可使對方生命值-1，有機會從劣勢中大逆轉。\n",
+          "en": "In the late game, Bloom into 2nd <Shishiro Botan> and use Arts 4 times.\nhBP10-013 <Shishiro Botan> exhibits special abilities on the 3rd and 4th Arts used this turn.\nFirst, use Arts twice with Collab Holomen that can use Arts twice, such as hBP10-011 <Shishiro Botan> or hBP10-012 <Shishiro Botan>, then use Arts twice with hBP10-013 <Shishiro Botan> for a total of 4 Arts to deal massive damage.\nBy using the 4th Arts, you can further increase Arts by +30 with the Oshi Stage Skill of hBP10-001 <Shishiro Botan>.\nIf you can Down the opponent's Holomen with the 4th Arts, use the Oshi Skill of hBP10-001 <Shishiro Botan>.\nIf your Life is 2 or more, you can draw 3 cards, securing stability for the next turn.\nIf your Life is 1, you can reduce the opponent's Life by -1, allowing you to aim for a major comeback from a pinch situation.",
+          "fr": "En fin de partie, faites Bloom en 〈Shishiro Botan〉 2nd et utilisez les Arts 4 fois. hBP10-013 〈Shishiro Botan〉 déclenche des capacités spéciales lors de la 3ème et 4ème utilisation des Arts de ce tour. Tout d'abord, utilisez les Arts 2 fois avec un Membre de Holo Collab qui peut utiliser les Arts 2 fois, comme hBP10-011 〈Shishiro Botan〉 ou hBP10-012 〈Shishiro Botan〉, puis utilisez les Arts 2 fois avec hBP10-013 〈Shishiro Botan〉 pour infliger d'énormes dégâts avec un total de 4 utilisations d'Arts. En utilisant la 4ème Arts, vous pouvez augmenter davantage les Arts de +30 grâce à la Compétence Oshi Scène de hBP10-001 〈Shishiro Botan〉. Si vous parvenez à K.O. un Membre de Holo adverse avec la 4ème Arts, utilisez la Compétence Oshi de hBP10-001 〈Shishiro Botan〉. Si vous avez 2 PV ou plus, vous pouvez piocher 3 cartes, assurant la stabilité pour le tour suivant. Si vous avez 1 PV, vous pouvez réduire les PV adverses de -1, vous permettant de viser un retournement de situation depuis une position difficile.",
+          "es": "Al final de la partida, haz Bloom a〈Shishiro Botan〉de 2nd y usa Arts 4 veces. hBP10-013〈Shishiro Botan〉despliega habilidades especiales en el 3er y 4º Arts de este turno. Primero, usa Arts 2 veces con Holomen Collab que puedan usar Arts 2 veces, como hBP10-011〈Shishiro Botan〉o hBP10-012〈Shishiro Botan〉, y luego usa Arts 2 veces con hBP10-013〈Shishiro Botan〉para infligir un gran daño con un total de 4 Arts. Al usar el 4º Arts, puedes aumentar aún más los Arts en +30 con la Habilidad Oshi de Escenario de hBP10-001〈Shishiro Botan〉. Si puedes K.O.tear a los Holomen del oponente con el 4º Arts, usa la Habilidad Oshi de hBP10-001〈Shishiro Botan〉. Si tu Vida es 2 o más, puedes robar 3 cartas, asegurando la estabilidad para el siguiente turno. Si tu Vida es 1, puedes reducir la Vida del oponente en -1, lo que te permite apuntar a una gran remontada desde una situación desesperada."
+        },
+        "phase": "late"
+      }
+    ],
+    "key_cards": [
+      {
+        "name": "Shishiro Botan [2nd]",
+        "card_id": "hBP10-013",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-013_RR.png",
+        "text": {
+          "ja": "アーツを2回使えることに加え、このターンの3回目か4回目のアーツで大ダメージを与えることができる2ndホロメンです。毎ターン4回アーツを使うことができるとhBP10-001〈獅白ぼたん〉の推しステージスキルや推しスキルと相まって非常に強力に働きます。",
+          "zh-TW": "這是能使用2次藝能，並在該回合的第3次或第4次藝能給予大傷害的2nd成員。若每回合都能使用4次藝能，將與hBP10-001〈獅白ぼたん〉的推技能舞台效果及推技能相輔相成，發揮極強的效果。\n",
+          "en": "This is a 2nd Holomen that can deal massive damage with Arts on the 3rd or 4th Arts of this turn, in addition to being able to use Arts twice. If you can use Arts 4 times every turn, it works extremely powerfully in conjunction with the Oshi Stage Skill and Oshi Skill of hBP10-001 <Shishiro Botan>.",
+          "fr": "C'est un Membre de Holo 2nd qui peut utiliser les Arts 2 fois et infliger d'énormes dégâts avec la 3ème ou 4ème utilisation des Arts de ce tour. Si vous pouvez utiliser les Arts 4 fois par tour, cela fonctionnera de manière extrêmement puissante en combinaison avec la Compétence Oshi Scène et la Compétence Oshi de hBP10-001 〈Shishiro Botan〉.",
+          "es": "Es un Holomen 2nd que puede usar Arts 2 veces y además infligir un gran daño con el 3er o 4º Arts de este turno. Si puedes usar Arts 4 veces cada turno, funcionará de manera muy poderosa en combinación con la Habilidad Oshi de Escenario y la Habilidad Oshi de hBP10-001〈Shishiro Botan〉."
+        }
+      },
+      {
+        "name": "Shishiro Botan's Arcade Controller",
+        "card_id": "hBP10-099",
+        "imageUrl": "https://hololive-official-cardgame.com/wp-content/images/cardlist/hBP10/hBP10-099_C.png",
+        "text": {
+          "ja": "〈獅白ぼたん〉のアーツを+20することができるツールです。連続でアーツを使うことができる〈獅白ぼたん〉に付けると非常に強力に働きます。このツールが付いているホロメンがダウンしてしまっても手札を1枚アーカイブすることで手札に戻すことができるので、継続して〈獅白ぼたん〉のアーツを上げることができます。",
+          "zh-TW": "這是能讓〈獅白ぼたん〉的藝能+20的道具。若裝備在能連續使用藝能的〈獅白ぼたん〉身上，將會發揮極強的效果。即使裝備此道具的成員被擊倒，也能透過將1張手牌歸入存檔區來使其回到手牌，因此可以持續提升〈獅白ぼたん〉的藝能。\n",
+          "en": "This is a Tool that can increase the Arts of <Shishiro Botan> by +20. It works extremely powerfully when attached to <Shishiro Botan>, who can use Arts consecutively. Even if the Holomen with this Tool attached is Downed, you can return it to Hand by archiving 1 card from Hand, allowing you to continuously increase <Shishiro Botan>'s Arts.",
+          "fr": "C'est un outil qui peut augmenter les Arts de 〈Shishiro Botan〉 de +20. Il est extrêmement puissant lorsqu'il est attaché à 〈Shishiro Botan〉, qui peut utiliser les Arts en continu. Même si le Membre de Holo auquel cet outil est attaché est K.O., vous pouvez le remettre dans votre main en archivant 1 carte de votre main, vous permettant ainsi d'augmenter continuellement les Arts de 〈Shishiro Botan〉.",
+          "es": "Es una herramienta que puede aumentar los Arts de〈Shishiro Botan〉en +20. Es extremadamente poderosa cuando se adjunta a〈Shishiro Botan〉, que puede usar Arts de forma consecutiva. Incluso si el Holomen al que está adjunta esta herramienta es K.O.teado, puedes devolverla a tu mano archivando 1 carta de tu mano, lo que te permite aumentar continuamente los Arts de〈Shishiro Botan〉."
+        }
+      }
+    ],
+    "date": "2026-12-16",
+    "source": "official",
+    "source_lang": "ja",
+    "deck_id": "official-hbp10-001"
+  },
+  {
     "title": "Recommended Deck Introduction: Oozora Subaru",
     "description": "",
     "url": "https://hololive-official-cardgame.com/deck/hbp09-001/",
@@ -9828,21 +10782,21 @@
       },
       {
         "text": {
-          "ja": "中盤はDebutホロメンを1stホロメンへBloomさせていきましょう。hBP08-070〈一伊那尓栖〉のコラボエフェクトでこのデッキのキーカードであるhBP08-110〈Tacodachi〉をデッキから手札に加えることができます。〈Tacodachi〉は相手のセンターホロメンとコラボホロメンにすべての色を持たせることができるので、hBP08-071〈一伊那尓栖〉によって特殊ダメージを与えたり、hBP08-072〈一伊那尓栖〉のアーツをより強くすることができます。",
-          "zh-TW": "中盤請讓Debut成員綻放到1st成員。透過hBP08-070〈一伊那尓栖〉的聯動效果，可以從牌組中將這副牌組的關鍵卡片hBP08-110〈Tacodachi〉加入手牌。〈Tacodachi〉可以讓對手的中心成員和聯動成員擁有所有顏色，因此可以透過hBP08-071〈一伊那尓栖〉造成特殊傷害，或讓hBP08-072〈一伊那尓栖〉的藝能更強大。",
-          "en": "In the mid-game, Bloom Debut Holomen to 1st Holomen. The Collab Effect of hBP08-070 \"Inanisu\" allows you to add the key card of this Deck, hBP08-110 \"Tacodachi\", from the Deck to your Hand. \"Tacodachi\" can give all colors to the opponent's Center Holomen and Collab Holomen, allowing you to deal special damage with hBP08-071 \"Inanisu\" or strengthen the Arts of hBP08-072 \"Inanisu\".",
-          "fr": "Au milieu de partie, faites du Bloom sur vos membres Holomen Debut pour les transformer en membres Holomen de 1ère génération. Avec l'effet Collab de hBP08-070〈一伊那尓栖〉, vous pouvez ajouter à votre main hBP08-110〈Tacodachi〉, une carte clé de ce deck. 〈Tacodachi〉 peut donner toutes les couleurs aux membres Holomen du centre et de Collab de l'adversaire, ce qui permet d'infliger des dégâts spéciaux avec hBP08-071〈一伊那尓栖〉 ou de renforcer les Arts de hBP08-072〈一伊那尓栖〉.",
-          "es": "A mitad del juego, haz Bloom con Holomen de Debut a Holomen de 1st. Con el efecto de Collab de hBP08-070 〈Inanis Ina〉, puedes agregar hBP08-110 〈Tacodachi〉, la carta clave de este mazo, a tu mano. 〈Tacodachi〉 puede dar todos los colores a los Holomen centrales y de Collab del oponente, lo que te permite infligir daño especial con hBP08-071 〈Inanis Ina〉 o potenciar las Arts de hBP08-072 〈Inanis Ina〉."
+          "ja": "中盤はDebutホロメンを1stホロメンへBloomさせていきましょう。hBP08-070〈一伊那尓栖〉のコラボエフェクトでこのデッキのキーカードであるhBP08-110〈Takodachi〉をデッキから手札に加えることができます。〈Takodachi〉は相手のセンターホロメンとコラボホロメンにすべての色を持たせることができるので、hBP08-071〈一伊那尓栖〉によって特殊ダメージを与えたり、hBP08-072〈一伊那尓栖〉のアーツをより強くすることができます。",
+          "zh-TW": "在中盤，請將Debut成員綻放為1st成員。透過hBP08-070〈一伊那尓栖〉的聯動效果，能從牌組中將此牌組的關鍵卡hBP08-110〈Takodachi〉加入手牌。〈Takodachi〉能讓對方中心位成員與聯動成員擁有所有顏色，因此能透過hBP08-071〈一伊那尓栖〉給予特殊傷害，或使hBP08-072〈一伊那尓栖〉的藝能更加強大。\n",
+          "en": "In the mid-game, Bloom Debut Holomen into 1st Holomen.\nWith the Collab Effect of hBP08-070 <Inanis Nyan Nyan>, you can add hBP08-110 <Takodachi>, the key card of this Deck, from the Deck to Hand.\n<Takodachi> can give all colors to the opponent's Center Holomen and Collab Holomen, making it possible to deal special damage with hBP08-071 <Inanis Nyan Nyan> or strengthen the Arts of hBP08-072 <Inanis Nyan Nyan>.",
+          "fr": "En milieu de partie, faites Bloom votre Membre de Holo Debut en Membre de Holo 1st. Grâce à l'effet Collab de hBP08-070 〈Inanis〉, vous pouvez ajouter hBP08-110 〈Takodachi〉, une carte clé de ce deck, de votre deck à votre main. 〈Takodachi〉 peut donner toutes les couleurs aux Membres de Holo centraux et de Collab adverses, ce qui permet d'infliger des dégâts spéciaux avec hBP08-071 〈Inanis〉 ou de renforcer les Arts de hBP08-072 〈Inanis〉.",
+          "es": "A mitad de partida, haz Bloom de Holomen Debut a Holomen 1st. Con el efecto Collab de hBP08-070〈Inanisuna〉, puedes añadir la carta clave de este mazo, hBP08-110〈Takodachi〉, desde tu mazo a tu mano. 〈Takodachi〉puede dar todos los colores a los Holomen del Centro y Collab del oponente, lo que te permite infligir daño especial con hBP08-071〈Inanisuna〉 o hacer que los Arts de hBP08-072〈Inanisuna〉 sean más fuertes."
         },
         "phase": "mid"
       },
       {
         "text": {
-          "ja": "終盤は2ndホロメンの出番です。hBP08-074〈一伊那尓栖〉はブルームエフェクトによって相手の推しホロメンと異なる色を持つホロメンの数だけデッキを引くことができます。hBP08-073〈一伊那尓栖〉のコラボエフェクトやhBP08-110〈Tacodachi〉と合わせてできるだけ多くの相手ホロメンにすべての色を追加し、たくさんデッキを引きましょう。また、相手ホロメン全員が相手の推しホロメンと異なる色を持っているなら、hBP08-006〈一伊那尓栖〉の推しステージスキルにより自分の〈一伊那尓栖〉は全員、エールを必要とせずアーツを使うことができます。推しステージスキルを発揮させてセンター、コラボの両ポジションからアーツを使える状況を目指しましょう。",
-          "zh-TW": "終盤是2nd成員登場的時候了。hBP08-074〈一伊那尓栖〉透過綻放效果，可以根據對手擁有與對手主推不同顏色的成員數量抽牌。請結合hBP08-073〈一伊那尓栖〉的聯動效果和hBP08-110〈Tacodachi〉，盡可能讓更多對手成員擁有所有顏色，並大量抽牌。此外，如果對手所有成員都擁有與對手主推不同顏色，透過hBP08-006〈一伊那尓栖〉的推舞台技能，自己的所有〈一伊那尓栖〉都可以不需要吶喊使用藝能。請發揮推舞台技能，目標創造可以從中心和聯動兩個位置使用藝能的局面。",
-          "en": "In the late game, it's the 2nd Holomen's turn. hBP08-074 \"Inanisu\" allows you to draw cards equal to the number of Holomen with colors different from the opponent's Oshi Holomen through its Bloom Effect. By combining it with hBP08-073 \"Inanisu's\" Collab Effect and hBP08-110 \"Tacodachi\", add all colors to as many opponent Holomen as possible and draw many cards. Furthermore, if all opponent Holomen have colors different from the opponent's Oshi Holomen, your \"Inanisu\" can use Arts without Cheer thanks to hBP08-006 \"Inanisu's\" Oshi Stage Skill. Aim for a situation where you can use Arts from both Center and Collab positions by activating the Oshi Stage Skill.",
-          "fr": "En fin de partie, c'est le tour des membres Holomen de 2ème génération. hBP08-074〈一伊那尓栖〉 peut piocher des cartes égales au nombre de membres Holomen ayant une couleur différente de celle du membre Holomen Oshi adverse grâce à son effet Bloom. En combinant avec l'effet Collab de hBP08-073〈一伊那尓栖〉 et hBP08-110〈Tacodachi〉, ajoutez toutes les couleurs à autant de membres Holomen adverses que possible et piochez beaucoup de cartes. De plus, si tous les membres Holomen adverses ont une couleur différente de celle du membre Holomen Oshi adverse, grâce à la Compétence Oshi de Scène de hBP08-006〈一伊那尓栖〉, tous vos 〈一伊那尓栖〉 peuvent utiliser leurs Arts sans Encouragement. Visez une situation où vous pouvez utiliser vos Arts depuis les positions centrale et de Collab en activant votre Compétence Oshi de Scène.",
-          "es": "Al final del juego, es el turno de los Holomen de 2nd. hBP08-074 〈Inanis Ina〉 puede robar cartas de tu mazo igual a la cantidad de Holomen cuyos colores son diferentes a los del Oshi Holomen del oponente, gracias a su efecto Bloom. Al combinarlo con el efecto de Collab de hBP08-073 〈Inanis Ina〉 y hBP08-110 〈Tacodachi〉, agrega todos los colores a tantos Holomen del oponente como sea posible y roba muchas cartas. Además, si todos los Holomen del oponente tienen colores diferentes a los del Oshi Holomen del oponente, todos tus 〈Inanis Ina〉 pueden usar Arts sin necesidad de Cheer gracias a la Habilidad Oshi Stage de hBP08-006 〈Inanis Ina〉. ¡Apunta a una situación en la que puedas usar Arts desde ambas posiciones, central y de Collab, activando tu Habilidad Oshi Stage!"
+          "ja": "終盤は2ndホロメンの出番です。hBP08-074〈一伊那尓栖〉はブルームエフェクトによって相手の推しホロメンと異なる色を持つホロメンの数だけデッキを引くことができます。hBP08-073〈一伊那尓栖〉のコラボエフェクトやhBP08-110〈Takodachi〉と合わせてできるだけ多くの相手ホロメンにすべての色を追加し、たくさんデッキを引きましょう。また、相手ホロメン全員が相手の推しホロメンと異なる色を持っているなら、hBP08-006〈一伊那尓栖〉の推しステージスキルにより自分の〈一伊那尓栖〉は全員、エールを必要とせずアーツを使うことができます。推しステージスキルを発揮させてセンター、コラボの両ポジションからアーツを使える状況を目指しましょう。",
+          "zh-TW": "終盤時是2nd成員的登場時機。hBP08-074〈一伊那尓栖〉透過綻放效果，能抽出與對方推成員不同顏色的成員數量相同的牌。請與hBP08-073〈一伊那尓栖〉的聯動效果及hBP08-110〈Takodachi〉組合，盡量對更多對方成員加入所有顏色，並大量抽牌。此外，若所有對方成員都擁有與對方推成員不同的顏色，則透過hBP08-006〈一伊那尓栖〉的推技能舞台效果，我方所有〈一伊那尓栖〉皆可不需吶喊即可使用藝能。請以發動推技能舞台效果，使中心位與聯動位皆能使用藝能的狀況為目標。\n",
+          "en": "In the late game, it's the 2nd Holomen's turn.\nhBP08-074 <Inanis Nyan Nyan> can draw cards equal to the number of Holomen with colors different from the opponent's Oshi Holomen due to its Bloom Effect.\nCombine it with the Collab Effect of hBP08-073 <Inanis Nyan Nyan> and hBP08-110 <Takodachi> to add all colors to as many opponent's Holomen as possible and draw many cards.\nAlso, if all opponent's Holomen have colors different from the opponent's Oshi Holomen, with the Oshi Stage Skill of hBP08-006 <Inanis Nyan Nyan>, all your <Inanis Nyan Nyan> can use Arts without requiring Cheer.\nAim for a situation where you can use Arts from both Center and Collab positions by activating the Oshi Stage Skill.",
+          "fr": "En fin de partie, c'est le tour des Membres de Holo 2nd. hBP08-074 〈Inanis〉, grâce à son effet Bloom, vous permet de piocher autant de cartes que le nombre de Membres de Holo ayant une couleur différente de celle du Membre de Holo Oshi adverse. En combinaison avec l'effet Collab de hBP08-073 〈Inanis〉 et hBP10-110 〈Takodachi〉, ajoutez toutes les couleurs à autant de Membres de Holo adverses que possible et piochez beaucoup de cartes. De plus, si tous les Membres de Holo adverses ont une couleur différente de celle du Membre de Holo Oshi adverse, grâce à la Compétence Oshi Scène de hBP08-006 〈Inanis〉, tous vos 〈Inanis〉 peuvent utiliser leurs Arts sans nécessiter d'Encouragement. Visez une situation où vous pouvez utiliser les Arts depuis les deux positions, Centre et Collab, en activant la Compétence Oshi Scène.",
+          "es": "Al final de la partida, es el turno de los Holomen 2nd. hBP08-074〈Inanisuna〉puede robar cartas de tu mazo tantas veces como el número de Holomen que tengan un color diferente al Holomen Oshi del oponente, gracias a su efecto Bloom. Combínalo con el efecto Collab de hBP08-073〈Inanisuna〉 y hBP10-110〈Takodachi〉 para añadir todos los colores a tantos Holomen del oponente como sea posible y robar muchas cartas. Además, si todos los Holomen del oponente tienen un color diferente al Holomen Oshi del oponente, todos tus〈Inanisuna〉pueden usar Arts sin necesidad de Cheers, gracias a la Habilidad Oshi de Escenario de hBP08-006〈Inanisuna〉. ¡Apunta a una situación en la que puedas usar Arts desde ambas posiciones, Centro y Collab, activando tu Habilidad Oshi de Escenario!"
         },
         "phase": "late"
       }
@@ -10709,7 +11663,7 @@
     "deck_id": "official-hbp08_001"
   },
   {
-    "title": "Recommended Deck Introduction \"Nekomata Okayu Deck\"",
+    "title": "Recommended Deck Introduction: Nekomata Okayu",
     "description": "",
     "url": "https://hololive-official-cardgame.com/deck/hpb05_004/",
     "oshi": "Nekomata Okayu",
@@ -10839,7 +11793,7 @@
     "deck_id": "official-hpb05_004"
   },
   {
-    "title": "Recommended Deck Introduction \"Nerissa Ravencroft Deck\"",
+    "title": "Recommended Deck Introduction: Nerissa Ravencroft",
     "description": "",
     "url": "https://hololive-official-cardgame.com/deck/hpb05_006/",
     "oshi": "Nerissa Ravencroft",
