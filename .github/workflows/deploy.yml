@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 60
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     outputs:
       health_checked: ${{ steps.health.outputs.checked }}
       stale_sources: ${{ steps.health.outputs.report }}
@@ -229,8 +229,23 @@ jobs:
         with:
           path: web
 
+      # deploy-pages looks the artifact up a few hundred ms after the upload
+      # finalizes and the listing sometimes lags, failing with `No artifacts
+      # named "github-pages"` (actions/deploy-pages#451). Re-running the job
+      # can't recover (it then finds two artifacts), so retry in-job after a
+      # wait instead.
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait for artifact listing to catch up
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Retry deploy to GitHub Pages
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
 
   alert-on-failure:
