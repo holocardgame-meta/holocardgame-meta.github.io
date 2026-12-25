@@ -230,6 +230,11 @@ const CARD_COLOR_HEX = {
   other:  '#888888',
 };
 
+// One body builder per group (by data-group index), nulled once that body is in the DOM.
+let _groupBodies = [];
+let _lazyContainer = null;
+let _findBound = false;
+
 export function renderTournamentView(container, decklogDecks, cardsData) {
   const cardsMap = {};
   if (cardsData) {
@@ -275,7 +280,6 @@ export function renderTournamentView(container, decklogDecks, cardsData) {
   let html = '';
 
   const today = new Date().toISOString().slice(0, 10);
-  const usageRendered = new Set();
 
   // Group sub-events back under their parent tournament name (everything before the first " - ").
   // e.g. "WGP25-26 Fukuoka - 個人戦 - A Block" → group "WGP25-26 Fukuoka".
@@ -291,68 +295,33 @@ export function renderTournamentView(container, decklogDecks, cardsData) {
     if (!groups[groupKey].location && data.location) groups[groupKey].location = data.location;
   }
 
+  // Each usage-rate chart is shown once, on the first event (in list order)
+  // it matches. Decided here because group bodies are built later, in
+  // whatever order the visitor opens them.
+  const usageByEvent = new Map();
+  const usageAssigned = new Set();
+  for (const groupKey of groupOrder) {
+    for (const [event] of groups[groupKey].events) {
+      const usageKey = _findUsageKey(event);
+      if (usageKey && !usageAssigned.has(usageKey)) {
+        usageAssigned.add(usageKey);
+        usageByEvent.set(event, usageKey);
+      }
+    }
+  }
+
+  // Only the group headers are rendered now. The ~6,000 deck cards are ~64k
+  // DOM nodes; building and styling them all up front (inside collapsed
+  // <details>) blocked the main thread for seconds on a phone, so a group's
+  // body is built the first time it opens — see _fillGroup.
+  _groupBodies = groupOrder.map(groupKey =>
+    () => _buildGroupBody(groupKey, groups[groupKey], { today, cardsMap, usageByEvent }));
+
   for (let gi = 0; gi < groupOrder.length; gi++) {
     const groupKey = groupOrder[gi];
     const group = groups[groupKey];
     const totalDecks = group.events.reduce((sum, [, d]) => sum + d.decks.length, 0);
     const isUpcomingGroup = group.date > today;
-    const subSectionCount = group.events.length;
-    const showInnerHeader = subSectionCount > 1; // single-section groups don't need the redundant inner header
-
-    let innerHtml = '';
-    for (const [event, { decks, date, location }] of group.events) {
-      const isUpcoming = date > today;
-      const statusBadge = isUpcoming
-        ? `<span class="tournament-event-status upcoming">${t('tournament_upcoming')}</span>`
-        : '';
-
-      const locationHtml = (showInnerHeader && location)
-        ? `<span class="tournament-event-location">${_esc(location)}</span>`
-        : '';
-
-      const usageKey = _findUsageKey(event);
-      let usageHtml = '';
-      if (usageKey && !usageRendered.has(usageKey)) {
-        usageRendered.add(usageKey);
-        usageHtml = _renderUsageChart(USAGE_RATE_DATA[usageKey]);
-      }
-
-      // Sub-section label is the part of the event name AFTER the group prefix (e.g. "個人戦 - A Block").
-      const subLabel = event.startsWith(groupKey + ' - ') ? event.slice(groupKey.length + 3) : event;
-      const innerHeader = showInnerHeader
-        ? `<div class="tournament-event-header tournament-subsection-header">
-            <span class="tournament-event-name">${_esc(subLabel)}</span>
-            ${locationHtml}
-            ${statusBadge}
-            ${decks.length ? `<span class="tournament-event-count">${decks.length} ${_esc(t('decks_count'))}</span>` : ''}
-          </div>`
-        : '';
-
-      // Split decks into 本戦 (finals) vs 予選ラウンド (qualifier round) when both exist.
-      const mainEventDecks = decks.filter(d => !(d.placement || '').includes('Qualifier'));
-      const qualifierDecks = decks.filter(d =>  (d.placement || '').includes('Qualifier'));
-      let decksHtml;
-      if (mainEventDecks.length && qualifierDecks.length) {
-        decksHtml = `
-          <div class="tournament-subsection-label">${t('tournament_main_event')}</div>
-          <div class="tournament-deck-grid">${mainEventDecks.map(deck => renderTournamentDeckCard(deck, cardsMap)).join('')}</div>
-          <div class="tournament-subsection-label">${t('tournament_qualifier')}</div>
-          <div class="tournament-deck-grid">${qualifierDecks.map(deck => renderTournamentDeckCard(deck, cardsMap)).join('')}</div>
-        `;
-      } else if (decks.length) {
-        decksHtml = `<div class="tournament-deck-grid">${decks.map(deck => renderTournamentDeckCard(deck, cardsMap)).join('')}</div>`;
-      } else {
-        decksHtml = `<div class="tournament-no-deck-placeholder">${isUpcoming ? t('tournament_upcoming_msg') : t('tournament_no_deck_data')}</div>`;
-      }
-
-      innerHtml += `
-        <section class="tournament-event-section${isUpcoming ? ' upcoming-event' : ''}">
-          ${innerHeader}
-          ${usageHtml}
-          ${decksHtml}
-        </section>
-      `;
-    }
 
     const groupStatusBadge = isUpcomingGroup
       ? `<span class="tournament-event-status upcoming">${t('tournament_upcoming')}</span>`
@@ -369,19 +338,118 @@ export function renderTournamentView(container, decklogDecks, cardsData) {
     ].filter(Boolean).join('');
 
     html += `
-      <details class="tournament-group${isUpcomingGroup ? ' upcoming-event' : ''}">
+      <details class="tournament-group${isUpcomingGroup ? ' upcoming-event' : ''}" data-group="${gi}">
         <summary class="tournament-group-header">
           <span class="tournament-group-name">${_esc(groupKey)}</span>
           ${metaBits ? `<span class="tournament-group-meta">${metaBits}</span>` : ''}
         </summary>
-        <div class="tournament-group-body">
-          ${innerHtml}
-        </div>
+        <div class="tournament-group-body"></div>
       </details>
     `;
   }
 
   container.innerHTML = html;
+  _bindLazyGroups(container);
+}
+
+function _fillGroup(details) {
+  const gi = Number(details.dataset.group);
+  const build = _groupBodies[gi];
+  if (!build) return;
+  _groupBodies[gi] = null;
+  const body = details.querySelector('.tournament-group-body');
+  if (body) body.innerHTML = build();
+}
+
+function _bindLazyGroups(container) {
+  if (_lazyContainer !== container) {
+    _lazyContainer = container;
+    // Fill on the summary click, before the browser opens the group, so it
+    // never paints open-but-empty. Keyboard activation also arrives as a click.
+    container.addEventListener('click', (e) => {
+      const summary = e.target.closest?.('summary.tournament-group-header');
+      if (summary?.parentElement) _fillGroup(summary.parentElement);
+    });
+    // Anything else that opens a group (script, find-in-page on a filled group).
+    // `toggle` doesn't bubble, hence the capture listener.
+    container.addEventListener('toggle', (e) => {
+      if (e.target.open && e.target.classList?.contains('tournament-group')) _fillGroup(e.target);
+    }, true);
+  }
+  // Browser find-in-page expands a closed <details> around a match, but it can
+  // only match text that is in the DOM — so build every group when the visitor
+  // reaches for it. (No such signal exists for a phone's "Find in page" menu.)
+  if (!_findBound && typeof document.addEventListener === 'function') {
+    _findBound = true;
+    document.addEventListener('keydown', (e) => {
+      const isFind = e.key === 'F3' || ((e.ctrlKey || e.metaKey) && !e.altKey && String(e.key).toLowerCase() === 'f');
+      if (!isFind || !_lazyContainer?.classList.contains('active')) return;
+      _lazyContainer.querySelectorAll('details.tournament-group').forEach(_fillGroup);
+    });
+  }
+}
+
+// For scripts/check_render_sanitization.mjs, which has no DOM events: the
+// markup of every group body not built yet, so each deck card's HTML is still
+// checked for unescaped scraped text.
+export function pendingTournamentGroupHtml() {
+  return _groupBodies.map(build => (build ? build() : '')).join('');
+}
+
+function _buildGroupBody(groupKey, group, { today, cardsMap, usageByEvent }) {
+  const showInnerHeader = group.events.length > 1; // single-section groups don't need the redundant inner header
+
+  let innerHtml = '';
+  for (const [event, { decks, date, location }] of group.events) {
+    const isUpcoming = date > today;
+    const statusBadge = isUpcoming
+      ? `<span class="tournament-event-status upcoming">${t('tournament_upcoming')}</span>`
+      : '';
+
+    const locationHtml = (showInnerHeader && location)
+      ? `<span class="tournament-event-location">${_esc(location)}</span>`
+      : '';
+
+    const usageKey = usageByEvent.get(event);
+    const usageHtml = usageKey ? _renderUsageChart(USAGE_RATE_DATA[usageKey]) : '';
+
+    // Sub-section label is the part of the event name AFTER the group prefix (e.g. "個人戦 - A Block").
+    const subLabel = event.startsWith(groupKey + ' - ') ? event.slice(groupKey.length + 3) : event;
+    const innerHeader = showInnerHeader
+      ? `<div class="tournament-event-header tournament-subsection-header">
+          <span class="tournament-event-name">${_esc(subLabel)}</span>
+          ${locationHtml}
+          ${statusBadge}
+          ${decks.length ? `<span class="tournament-event-count">${decks.length} ${_esc(t('decks_count'))}</span>` : ''}
+        </div>`
+      : '';
+
+    // Split decks into 本戦 (finals) vs 予選ラウンド (qualifier round) when both exist.
+    const mainEventDecks = decks.filter(d => !(d.placement || '').includes('Qualifier'));
+    const qualifierDecks = decks.filter(d =>  (d.placement || '').includes('Qualifier'));
+    let decksHtml;
+    if (mainEventDecks.length && qualifierDecks.length) {
+      decksHtml = `
+        <div class="tournament-subsection-label">${t('tournament_main_event')}</div>
+        <div class="tournament-deck-grid">${mainEventDecks.map(deck => renderTournamentDeckCard(deck, cardsMap)).join('')}</div>
+        <div class="tournament-subsection-label">${t('tournament_qualifier')}</div>
+        <div class="tournament-deck-grid">${qualifierDecks.map(deck => renderTournamentDeckCard(deck, cardsMap)).join('')}</div>
+      `;
+    } else if (decks.length) {
+      decksHtml = `<div class="tournament-deck-grid">${decks.map(deck => renderTournamentDeckCard(deck, cardsMap)).join('')}</div>`;
+    } else {
+      decksHtml = `<div class="tournament-no-deck-placeholder">${isUpcoming ? t('tournament_upcoming_msg') : t('tournament_no_deck_data')}</div>`;
+    }
+
+    innerHtml += `
+      <section class="tournament-event-section${isUpcoming ? ' upcoming-event' : ''}">
+        ${innerHeader}
+        ${usageHtml}
+        ${decksHtml}
+      </section>
+    `;
+  }
+  return innerHtml;
 }
 
 function _findUsageKey(eventName) {
@@ -439,8 +507,10 @@ function renderTournamentDeckCard(deck, cardsMap) {
     `;
   }
 
-  const oshiCard = deck.oshi_cards?.[0];
-  const oshiInfo = oshiCard ? cardsMap[oshiCard.card_id] : null;
+  // List records (decklog_index.json) carry just the oshi card's id; full deck
+  // records carry the oshi_cards list.
+  const oshiCardId = deck.oshi_card_id ?? deck.oshi_cards?.[0]?.card_id;
+  const oshiInfo = oshiCardId ? cardsMap[oshiCardId] : null;
   const oshiImage = oshiInfo?.imageUrl || '';
 
   const placementHtml = deck.placement

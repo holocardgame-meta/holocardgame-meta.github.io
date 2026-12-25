@@ -1,4 +1,4 @@
-const CACHE_NAME = 'holo-card-v51';
+const CACHE_NAME = 'holo-card-v52';
 
 const PRECACHE_URLS = [
   './',
@@ -8,7 +8,9 @@ const PRECACHE_URLS = [
   './fr/',
   './es/',
   './privacy.html',
-  './style.css',
+  // Same URL index.html requests: a bare ./style.css is cached but never
+  // matched, so the stylesheet was fetched a second time.
+  './style.css?v=4',
   './app.js',
   './seo-config.mjs',
   './i18n.js',

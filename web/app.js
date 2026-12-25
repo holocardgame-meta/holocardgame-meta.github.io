@@ -28,6 +28,7 @@ let decklogDecks = [];
 let allGuides = [];
 let officialDecks = [];
 let rulesData = null;
+let thumbMap = {};   // cover source URL → optimized same-origin copy (data/thumbs.json)
 let currentView = 'guides';
 const filters = {
   colors: new Set(),
@@ -36,8 +37,10 @@ const filters = {
   search: '',
 };
 
-const _loaded = { cards: false, decklog: false };
-const _guideDetailCache = new Map();
+const _loaded = { cards: false, decklog: false, tiers: false };
+const _deckDetailLoaded = new Set();   // deck_ids whose detail file is merged into its list record
+const _decklogChunks = new Map();      // chunk id → Promise<decks[] | null>
+const _decklogDeckCache = new Map();   // deck_id → tournament deck with its card lists
 
 function getGtag({ load = true } = {}) {
   window.dataLayer = window.dataLayer || [];
@@ -99,26 +102,30 @@ function trackContentOpen(openEventName, params) {
   });
 }
 
-function _fetchJSON(url) {
-  return fetch(url).then(r => r.ok ? r.json() : null).catch(() => null);
+function _fetchJSON(url, init) {
+  return fetch(url, init).then(r => r.ok ? r.json() : null).catch(() => null);
 }
 
+// Everything the first paint of any view needs. The three deck lists are slim
+// indexes (title, cover, colors, counts); a deck's cards and strategy text come
+// from its detail file when its modal opens — see ensureDeckDetail. index.html
+// preloads these URLs, so keep the two lists in step.
 async function loadCoreData() {
-  const [tierResp, decksResp, guidesResp, officialResp, rulesResp, cardIndexResp, metaResp] = await Promise.all([
-    _fetchJSON('data/tier_list.json'),
-    _fetchJSON('data/decks.json'),
+  const [decksResp, guidesResp, officialResp, rulesResp, cardIndexResp, metaResp, thumbsResp] = await Promise.all([
+    _fetchJSON('data/decks_index.json'),
     _fetchJSON('data/guides_index.json'),
-    _fetchJSON('data/official_decks.json'),
+    _fetchJSON('data/official_index.json'),
     _fetchJSON('data/rules.json'),
     _fetchJSON('data/card_index.json'),
     _fetchJSON('data/meta.json'),
+    window.__holoThumbs || _fetchJSON('data/thumbs.json'),   // index.html starts this one itself
   ]);
-  tierData = tierResp;
   decksData = decksResp || [];
   allGuides = guidesResp || [];
   officialDecks = officialResp || [];
   rulesData = rulesResp;
   cardIndexData = cardIndexResp || [];
+  thumbMap = thumbsResp || {};
 
   const footDate = document.getElementById('footMetaDate');
   if (footDate && metaResp?.generated_at) footDate.textContent = metaResp.generated_at;
@@ -134,10 +141,12 @@ async function ensureCardIndex() {
 // _inflight dedupes concurrent callers onto one request.
 const _inflight = {};
 
-function ensureCards() {
+// `background` marks a warm-up nobody is waiting on yet: the fetch is hinted
+// low-priority so it doesn't crowd out the images of the view on screen.
+function ensureCards({ background = false } = {}) {
   if (_loaded.cards) return Promise.resolve();
   if (!_inflight.cards) {
-    _inflight.cards = _fetchJSON('data/cards.json').then(data => {
+    _inflight.cards = _fetchJSON('data/cards.json', background ? { priority: 'low' } : undefined).then(data => {
       _inflight.cards = null;
       if (data) {
         _loaded.cards = true;
@@ -150,10 +159,11 @@ function ensureCards() {
   return _inflight.cards;
 }
 
+// The tournament list: one slim record per deck (no card lists).
 function ensureDecklog() {
   if (_loaded.decklog) return Promise.resolve();
   if (!_inflight.decklog) {
-    _inflight.decklog = _fetchJSON('data/decklog_decks.json').then(data => {
+    _inflight.decklog = _fetchJSON('data/decklog_index.json').then(data => {
       _inflight.decklog = null;
       if (data) {
         _loaded.decklog = true;
@@ -165,21 +175,81 @@ function ensureDecklog() {
   return _inflight.decklog;
 }
 
-async function ensureGuideDetail(deckId) {
-  if (!deckId || _guideDetailCache.has(deckId)) return _guideDetailCache.get(deckId) || null;
-  const guide = allGuides?.find(d => d.deck_id === deckId);
-  if (!guide) return null;
-  if (guide.cards || !guide.detail_path) {
-    _guideDetailCache.set(deckId, guide);
-    return guide;
+// A tournament deck's card lists live in one small file per event
+// (data/decklog/<chunk>.json); its index record names the chunk. Resolves null
+// when the chunk can't be loaded — that fetch isn't cached, so reopening retries.
+async function ensureDecklogDeck(deckId) {
+  if (_decklogDeckCache.has(deckId)) return _decklogDeckCache.get(deckId);
+  const entry = decklogDecks.find(d => d.deck_id === deckId);
+  if (entry?.missing) return entry;   // unpublished-deck placeholder: no card lists exist
+  if (!entry?.chunk) return null;
+  if (!_decklogChunks.has(entry.chunk)) {
+    _decklogChunks.set(entry.chunk, _fetchJSON(`data/decklog/${entry.chunk}.json`));
   }
+  const decks = await _decklogChunks.get(entry.chunk);
+  const deck = decks ? decks.find(d => d.deck_id === deckId) : null;
+  if (!deck) {
+    // The fetch failed, or the chunk is older than the index (the service
+    // worker can answer with last week's copy while it revalidates). Either
+    // way don't keep it: the retry must fetch again.
+    _decklogChunks.delete(entry.chunk);
+    return null;
+  }
+  for (const d of decks) _decklogDeckCache.set(d.deck_id, d);
+  return deck;
+}
 
-  const detail = await _fetchJSON(guide.detail_path);
-  const fullGuide = detail ? { ...guide, ...detail } : guide;
-  const idx = allGuides.indexOf(guide);
-  if (idx >= 0) allGuides[idx] = fullGuide;
-  _guideDetailCache.set(deckId, fullGuide);
-  return fullGuide;
+// card_index.json reaches a returning visitor through the service worker
+// stale-while-revalidate, so last visit's index can sit next to tournament data
+// that already uses newer cards — and the slim tournament records carry no card
+// names or images of their own to fall back on. When an id is unknown, fetch
+// the index once more past the worker's cache (the query string is a cache
+// miss there).
+let _cardIndexRefetched = false;
+async function ensureCardIndexKnows(cardIds) {
+  if (_cardIndexRefetched || !cardIndexData.length) return;
+  const known = new Set(cardIndexData.map(c => c.id));
+  if (cardIds.every(id => !id || known.has(id))) return;
+  _cardIndexRefetched = true;
+  const fresh = await _fetchJSON(`data/card_index.json?fresh=${Date.now()}`);
+  if (fresh?.length) {
+    cardIndexData = fresh;
+    updateNavCounts();
+  }
+}
+
+// Tier ranking info is only shown inside a deck modal, so it loads with the
+// first one rather than on every page view.
+function ensureTierData() {
+  if (_loaded.tiers) return Promise.resolve();
+  if (!_inflight.tiers) {
+    _inflight.tiers = _fetchJSON('data/tier_list.json').then(data => {
+      _inflight.tiers = null;
+      if (data) {
+        _loaded.tiers = true;
+        tierData = data;
+      }
+    });
+  }
+  return _inflight.tiers;
+}
+
+// Merge a deck's detail file (cards, strategy, key cards) into its list record,
+// in whichever of the three lists holds it. Resolves false when the deck is
+// known but its detail couldn't be loaded; nothing is cached then, so the
+// modal's retry button fetches again.
+async function ensureDeckDetail(deckId) {
+  if (!deckId || _deckDetailLoaded.has(deckId)) return true;
+  let ok = true;
+  for (const list of [decksData, allGuides, officialDecks]) {
+    const idx = list.findIndex(d => d.deck_id === deckId);
+    if (idx < 0 || !list[idx].detail_path) continue;
+    const detail = await _fetchJSON(list[idx].detail_path);
+    if (detail) list[idx] = { ...list[idx], ...detail };
+    else ok = false;
+  }
+  if (ok) _deckDetailLoaded.add(deckId);
+  return ok;
 }
 
 // ── View / filter state coordination ─────────────────────────────────────
@@ -229,23 +299,31 @@ async function render() {
 
   if (currentView === 'guides') {
     await ensureCardIndex();
-    renderGuidesView(guidesView, allGuides, decksData, cardIndexData, _legacyFilters(), officialDecks);
+    renderGuidesView(guidesView, allGuides, decksData, cardIndexData, _legacyFilters(), officialDecks, thumbMap);
     updateTopbarSubtitleFromGuides();
   } else if (currentView === 'tournament') {
     await Promise.all([ensureDecklog(), ensureCardIndex()]);
     if (!_loaded.decklog) {
       _renderLoadError(tournamentView);
     } else {
+      await ensureCardIndexKnows(decklogDecks.map(d => d.oshi_card_id));
       renderTournamentView(tournamentView, decklogDecks, cardIndexData);
     }
   } else if (currentView === 'cards') {
-    await ensureCards();
-    if (!_loaded.cards) {
+    // Gallery cells and the color/type filters only read fields that
+    // card_index.json (already loaded) carries, so the first paint doesn't wait
+    // for the 5 MB card DB. That loads behind it: effect-text search and the
+    // detail modal are what need it.
+    const fromIndex = !_loaded.cards && !filters.search && cardIndexData.length > 0;
+    if (!fromIndex) await ensureCards();
+    if (!fromIndex && !_loaded.cards) {
       _renderLoadError(cardsView);
       document.getElementById('topbarSubtitle').textContent = '';
     } else {
-      renderCardGallery(cardsView, cardsData, _legacyFilters(), rulesData);
-      document.getElementById('topbarSubtitle').textContent = t('topbar_subtitle_cards', { total: cardsData.length });
+      const cards = fromIndex ? cardIndexData : cardsData;
+      renderCardGallery(cardsView, cards, _legacyFilters(), rulesData);
+      document.getElementById('topbarSubtitle').textContent = t('topbar_subtitle_cards', { total: cards.length });
+      if (fromIndex) _warmCardDb(cardsView);
     }
   } else if (currentView === 'rules') {
     await ensureCardIndex();
@@ -254,7 +332,36 @@ async function render() {
   }
 }
 
-function _renderLoadError(container) {
+// Start loading the card DB behind a gallery that was painted from the index.
+// It is ~500 KB, so on a slow connection it waits for the first row of card
+// images (or 3 s) instead of sharing the line with them. A card deep link is
+// already waiting on the DB, and a tap or a search asks for it directly.
+function _warmCardDb(galleryRoot) {
+  if (parseRoute(window.location.hash).card) {
+    ensureCards();
+    return;
+  }
+  let started = false;
+  const start = () => {
+    if (started) return;
+    started = true;
+    ensureCards({ background: true });
+  };
+  const waiting = [...galleryRoot.querySelectorAll('.gallery-card-img')].slice(0, 4).filter(img => !img.complete);
+  if (!waiting.length) {
+    start();
+    return;
+  }
+  let left = waiting.length;
+  const settle = () => { if (--left <= 0) start(); };
+  for (const img of waiting) {
+    img.addEventListener('load', settle, { once: true });
+    img.addEventListener('error', settle, { once: true });
+  }
+  window.setTimeout(start, 3000);
+}
+
+function _renderLoadError(container, onRetry = render) {
   container.innerHTML = `
     <div class="load-error">
       <div class="load-error-glyph" aria-hidden="true">⚠</div>
@@ -262,7 +369,7 @@ function _renderLoadError(container) {
       <div class="load-error-sub">${t('load_error_sub')}</div>
       <button class="empty-btn load-error-retry">${t('load_error_retry')}</button>
     </div>`;
-  container.querySelector('.load-error-retry')?.addEventListener('click', () => render());
+  container.querySelector('.load-error-retry')?.addEventListener('click', () => onRetry());
 }
 
 function updateTopbar() {
@@ -786,40 +893,122 @@ function _classifyDeck(deckId) {
   return { source, contentType: source === 'guide' ? 'guide' : 'deck' };
 }
 
-async function openDeckById(deckId) {
-  await Promise.all([ensureCardIndex(), ensureGuideDetail(deckId)]);
-  const { source, contentType } = _classifyDeck(deckId);
-  const openEventName = contentType === 'guide' ? 'guide_open' : 'deck_open';
-  trackGaEvent(openEventName, {
-    event_role: 'key_event_candidate',
-    content_type: contentType,
-    content_id: deckId,
-    content_source: source,
-  });
-  renderDeckModal(document.getElementById('deckModalBody'), deckId, tierData, decksData, allGuides, officialDecks, cardIndexData);
-  _openModalEl(document.getElementById('deckModal'));
-  _openDeck = { type: 'deck', id: deckId };
+// One open per item at a time: a second request for an item that is still
+// loading (a double tap, a re-applied route) joins the first instead of
+// fetching, rendering and reporting the open to GA a second time.
+const _opening = new Map();
+function _openOnce(key, open) {
+  if (!_opening.has(key)) {
+    _opening.set(key, open().finally(() => _opening.delete(key)));
+  }
+  return _opening.get(key);
 }
 
-async function openTournamentDeckById(decklogId) {
+// Opening a deck waits on a fetch, and the visitor can move on meanwhile (pick
+// another deck, go back). The hash is the source of truth for what is open, so
+// a body that finishes loading for a route that is no longer current is dropped.
+function _routeStillOpens(type, id) {
+  const deck = parseRoute(window.location.hash).deck;
+  return !!deck && deck.type === type && deck.id === id;
+}
+
+// Fills the deck modal and resolves true, or false when the route moved on.
+// On a failed detail fetch it shows the load error instead, whose retry button
+// runs this again without reopening the modal.
+async function _renderDeckModalBody(deckId) {
+  const body = document.getElementById('deckModalBody');
+  const [, , detailOk] = await Promise.all([ensureCardIndex(), ensureTierData(), ensureDeckDetail(deckId)]);
+  if (!_routeStillOpens('deck', deckId)) return false;
+  if (detailOk) {
+    renderDeckModal(body, deckId, tierData, decksData, allGuides, officialDecks, cardIndexData);
+  } else {
+    _renderLoadError(body, () => _renderDeckModalBody(deckId));
+  }
+  return true;
+}
+
+function openDeckById(deckId) {
+  return _openOnce(`deck/${deckId}`, async () => {
+    if (!(await _renderDeckModalBody(deckId))) return;
+    const { source, contentType } = _classifyDeck(deckId);
+    const openEventName = contentType === 'guide' ? 'guide_open' : 'deck_open';
+    trackGaEvent(openEventName, {
+      event_role: 'key_event_candidate',
+      content_type: contentType,
+      content_id: deckId,
+      content_source: source,
+    });
+    _openModalEl(document.getElementById('deckModal'));
+    _openDeck = { type: 'deck', id: deckId };
+  });
+}
+
+async function _renderTournamentDeckModalBody(decklogId) {
+  const body = document.getElementById('deckModalBody');
   await Promise.all([ensureDecklog(), ensureCardIndex()]);
-  trackContentOpen('deck_open', {
-    content_type: 'tournament_deck',
-    content_id: decklogId,
-    content_source: 'decklog',
-  });
-  renderTournamentDeckModal(document.getElementById('deckModalBody'), decklogId, decklogDecks, cardIndexData);
-  _openModalEl(document.getElementById('deckModal'));
-  _openDeck = { type: 'tdeck', id: decklogId };
+  const deck = await ensureDecklogDeck(decklogId);
+  if (deck) {
+    await ensureCardIndexKnows(
+      [...(deck.oshi_cards || []), ...(deck.main_deck || []), ...(deck.cheer_deck || [])].map(c => c.card_id));
+  }
+  if (!_routeStillOpens('tdeck', decklogId)) return false;
+  // A listed deck whose chunk didn't load is a network failure, not a bad id.
+  const listed = decklogDecks.some(d => d.deck_id === decklogId && d.chunk);
+  if (!deck && (listed || !_loaded.decklog)) {
+    _renderLoadError(body, () => _renderTournamentDeckModalBody(decklogId));
+  } else {
+    renderTournamentDeckModal(body, decklogId, deck ? [deck] : [], cardIndexData);
+  }
+  return true;
 }
 
-async function openCardById(cardId) {
+function openTournamentDeckById(decklogId) {
+  return _openOnce(`tdeck/${decklogId}`, async () => {
+    if (!(await _renderTournamentDeckModalBody(decklogId))) return;
+    trackContentOpen('deck_open', {
+      content_type: 'tournament_deck',
+      content_id: decklogId,
+      content_source: 'decklog',
+    });
+    _openModalEl(document.getElementById('deckModal'));
+    _openDeck = { type: 'tdeck', id: decklogId };
+  });
+}
+
+// Fills the card modal and resolves true, or false when the route moved on
+// while the card DB was loading. A failed load is shown as such, with a retry
+// (which runs this again), rather than as "card not found".
+async function _renderCardModalBody(cardId) {
+  const body = document.getElementById('cardModalBody');
   await ensureCards();
+  if (parseRoute(window.location.hash).card !== cardId) return false;
+  if (!_loaded.cards) {
+    _renderLoadError(body, () => _renderCardModalBody(cardId));
+    return true;
+  }
   const card = cardsData.find(c => c.id === cardId);
   if (card) trackGaEvent('card_open', { content_type: 'card', content_id: cardId });
-  renderCardDetail(document.getElementById('cardModalBody'), card, cardsData, rulesData);
-  _openModalEl(document.getElementById('cardModal'));
-  _openCard = cardId;
+  renderCardDetail(body, card, cardsData, rulesData);
+  return true;
+}
+
+function openCardById(cardId) {
+  return _openOnce(`card/${cardId}`, async () => {
+    const modal = document.getElementById('cardModal');
+    if (!_loaded.cards) {
+      // The gallery paints from the index before the card DB is here, so a tap
+      // may have to wait for it: open the modal on the loading line right
+      // away rather than leave the tap without a response.
+      document.getElementById('cardModalBody').innerHTML = `<div class="loading">${t('loading')}</div>`;
+      _openModalEl(modal);
+      _openCard = cardId;
+    }
+    if (!(await _renderCardModalBody(cardId))) return;
+    if (_openCard !== cardId) {
+      _openModalEl(modal);
+      _openCard = cardId;
+    }
+  });
 }
 
 function _closeCardModalEl() {
@@ -1194,7 +1383,16 @@ function setupAndroidInstallPrompt() {
 function setupImageFallback() {
   document.addEventListener('error', (e) => {
     const el = e.target;
-    if (!(el instanceof HTMLImageElement) || el.dataset.imgFallbackDone) return;
+    if (!(el instanceof HTMLImageElement)) return;
+    // A cover served from the optimized local copy (data/thumbs.json) falls
+    // back to its original source once before degrading.
+    if (el.dataset.fallbackSrc) {
+      const original = el.dataset.fallbackSrc;
+      delete el.dataset.fallbackSrc;
+      el.src = original;
+      return;
+    }
+    if (el.dataset.imgFallbackDone) return;
     el.dataset.imgFallbackDone = '1';
     if (el.classList.contains('guide-card-img')) {
       el.outerHTML = '<div class="guide-card-noimg">🃏</div>';

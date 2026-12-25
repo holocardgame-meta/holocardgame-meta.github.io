@@ -35,9 +35,11 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://www.holocardstrategy.jp" crossorigin>
-  <link rel="preconnect" href="https://en.hololive-official-cardgame.com" crossorigin>
-  <link rel="dns-prefetch" href="https://hololive-cardgame.github.io">
+  <!-- Card-art hosts are loaded by plain <img>, so no crossorigin here: a
+       crossorigin preconnect opens a connection those requests can't reuse. -->
+  <link rel="preconnect" href="https://hololive-cardgame.github.io">
+  <link rel="preconnect" href="https://hololive-official-cardgame.com">
+  <link rel="dns-prefetch" href="https://en.hololive-official-cardgame.com">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="hOCG Tier List, Deck Guides &amp; Card Database | HOLOCARD META">
@@ -62,10 +64,6 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="preload" as="image" href="images/lcp-hero-0.webp" type="image/webp" fetchpriority="high">
-  <link rel="preload" as="image" href="images/lcp-hero-1.webp" type="image/webp" fetchpriority="high">
-  <link rel="preload" as="image" href="images/lcp-hero-2.webp" type="image/webp" fetchpriority="high">
-  <link rel="preload" as="image" href="images/lcp-hero-3.webp" type="image/webp" fetchpriority="high">
 
   <style>
     /* Critical CSS — minimal first-paint shell so .app grid is in place before style.css loads */
@@ -95,11 +93,53 @@
   <link rel="modulepreload" href="components/deck-view.js">
   <link rel="modulepreload" href="components/card-view.js">
   <link rel="modulepreload" href="components/tournament-view.js">
+  <link rel="modulepreload" href="components/rules-view.js">
+  <link rel="modulepreload" href="utils/sanitize.js">
+  <link rel="modulepreload" href="utils/colors.js">
+  <link rel="modulepreload" href="utils/aliases.js">
+  <link rel="modulepreload" href="utils/phases.js">
 
-  <link rel="preload" href="style.css?v=4" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <!-- The JSON app.js loadCoreData() needs before the first render, fetched
+       alongside the modules instead of after they run. Keep in step with it. -->
+  <link rel="preload" as="fetch" href="data/guides_index.json" crossorigin>
+  <link rel="preload" as="fetch" href="data/official_index.json" crossorigin>
+  <link rel="preload" as="fetch" href="data/decks_index.json" crossorigin>
+  <link rel="preload" as="fetch" href="data/card_index.json" crossorigin>
+  <link rel="preload" as="fetch" href="data/rules.json" crossorigin>
+  <link rel="preload" as="fetch" href="data/meta.json" crossorigin>
+  <script>
+    /* data/thumbs.json maps the first covers of the guides list to optimized
+       local copies (written by the pipeline, committed with the data). Those
+       covers are the landing page's LCP candidates, so start downloading the
+       first two as soon as the map is here rather than when the list renders.
+       app.js reuses this promise for the map. */
+    window.__holoThumbs = fetch('data/thumbs.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; });
+    (function () {
+      var h = location.hash;
+      if (h && h !== '#guides' && h.indexOf('#deck/') !== 0) return; // another view opens first
+      window.__holoThumbs.then(function (map) {
+        if (!map) return;
+        Object.keys(map).slice(0, 2).forEach(function (src) {
+          var link = document.createElement('link');
+          link.rel = 'preload';
+          link.as = 'image';
+          link.href = map[src];
+          link.fetchPriority = 'high';
+          document.head.appendChild(link);
+        });
+      });
+    })();
+  </script>
+
+  <!-- Render-blocking on purpose. Loaded async, this 21 KB file often arrived
+       after app.js had already painted the list unstyled, and the whole page
+       re-laid-out when it landed (CLS ~0.8). The inline rules above still
+       apply, so leave them. -->
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Sans+JP:wght@400;700&family=Cinzel:wght@500;700;900&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@500;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript>
-    <link rel="stylesheet" href="style.css?v=4">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Noto+Sans+JP:wght@400;700&family=Cinzel:wght@500;700;900&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@500;900&display=swap">
   </noscript>
 
@@ -138,8 +178,6 @@
     }
   ]
   </script>
-
-  <script>window.__LCP_OPTS=["images/lcp-hero-0.webp","images/lcp-hero-1.webp","images/lcp-hero-2.webp","images/lcp-hero-3.webp"];</script>
 </head>
 <body>
   <h1 class="visually-hidden">
@@ -561,8 +599,12 @@
       });
       setTimeout(load, 8000);
     })();
+    // Registered after load: the worker's install precaches ~25 files, which
+    // would otherwise compete with the first paint's own requests.
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('/sw.js').catch(function(){});
+      window.addEventListener('load', function(){
+        navigator.serviceWorker.register('/sw.js').catch(function(){});
+      });
     }
   </script>
 </body>

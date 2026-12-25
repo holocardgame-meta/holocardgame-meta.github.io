@@ -28,7 +28,6 @@ let elements;
 function resetDom() {
   elements = new Map();
   globalThis.window = {
-    __LCP_OPTS: [],
     location: { search: '' },
   };
   Object.defineProperty(globalThis, 'navigator', {
@@ -73,7 +72,7 @@ const [
   { renderCardGallery, renderCardDetail },
   { renderRulesView },
   { renderGuidesView },
-  { renderTournamentView, renderTournamentDeckModal },
+  { renderTournamentView, renderTournamentDeckModal, pendingTournamentGroupHtml },
   { renderDeckModal },
 ] = await Promise.all([
   import('../web/components/card-view.js'),
@@ -138,6 +137,30 @@ resetDom();
 
 resetDom();
 {
+  // A cover with a local optimized copy: both the mapped path and the
+  // original URL kept as the fallback are scraped-data positions.
+  const cover = `https://covers.example/${ATTR_PAYLOAD}.png`;
+  renderGuidesView(makeElement('guides'), [{
+    deck_id: 'guide-thumb',
+    title: { en: 'thumb' },
+    thumb: cover,
+  }, {
+    deck_id: 'guide-thumb-bad-target',
+    title: { en: 'thumb' },
+    thumb: 'https://covers.example/ok.png',
+  }], [], [], emptyFilters(), [], {
+    [cover]: `data/thumbs/${ATTR_PAYLOAD}.webp`,
+    'https://covers.example/ok.png': BAD_URL,
+  });
+  const html = document.getElementById('guidesGrid').innerHTML;
+  if (!html.includes('data-fallback-src=')) {
+    throw new Error('guides view: the local-cover path was not rendered');
+  }
+  assertSanitized('guides view (local covers)', html);
+}
+
+resetDom();
+{
   const container = makeElement('tournament');
   const oshiCardId = `oshi-${ATTR_PAYLOAD}`;
   renderTournamentView(container, [{
@@ -156,7 +179,36 @@ resetDom();
     id: oshiCardId,
     imageUrl: BAD_URL,
   }]);
-  assertSanitized('tournament view', container.innerHTML);
+  // Deck cards are only put in the DOM when their group is opened, so check
+  // the group bodies the view would insert, not just the headers.
+  const groupBodies = pendingTournamentGroupHtml();
+  if (!groupBodies.includes('tournament-deck-card')) {
+    throw new Error('tournament view: no deck card markup was produced to check');
+  }
+  assertSanitized('tournament view', container.innerHTML + groupBodies);
+}
+
+resetDom();
+{
+  // The same list rendered from an index record (decklog_index.json shape).
+  const container = makeElement('tournamentIndex');
+  const oshiCardId = `oshi-${ATTR_PAYLOAD}`;
+  renderTournamentView(container, [{
+    deck_id: `decklog-${ATTR_PAYLOAD}`,
+    title: TEXT_PAYLOAD,
+    oshi: TEXT_PAYLOAD,
+    event: TEXT_PAYLOAD,
+    event_date: '9999-01-01',
+    placement: TEXT_PAYLOAD,
+    oshi_card_id: oshiCardId,
+    chunk: ATTR_PAYLOAD,
+    main_deck_count: ATTR_PAYLOAD,
+    cheer_deck_count: ATTR_PAYLOAD,
+  }], [{
+    id: oshiCardId,
+    imageUrl: BAD_URL,
+  }]);
+  assertSanitized('tournament view (index record)', container.innerHTML + pendingTournamentGroupHtml());
 }
 
 // Modal renderers — these display the richest scraped content (guide strategy

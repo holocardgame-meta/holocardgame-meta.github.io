@@ -4,6 +4,7 @@ import { COLOR_HEX } from '../utils/colors.js';
 import { aliasTextFor } from '../utils/aliases.js';
 
 const PAGE_SIZE = 60;
+const EAGER_CELLS = 4;
 let currentPage = 0;
 let filteredCards = [];
 
@@ -75,7 +76,11 @@ function renderPage(container) {
   const restricted = new Set(_rulesData?.restricted_cards || []);
   const errata = _rulesData?.errata || {};
 
+  let cell = 0;
   for (const card of visible) {
+    // The first cells are above the fold on every layout: fetch them ahead of
+    // everything else (the rest stay lazy), like the first guide covers.
+    const loadAttr = cell++ < EAGER_CELLS ? 'fetchpriority="high"' : 'loading="lazy"';
     const color = COLOR_HEX[card.color] || '#666';
     const isRestricted = restricted.has(card.id);
     const hasErrata = card.id in errata;
@@ -89,7 +94,7 @@ function renderPage(container) {
     html += `
       <div class="gallery-card" data-card-id="${cardId}">
         <div class="gallery-card-img-wrap">
-          <img class="gallery-card-img" src="${imageUrl}" alt="${cardName}" loading="lazy" decoding="async"
+          <img class="gallery-card-img" src="${imageUrl}" alt="${cardName}" ${loadAttr} decoding="async"
                onerror="this.style.display='none'">
           ${badgesHtml ? `<div class="card-rule-badges">${badgesHtml}</div>` : ''}
         </div>

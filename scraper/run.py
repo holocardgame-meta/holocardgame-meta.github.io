@@ -1,14 +1,13 @@
 """Main entry point: run all scrapers and output JSON to data/."""
 
-import functools
 import json
-import re
 import shutil
 from pathlib import Path
 
 from scraper.build_indexes import build_frontend_indexes
 from scraper.data_guard import enforce as enforce_data_guard
 from scraper.fetch_cards import fetch_cards
+from scraper.list_thumbs import build_list_thumbs
 from scraper.scrape_decklog import scrape_decklog
 from scraper.scrape_decks import scrape_all_decks, scrape_all_guides
 from scraper.scrape_event_reports import scrape_event_reports
@@ -87,132 +86,6 @@ def _assign_tier_to_guides(data_dir: Path):
 
     guides_path.write_text(json.dumps(guides, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"  Assigned tier to {assigned}/{len(guides)} guides")
-
-
-def _optimize_lcp_image(web_dir: Path, lcp_url: str, suffix: int = 0) -> str | None:
-    """Download an LCP image, resize to 400px wide, and save as WebP."""
-    import io
-
-    import httpx
-    from PIL import Image
-
-    images_dir = web_dir / "images"
-    images_dir.mkdir(exist_ok=True)
-    out_path = images_dir / f"lcp-hero-{suffix}.webp"
-
-    try:
-        resp = httpx.get(lcp_url, timeout=15, follow_redirects=True)
-        resp.raise_for_status()
-    except Exception as e:
-        print(f"  Failed to download LCP image {suffix}: {e}")
-        return None
-
-    try:
-        img = Image.open(io.BytesIO(resp.content))
-        max_w = 380
-        if img.width > max_w:
-            ratio = max_w / img.width
-            img = img.resize((max_w, int(img.height * ratio)), Image.LANCZOS)
-        if img.mode in ("RGBA", "P"):
-            img = img.convert("RGB")
-        img.save(out_path, "WEBP", quality=30)
-        size_kb = out_path.stat().st_size / 1024
-        print(f"  Optimized LCP image {suffix}: {img.width}x{img.height}, {size_kb:.1f} KiB")
-        return f"images/lcp-hero-{suffix}.webp"
-    except Exception as e:
-        print(f"  Failed to optimize LCP image {suffix}: {e}")
-        return None
-
-
-def _inject_lcp_preload(web_dir: Path):
-    """Inject a <link rel=preload> for the LCP image into index.html.
-
-    Replicates the guides-view.js combined-list + sort logic so the preload
-    tag always points to the first visible guide-card thumbnail.
-    """
-    index_path = web_dir / "index.html"
-    data_dir = web_dir / "data"
-    if not index_path.exists():
-        return
-
-    def _load(name):
-        p = data_dir / name
-        return json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
-
-    guides = _load("all_guides.json")
-    decks = _load("decks.json")
-    officials = _load("official_decks.json")
-
-    combined = []
-    for d in officials:
-        combined.append({**d, "_src": "official"})
-    for d in decks:
-        combined.append({**d, "_src": "tier"})
-    tier_urls = {d.get("url") for d in decks if d.get("url")}
-    for g in guides:
-        if g.get("url") not in tier_urls:
-            combined.append({**g, "_src": "guide"})
-
-    def _cmp(a, b):
-        da, db = a.get("date", "") or "", b.get("date", "") or ""
-        if db > da:
-            return 1
-        if da > db:
-            return -1
-        return (a.get("tier") or 99) - (b.get("tier") or 99)
-
-    combined.sort(key=functools.cmp_to_key(_cmp))
-
-    lcp_urls: list[str] = []
-    for d in combined:
-        img = d.get("deck_image") or d.get("oshi_image")
-        if img:
-            lcp_urls.append(img)
-        if len(lcp_urls) >= 4:
-            break
-
-    local_lcps: list[str | None] = []
-    for i, url in enumerate(lcp_urls):
-        local_lcps.append(_optimize_lcp_image(web_dir, url, suffix=i))
-
-    html = index_path.read_text(encoding="utf-8")
-    html = re.sub(
-        r'\s*<link rel="preload" as="image" href="[^"]*"[^>]*fetchpriority="high"[^>]*>',
-        "",
-        html,
-    )
-    html = re.sub(
-        r'\s*<script>window\.__LCP_OPT="[^"]*";</script>',
-        "",
-        html,
-    )
-    html = re.sub(
-        r'\s*<script>window\.__LCP_OPTS=\[.*?\];</script>',
-        "",
-        html,
-    )
-
-    marker = '<link rel="icon" type="image/svg+xml" href="favicon.svg">'
-    preload_tags = ""
-    for i, url in enumerate(lcp_urls):
-        preload_url = local_lcps[i] or url
-        type_attr = ' type="image/webp"' if preload_url.endswith(".webp") else ""
-        preload_tags += f'\n  <link rel="preload" as="image" href="{preload_url}"{type_attr} fetchpriority="high">'
-        print(f"  Injected LCP preload [{i}]: {preload_url[:80]}...")
-
-    if preload_tags:
-        html = html.replace(marker, marker + preload_tags)
-    else:
-        print("  No LCP images found, skipping.")
-
-    opts = [local_lcps[i] if i < len(local_lcps) and local_lcps[i] else None for i in range(len(lcp_urls))]
-    if any(opts):
-        opts_js = ",".join(f'"{v}"' if v else "null" for v in opts)
-        opt_tag = f'\n  <script>window.__LCP_OPTS=[{opts_js}];</script>'
-        html = html.replace("</head>", opt_tag + "\n</head>")
-        print(f"  Injected __LCP_OPTS for frontend ({len([o for o in opts if o])} optimized)")
-
-    index_path.write_text(html, encoding="utf-8")
 
 
 def main():
@@ -315,8 +188,13 @@ def main():
     print("\n[Index] Building lightweight frontend indexes...")
     build_frontend_indexes(web_data_dir)
 
-    print("\n[LCP] Injecting LCP image preload hint...")
-    _inject_lcp_preload(base / "web")
+    print("\n[Thumbs] Optimizing the first list covers...")
+    try:
+        build_list_thumbs(web_data_dir)
+    except Exception as exc:
+        # The map is keyed by cover URL, so a stale one is harmless: covers it
+        # doesn't list just load from their original URL.
+        print(f"  [warn] list-thumb step failed ({exc}); keeping the previous thumbs.json")
 
     print("\n" + "=" * 50)
     print("Done! Open web/index.html to view the app.")

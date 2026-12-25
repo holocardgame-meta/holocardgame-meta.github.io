@@ -16,6 +16,7 @@ scraper/ (Python)
   fetch_cards → scrape_tiers → scrape_decks + scrape_all_guides → scrape_x
   → scrape_event_reports → scrape_hocg_logs → scrape_decklog → scrape_official → scrape_rules
   → translate (Gemini) → data guard → copy to web/data/ → build_indexes
+  → list_thumbs
         │
         ▼
 web/data/*.json + x_posts.json / deck_codes.json / hocg_logs_state.json
@@ -33,6 +34,13 @@ Key properties:
 
 - **No backend, no build step.** The frontend is plain ES modules; data is
   static JSON fetched lazily per view.
+- **Lists load indexes, modals load details.** `build_indexes.py` turns each
+  full dataset into a slim list index plus small detail files (guides, tier
+  decks, official decks; tournament decks get one file per event), so no deck
+  list downloads a full dataset — `decklog_decks.json` alone is ~40 MB (the
+  card gallery still loads `cards.json` whole, for effect-text search). The first
+  four covers of the guides list are also served as optimized local WebP
+  copies (`web/data/thumbs/`, built by `list_thumbs.py`).
 - **Single source of truth for card colors** lives in `web/utils/colors.js`;
   romaji search aliases for talent names in `web/utils/aliases.js`.
 - **Translations** (ja→zh-TW/en/fr/es, zh→…, en→…) run through Gemini with an
