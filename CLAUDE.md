@@ -83,7 +83,26 @@ GitHub Pages. No build step, no backend. See README.md for architecture.
   the same way. Deploy
   failures auto-file a `pipeline-failure` issue.
 - `web/data/meta.json` `generated_at` = data freshness shown in the footer;
-  it comes from `build_indexes.py`, not deploy time.
+  it comes from `build_indexes.py`, not deploy time. Running `build_indexes`
+  by hand (to regenerate the derived files below) restamps it — restore
+  `meta.json` afterwards unless the data really was re-scraped.
+- `build_indexes.py` derives every list file the SPA fetches from the full
+  datasets: `card_index.json`; `guides_index.json` + `guides/`;
+  `decks_index.json` + `decks/`; `official_index.json` + `official/`;
+  `decklog_index.json` + `decklog/<chunk>.json` (one chunk per event, per-card
+  name/color/imageUrl dropped wherever `cards.json` has them). The SPA never
+  fetches `all_guides.json`, `decks.json`, `official_decks.json` or
+  `decklog_decks.json` (~40 MB) — those stay the scraper cache, the data-guard
+  baseline and the SEO build's input. A list card that needs a new field gets
+  it in the index builder, not by loading the full file; modals read the
+  detail file named by the record's `detail_path` / `chunk`.
+- `list_thumbs.py` (runs after the indexes) re-encodes the covers of the first
+  4 cards of the unfiltered guides list into `web/data/thumbs/*.webp` and
+  writes `thumbs.json`, a source-URL → local-path map the list looks covers up
+  in. Fails soft per cover; a cover missing from the map loads its original URL.
+- `web/index.html` preloads the JSON that `app.js` `loadCoreData()` fetches
+  (`<link rel="preload" as="fetch" crossorigin>`). Change the two lists
+  together — a preload nothing fetches is a wasted download on every visit.
 - `translate.py` runs under a wall-clock budget (`TRANSLATE_BUDGET_SECONDS`,
   1500 s in CI; job timeout 60 min): past it, strings fall back to source
   text uncached and the next run continues. The cache is written after every

@@ -56,8 +56,13 @@ function _getDeckColors(deck, cardsMap) {
 
 let _state = null;
 let _bound = false;
+// Cover source URL → optimized same-origin copy (data/thumbs.json). The
+// pipeline only makes copies for the first covers of the unfiltered list —
+// the LCP candidates; every other cover keeps its original URL.
+let _thumbMap = {};
 
-export function renderGuidesView(container, allGuides, decksData, cardsData, filters, officialDecks) {
+export function renderGuidesView(container, allGuides, decksData, cardsData, filters, officialDecks, thumbMap = {}) {
+  _thumbMap = thumbMap || {};
   const cardsMap = {};
   if (cardsData) {
     for (const c of cardsData) cardsMap[c.id] = c;
@@ -232,9 +237,9 @@ export function renderGuidesView(container, allGuides, decksData, cardsData, fil
 function renderGuideCard(deck, cardsMap, index = Infinity) {
   const title = localized(deck.title, deck.deck_id || '');
   const safeTitle = _esc(title);
-  // Thumbnail = the deck's card portrait via _liveThumb. The old top-4 LCP webp
-  // override is dropped: once thumbnails became card portraits it served stale,
-  // mismatched deck screenshots for the first cards.
+  // Thumbnail = the deck's card portrait via _liveThumb. (An earlier override
+  // swapped in lcp-hero-N.webp by list position and went stale against the
+  // data; the _thumbMap lookup below is keyed by this URL instead.)
   const thumbSrc = _liveThumb(deck, cardsMap);
   // Card portraits — guide/tier resolved cards (github.io) and official oshi
   // cards (hololive-official-cardgame.com) — get the face-focused crop.
@@ -246,8 +251,14 @@ function renderGuideCard(deck, cardsMap, index = Infinity) {
   const isEager = index < 4;
   const loadAttr = isEager ? '' : ' loading="lazy"';
   const priorityAttr = index < 4 ? ' fetchpriority="high"' : '';
+  // Keyed by URL, so a stale map can only miss, never show another deck's
+  // cover; app.js swaps back to data-fallback-src if the copy fails to load.
+  // (hasOwnProperty.call, not Object.hasOwn: this runs for every card on the
+  // landing list, and Object.hasOwn is missing before Safari 15.4.)
+  const localSrc = thumbSrc && Object.prototype.hasOwnProperty.call(_thumbMap, thumbSrc) ? _thumbMap[thumbSrc] : '';
+  const fallbackAttr = localSrc ? ` data-fallback-src="${safeUrl(thumbSrc)}"` : '';
   const imgHtml = thumbSrc
-    ? `<img class="${imgCls}" src="${safeUrl(thumbSrc)}" alt="${safeTitle}"${loadAttr} decoding="async"${priorityAttr}>`
+    ? `<img class="${imgCls}" src="${safeUrl(localSrc || thumbSrc)}"${fallbackAttr} alt="${safeTitle}"${loadAttr} decoding="async"${priorityAttr}>`
     : `<div class="guide-card-noimg">🃏</div>`;
 
   const tierLetter = deck.tier && TIER_LETTER[deck.tier]
