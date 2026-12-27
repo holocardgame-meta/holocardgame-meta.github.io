@@ -92,6 +92,11 @@ body {
 .app {
   display: grid;
   grid-template-columns: var(--sidebar-w) 1fr;
+  /* One row, exactly as tall as the viewport. Left to size itself the row
+     grew to the sidebar's content (740-775 px on the guides view), so on a
+     shorter window, a 1366x768 laptop, the bottom of the sidebar (the footer
+     links) and the end of the list were cut off and nothing scrolled to them. */
+  grid-template-rows: minmax(0, 1fr);
   height: 100vh;
   color: var(--text-1);
   background: var(--bg-0);
