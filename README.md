@@ -39,7 +39,7 @@ Key properties:
   decks, official decks; tournament decks get one file per event), so no deck
   list downloads a full dataset — `decklog_decks.json` alone is ~40 MB (the
   card gallery still loads `cards.json` whole, for effect-text search). The first
-  four covers of the guides list are also served as optimized local WebP
+  twelve covers of the guides list are also served as optimized local WebP
   copies (`web/data/thumbs/`, built by `list_thumbs.py`).
 - **Single source of truth for card colors** lives in `web/utils/colors.js`;
   romaji search aliases for talent names in `web/utils/aliases.js`.

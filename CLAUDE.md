@@ -97,9 +97,10 @@ GitHub Pages. No build step, no backend. See README.md for architecture.
   it in the index builder, not by loading the full file; modals read the
   detail file named by the record's `detail_path` / `chunk`.
 - `list_thumbs.py` (runs after the indexes) re-encodes the covers of the first
-  4 cards of the unfiltered guides list into `web/data/thumbs/*.webp` and
-  writes `thumbs.json`, a source-URL → local-path map the list looks covers up
-  in. Fails soft per cover; a cover missing from the map loads its original URL.
+  12 cards (`LIST_THUMB_COUNT`) of the unfiltered guides list into
+  `web/data/thumbs/*.webp` and writes `thumbs.json`, a source-URL → local-path
+  map the list looks covers up in. Fails soft per cover; a cover missing from
+  the map loads its original URL.
 - `web/index.html` preloads the JSON that `app.js` `loadCoreData()` fetches
   (`<link rel="preload" as="fetch" crossorigin>`). Change the two lists
   together — a preload nothing fetches is a wasted download on every visit.
