@@ -4462,8 +4462,10 @@ body {
   .consent-actions { justify-content: flex-end; }
 }
 
-/* Footer privacy / cookie-settings links */
-.foot-links { display: flex; gap: .4rem; align-items: center; font-size: .72rem; }
+/* Footer privacy / cookie-settings links. The row wraps instead of clipping:
+   in French, Spanish and Japanese the three labels don't fit on one line, and
+   "Cookie settings" is how a visitor withdraws consent. */
+.foot-links { display: flex; flex-wrap: wrap; gap: .2rem .75rem; align-items: center; font-size: .72rem; }
 .foot-links a { color: var(--text-2); text-decoration: underline; }
 .foot-links a:hover { color: var(--text-1); }
 .foot-link-btn {

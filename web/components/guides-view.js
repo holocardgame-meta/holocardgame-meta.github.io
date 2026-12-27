@@ -57,8 +57,9 @@ function _getDeckColors(deck, cardsMap) {
 let _state = null;
 let _bound = false;
 // Cover source URL → optimized same-origin copy (data/thumbs.json). The
-// pipeline only makes copies for the first covers of the unfiltered list —
-// the LCP candidates; every other cover keeps its original URL.
+// pipeline only makes copies for the first covers of the unfiltered list
+// (LIST_THUMB_COUNT in scraper/list_thumbs.py); every other cover keeps its
+// original URL.
 let _thumbMap = {};
 
 export function renderGuidesView(container, allGuides, decksData, cardsData, filters, officialDecks, thumbMap = {}) {

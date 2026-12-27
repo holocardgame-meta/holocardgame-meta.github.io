@@ -451,6 +451,10 @@ async function applyRoute(route, { initial = false } = {}) {
     currentView = route.view;
     updateNavActive();
     if (viewChanged && !initial) trackGaPageView(currentView);
+    // The four views share one scroller, so a view would otherwise open at the
+    // offset the previous one was left at. Opening or closing a modal doesn't
+    // change the view, so a list keeps its place under it.
+    if (viewChanged && !initial) document.getElementById('mainContent').scrollTop = 0;
     await render();
   }
   if (_openCard && _openCard !== route.card) _closeCardModalEl();
@@ -821,6 +825,12 @@ function _focusablesIn(root) {
 function _openModalEl(modal) {
   modal._restoreFocus = document.activeElement;
   modal.hidden = false;
+  // One scroller per modal shows every deck or card in turn, and it keeps its
+  // offset while hidden: without this the next one opens wherever the last
+  // was left. A card closing over a deck doesn't come through here, so that
+  // deck keeps its place. (After un-hiding: a hidden box can't be scrolled.)
+  const scroller = modal.querySelector('#deckModalBody, #cardModalBody');
+  if (scroller) scroller.scrollTop = 0;
   document.body.style.overflow = 'hidden';
   modal.querySelector('.modal-close')?.focus();
 }
