@@ -1,4 +1,4 @@
-const CACHE_NAME = 'holo-card-v52';
+const CACHE_NAME = 'holo-card-v53';
 
 const PRECACHE_URLS = [
   './',

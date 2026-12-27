@@ -26,8 +26,10 @@ from typing import Any, Callable
 
 from scraper.build_indexes import _is_live_image
 
-# guides-view.js renders the first four covers eagerly (index < 4).
-LIST_THUMB_COUNT = 4
+# How many of the list's first covers get a local copy. guides-view.js loads
+# the first four eagerly (index < 4); the ones after them are lazy, but a first
+# visit fetches the nearest of those too, at 400-530 KB each from the source.
+LIST_THUMB_COUNT = 12
 # Covers are shown ~260-420 CSS px wide; 640 keeps them sharp on 2x screens.
 THUMB_WIDTH = 640
 THUMB_QUALITY = 80
