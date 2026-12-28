@@ -7295,6 +7295,352 @@
     "deck_id": "official-hbp02_005"
   },
   {
+    "title": "Recommended Deck “Pavolia Reine”",
+    "description": "",
+    "url": "https://en.hololive-official-cardgame.com/deck/hbp02_006/",
+    "oshi": "Pavolia Reine",
+    "oshi_card_id": "hBP02-002",
+    "oshi_image": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-002_OSR.png",
+    "main_deck": [
+      {
+        "card_id": "hBP02-018",
+        "count": 8,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-018_C.png"
+      },
+      {
+        "card_id": "hBP02-019",
+        "count": 2,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-019_U.png"
+      },
+      {
+        "card_id": "hSD01-012",
+        "count": 2,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/EN_hSD01-012_C.png"
+      },
+      {
+        "card_id": "hBP02-020",
+        "count": 3,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-020_C.png"
+      },
+      {
+        "card_id": "hBP02-021",
+        "count": 2,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-021_U.png"
+      },
+      {
+        "card_id": "hBP02-022",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-022_R.png"
+      },
+      {
+        "card_id": "hBP01-054",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/EN_hBP01-054_U.png"
+      },
+      {
+        "card_id": "hBP02-023",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-023_RR.png"
+      },
+      {
+        "card_id": "hBP01-055",
+        "count": 2,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/EN_hBP01-055_R_02.png"
+      },
+      {
+        "card_id": "hSD01-016",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png"
+      },
+      {
+        "card_id": "hBP02-084",
+        "count": 3,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-084_U.png"
+      },
+      {
+        "card_id": "hBP02-075",
+        "count": 3,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-075_U.png"
+      },
+      {
+        "card_id": "hSD01-019",
+        "count": 1,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/EN_hSD01-019_C.png"
+      },
+      {
+        "card_id": "hBP01-104",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png"
+      },
+      {
+        "card_id": "hBP02-089",
+        "count": 3,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-089_C.png"
+      },
+      {
+        "card_id": "hBP02-094",
+        "count": 1,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-094_C.png"
+      }
+    ],
+    "cheer_deck": [
+      {
+        "card_id": "hY01-001",
+        "count": 3,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/EN_hY01-001_C.png"
+      },
+      {
+        "card_id": "hY02-001",
+        "count": 11,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/EN_hY02-001_C.png"
+      },
+      {
+        "card_id": "hY03-001",
+        "count": 2,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/EN_hY03-001_C.png"
+      },
+      {
+        "card_id": "hY04-001",
+        "count": 2,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/EN_hY04-001_C.png"
+      },
+      {
+        "card_id": "hY05-001",
+        "count": 2,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hY05-001_C.png"
+      }
+    ],
+    "main_deck_count": 50,
+    "cheer_deck_count": 20,
+    "strategy": [
+      {
+        "text": {
+          "en": "Start by using hSD01-016 Harusaki Nodoka and hBP02-084 Mikkorone 24 to set up your hand, while hBP01-104 Normal PC helps you search for Debut holomem to place on the stage.Ideally, you’ll want two or more Debut Pavolia Reine and at least one hBP01-012 Airani Iofifteen on your stage.",
+          "ja": "まずはhSD01-016 春陽咲とhBP02-084 みっころね24で手札を整えつつ、hBP01-104 Normal PCでデビューホロメンをサーチしステージに配置しよう。理想は、デビューPavolia Reineを2体以上と、hBP01-012 Airani Iofifteenを1体ステージに置くことだ。",
+          "zh-TW": "開局時，使用 hSD01-016 Harusaki Nodoka 和 hBP02-084 Mikkorone 24 來整備你的手牌，同時 hBP01-104 Normal PC 幫助你搜尋 Debut 成員放置到舞台上。理想情況下，你希望你的舞台上有兩名或以上的 Debut Pavolia Reine 和至少一名 hBP01-012 Airani Iofifteen。",
+          "fr": "Commencez par utiliser hSD01-016 Harusaki Nodoka et hBP02-084 Mikkorone 24 pour préparer votre main, tandis que hBP01-104 Normal PC vous aide à chercher des Membres Debut pour les placer sur la Scène. Idéalement, vous voudrez avoir deux Debut Pavolia Reine ou plus et au moins une hBP01-012 Airani Iofifteen sur votre Scène.",
+          "es": "Empieza usando hSD01-016 Harusaki Nodoka y hBP02-084 Mikkorone 24 para preparar tu mano, mientras que hBP01-104 Normal PC te ayuda a buscar Holomen Debut para colocarlos en el Escenario. Idealmente, querrás dos o más Debut Pavolia Reine y al menos una hBP01-012 Airani Iofifteen en tu Escenario."
+        }
+      },
+      {
+        "text": {
+          "en": "In the mid-game, use the bloom effect of hBP02-022 Pavolia Reine to search your deck for hBP02-022 Tatang and attach it to a holomem, while using the bloom effect of hBP01-054 Airani Iofifteen to send cheers to your holomem. Actively use Arts to down your opponent’s holomem.",
+          "ja": "中盤は、hBP02-022 Pavolia Reineのブルーム効果でデッキからhBP02-022 Tatangをサーチしホロメンに付けながら、hBP01-054 Airani Iofifteenのブルーム効果でホロメンにエールを送ろう。積極的にアーツを使い、相手ホロメンをダウンさせていこう。",
+          "zh-TW": "在中期，使用 hBP02-022 Pavolia Reine 的綻放效果從牌組搜尋 hBP02-022 Tatang 並附加給一名成員，同時使用 hBP01-054 Airani Iofifteen 的綻放效果將吶喊送給你的成員。積極使用藝能擊倒對手的成員。",
+          "fr": "En milieu de partie, utilisez l'effet Bloom de hBP02-022 Pavolia Reine pour chercher dans votre deck hBP02-022 Tatang et l'attacher à un Membre, tout en utilisant l'effet Bloom de hBP01-054 Airani Iofifteen pour envoyer des Encouragements à votre Membre. Utilisez activement les Arts pour mettre K.O. le Membre de votre adversaire.",
+          "es": "A mitad de partida, usa el efecto Bloom de hBP02-022 Pavolia Reine para buscar en tu mazo hBP02-022 Tatang y adjuntarlo a un Holomen, mientras usas el efecto Bloom de hBP01-054 Airani Iofifteen para enviar Cheers a tu Holomen. Usa activamente Arts para derribar a los Holomen de tu oponente."
+        },
+        "phase": "mid"
+      },
+      {
+        "text": {
+          "en": "Towards the end of the game, aim to bloom the 2nd holomem, hBP02-023 Pavolia Reine. Sending missing colors of cheers with its bloom effect increases Arts damage. When holomem are down and their cheers are sent to the archive, use the collab effect of hBP01-055 Airani Iofifteen to send cheers from the archive, and continue using Arts to keep your offense up. Once you have enough cheers on the stage, use the SP Oshi skill “Vibrant Banquet” to down your opponent’s holomem all at once.",
+          "ja": "終盤は、2体目のホロメン、hBP02-023 Pavolia Reineのブルームを狙おう。ブルーム効果で足りない色のエールを送るとアーツダメージが増加する。ホロメンがダウンしエールがアーカイブに送られたら、hBP01-055 Airani Iofifteenのコラボ効果でアーカイブからエールを送り、アーツを使い続けて攻めを継続しよう。ステージに十分なエールが溜まったら、SP推しスキル「Vibrant Banquet」で相手ホロメンを一掃しよう。",
+          "zh-TW": "在遊戲後期，目標是綻放第二名成員 hBP02-023 Pavolia Reine。透過其綻放效果送出缺失顏色的吶喊會增加藝能傷害。當成員被擊倒且其吶喊被送往存檔區時，使用 hBP01-055 Airani Iofifteen 的聯動效果從存檔區送出吶喊，並持續使用藝能來維持你的攻勢。一旦你在舞台上有足夠的吶喊，就使用 SP 推技能「Vibrant Banquet」一次性擊倒對手的成員。",
+          "fr": "Vers la fin de partie, visez à faire Bloom le 2ème Membre, hBP02-023 Pavolia Reine. Envoyer les couleurs manquantes d'encouragements avec son effet Bloom augmente les dégâts des Arts. Quand des Membres sont K.O. et que leurs Encouragements sont envoyés à l'Archive, utilisez l'effet Collab de hBP01-055 Airani Iofifteen pour envoyer des Encouragements depuis l'Archive, et continuez d'utiliser les Arts pour maintenir votre offensive. Une fois que vous avez suffisamment d'Encouragements sur la Scène, utilisez la Compétence Oshi SP « Vibrant Banquet » pour mettre K.O. tous les Membres de votre adversaire d'un coup.",
+          "es": "Hacia el final de la partida, apunta a hacer Bloom en el 2º Holomen, hBP02-023 Pavolia Reine. Enviar los colores faltantes de Cheers con su efecto Bloom aumenta el daño de Arts. Cuando los Holomen son derribados y sus Cheers son enviados al Archivo, usa el efecto Collab de hBP01-055 Airani Iofifteen para enviar Cheers desde el Archivo, y continúa usando Arts para mantener tu ofensiva. Una vez que tengas suficientes Cheers en el Escenario, usa la Habilidad Oshi SP “Vibrant Banquet” para derribar a los Holomen de tu oponente a la vez."
+        },
+        "phase": "late"
+      }
+    ],
+    "key_cards": [
+      {
+        "name": "Pavolia Reine【2nd】",
+        "card_id": "hBP02-023",
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-023_RR.png",
+        "text": {
+          "en": "This holomem can recover up to 50 HP and, with its Arts ability, sends cheers from the archive. It is very powerful, but because it has a low HP, be careful not to have it downed on your opponent’s next turn when using Arts.",
+          "ja": "このホロメンは非常に高いHPブースト効果を持つ。彼女が付いたホロメンはダウンしにくくなるため、理想的にはセンターまたはコラボポジションに配置されたホロメンに付けるようにしよう。",
+          "zh-TW": "這位成員能恢復高達50點生命值，並透過其藝能能力，\n將吶喊從存檔區送出。\n她非常強大，但由於她的生命值較低，\n在使用藝能時，請注意不要讓她在對手下一回合被擊倒。",
+          "fr": "Ce membre hololive peut récupérer jusqu'à 50 Points de vie et, avec sa capacité d'Arts, envoie des encouragements de l'archive. Il est très puissant, mais comme il a peu de Points de vie, faites attention à ne pas le faire mettre K.O. lors du prochain tour de votre adversaire lorsque vous utilisez des Arts.",
+          "es": "Este holomen puede recuperar hasta 50 HP y, con su habilidad Arts, envía Cheers desde el archivo. Es muy poderoso, pero debido a su bajo HP, ten cuidado de que no sea K.O. en el siguiente turno de tu oponente al usar Arts."
+        }
+      },
+      {
+        "name": "Tatang",
+        "card_id": "hBP02-094",
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-094_C.png",
+        "text": {
+          "en": "This holomem has a very high HP-boosting effect. The holomem it’s attached to becomes harder to be downed, so ideally attach it to holomem placed in the center or collab positions whenever possible.",
+          "ja": "これは[Ichijou Ririka]専用のキーカードで、アーツを使用するために必要なエールの数を減らすことができる。hBP04-003 [Ichijou Ririka]のSP推しスキル「Cute! Positive! Genius!」で手札に加えたり、hBP04-035 [Ichijou Ririka]のブルーム効果「Struggle Meal Chef」で手札に戻したりすることができ、試合を通して頻繁に使用されるコアカードとなっている。",
+          "zh-TW": "這位成員擁有非常高的生命值提升效果。\n她所附加的成員更難被擊倒，\n因此理想情況下請盡可能將她附加到放置在中心或聯動位置的成員身上。",
+          "fr": "Ce membre hololive a un effet de boost de Points de vie très élevé. Le membre hololive auquel il est attaché devient plus difficile à mettre K.O., il est donc idéal de l'attacher aux membres hololive placés dans les positions centrale ou Collab chaque fois que possible.",
+          "es": "Este holomen tiene un efecto de aumento de HP muy alto. El holomen al que está adjunto se vuelve más difícil de derribar, así que idealmente adjúntalo a holomem colocados en las posiciones de centro o Collab siempre que sea posible."
+        }
+      }
+    ],
+    "date": "2025-11-30",
+    "source": "official",
+    "source_lang": "en",
+    "deck_id": "official-hbp02_006"
+  },
+  {
+    "title": "Recommended Deck “Shirakami Fubuki”",
+    "description": "",
+    "url": "https://en.hololive-official-cardgame.com/deck/hbp02_007/",
+    "oshi": "Shirakami Fubuki",
+    "oshi_card_id": "hBP02-001",
+    "oshi_image": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-001_OSR.png",
+    "main_deck": [
+      {
+        "card_id": "hBP02-008",
+        "count": 8,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-008_C.png"
+      },
+      {
+        "card_id": "hBP02-009",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-009_U.png"
+      },
+      {
+        "card_id": "hBP02-010",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-010_C.png"
+      },
+      {
+        "card_id": "hBP02-011",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-011_U.png"
+      },
+      {
+        "card_id": "hBP02-012",
+        "count": 2,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-012_R.png"
+      },
+      {
+        "card_id": "hBP02-013",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-013_RR.png"
+      },
+      {
+        "card_id": "hSD01-016",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/EN_hSD01-016_C.png"
+      },
+      {
+        "card_id": "hSD01-017",
+        "count": 3,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hSD01/EN_hSD01-017_C.png"
+      },
+      {
+        "card_id": "hBP02-084",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-084_U.png"
+      },
+      {
+        "card_id": "hBP01-108",
+        "count": 1,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP01/EN_hBP01-108_U.png"
+      },
+      {
+        "card_id": "hBP01-104",
+        "count": 4,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/EN_hBP01-104_C.png"
+      },
+      {
+        "card_id": "hBP02-089",
+        "count": 3,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-089_C.png"
+      },
+      {
+        "card_id": "hBP02-090",
+        "count": 1,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-090_C.png"
+      },
+      {
+        "card_id": "hBP02-091",
+        "count": 1,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-091_C.png"
+      },
+      {
+        "card_id": "hBP02-092",
+        "count": 1,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-092_U.png"
+      },
+      {
+        "card_id": "hBP02-093",
+        "count": 1,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-093_C.png"
+      },
+      {
+        "card_id": "hBP02-099",
+        "count": 1,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-099_C.png"
+      }
+    ],
+    "cheer_deck": [
+      {
+        "card_id": "hY01-001",
+        "count": 20,
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/COMMON/EN_hY01-001_C.png"
+      }
+    ],
+    "main_deck_count": 50,
+    "cheer_deck_count": 20,
+    "strategy": [
+      {
+        "text": {
+          "en": "At the early stages of the game, prepare your hand with hSD01-016 Harusaki Nodoka and hBP-084 Mikkorone 24, while searching for Debut holomem with hBP01-104 Normal PC and putting them onto the stage. Furthermore, collab with holomem, who have hBP02-089 Oruyanke, will make them harder to down due to the HP boost effect, and you can also draw a card.",
+          "ja": "ゲーム序盤は、はるさき のどか(hSD01-016)やみころね24(hBP-084)で手札を整えつつ、ノーマルPC(hBP01-104)でDebutメンバーをサーチしてステージに展開しよう。さらに、おるやんけ(hBP02-089)持ちのメンバーとコラボすれば、HP上昇効果でダウンしにくくなり、手札を1枚引くこともできる。",
+          "zh-TW": "在遊戲初期，準備好使用hSD01-016 春陽乃愛和hBP-084 Mikkorone 24，同時尋找Debut成員並將她們放置到舞台上。此外，與擁有hBP02-089 Oruyanke的成員進行聯動，她們將因生命值提升效果而更難被擊倒，你還可以抽一張牌。",
+          "fr": "Aux premiers stades du jeu, préparez votre main avec hSD01-016 Harusaki Nodoka et hBP-084 Mikkorone 24, tout en recherchant les membres holo Debut avec hBP01-104 Normal PC et en les plaçant sur la scène. De plus, collaborer avec des membres holo qui ont hBP02-089 Oruyanke les rendra plus difficiles à mettre K.O. grâce à l'effet de boost de PV, et vous pourrez également piocher une carte.",
+          "es": "En las primeras etapas del juego, prepara tu mano con hSD01-016 Harusaki Nodoka y hBP-084 Mikkorone 24, mientras buscas holomem Debut con hBP01-104 Normal PC y los pones en el escenario. Además, colaborar con holomem que tengan hBP02-089 Oruyanke, los hará más difíciles de derribar debido al efecto de aumento de Vida, y también podrás robar una carta."
+        },
+        "phase": "early"
+      },
+      {
+        "text": {
+          "en": "In the mid-game, increase the number of mascots on stage while searching for #Shirakami's Character using the bloom effect of hBP02-011 Shirakami Fubuki or the Oshi skill \"Mascot Creation\", and deal damage to your opponent's holomem with hBP02-010 Shirakami Fubuki. Mascots that are sent to the archive when the holomem they were attached to is downed can be returned to your hand using the ability of hBP02-091 Fubu-chun.",
+          "ja": "中盤は、hBP02-011「白上フブキ」のブルーム効果や「マスコット作成」の推しスキルで「#白上のキャラ」を探しつつ、ステージ上のマスコットの枚数を増やそう。そして、hBP02-010「白上フブキ」で相手のホロメンにダメージを与えよう。ホロメンがダウンした際に一緒にアーカイブされたマスコットは、hBP02-091「フブちゅん」の効果で手札に戻すことができる。",
+          "zh-TW": "在中期，增加舞台上的吉祥物數量，同時透過 hBP02-011 白上吹雪的綻放效果或推技能「Mascot Creation」來搜尋 #白上 的角色，並用 hBP02-010 白上吹雪對對手的成員造成傷害。當其附屬的成員被擊倒時，被送往存檔區的吉祥物可以透過 hBP02-091 Fubu-chun 的能力返回手牌。",
+          "fr": "En milieu de partie, augmentez le nombre de Mascottes sur la Scène tout en recherchant le Personnage de #Shirakami grâce à l'effet Bloom de hBP02-011 Shirakami Fubuki ou à la Compétence Oshi « Mascot Creation », et infligez des dégâts aux Holomen de votre adversaire avec hBP02-010 Shirakami Fubuki. Les Mascottes qui sont envoyées à l'Archive lorsque l'Holomen auquel elles étaient attachées est K.O. peuvent être retournées dans votre main grâce à la capacité de hBP02-091 Fubu-chun.",
+          "es": "En el juego medio, aumenta el número de mascotas en el escenario mientras buscas el Personaje de #Shirakami usando el efecto Bloom de hBP02-011 Shirakami Fubuki o la Habilidad Oshi \"Mascot Creation\", y inflige daño a las Holomen de tu oponente con hBP02-010 Shirakami Fubuki. Las mascotas que se envían al Archivo cuando la Holomen a la que estaban adjuntas es K.O., pueden ser devueltas a tu mano usando la habilidad de hBP02-091 Fubu-chun."
+        },
+        "phase": "mid"
+      },
+      {
+        "text": {
+          "en": "Towards the end of the game, aim to bloom into the 2nd holomem, hBP02-013 Shirakami Fubuki. She possesses an Arts that significantly increases based on the number of mascots on the stage, allowing her to deal massive damage to your opponents' holomem. When you down your opponent's holomem, aim for the additional damage effect from the SP Oshi skill \"FBKINGDOM\" to gain an advantage.",
+          "ja": "終盤に向けて、2期生ホロメンであるhBP02-013「白上フブキ」にブルームすることを目指そう。彼女はステージ上のマスコットの枚数に応じて大幅にダメージが増加するアーツを持っており、相手のホロメンに大ダメージを与えることができる。相手のホロメンをダウンさせた際は、SP推しスキル「FBKINGDOM」の追加ダメージ効果を狙い、有利に進めよう。",
+          "zh-TW": "在遊戲後期，目標是綻放到第二位成員 hBP02-013 白上吹雪。她擁有的藝能根據舞台上的吉祥物數量顯著增加，這讓她能夠對你的對手成員造成巨大傷害。當你擊倒你的對手成員時，目標是 SP 推技能「FBKINGDOM」的額外傷害效果以獲得優勢。",
+          "fr": "Vers la fin de la partie, visez à évoluer vers le 2ème Holomen, hBP02-013 Shirakami Fubuki. Elle possède un Art qui augmente considérablement en fonction du nombre de Mascottes sur la Scène, lui permettant d'infliger des dégâts massifs aux Holomen de vos adversaires. Lorsque vous K.O. un Holomen de votre adversaire, visez l'effet de dégâts supplémentaires de la Compétence Oshi SP « FBKINGDOM » pour obtenir un avantage.",
+          "es": "Hacia el final del juego, apunta a hacer Bloom en la 2ª Holomen, hBP02-013 Shirakami Fubuki. Ella posee un Arts que aumenta significativamente según el número de mascotas en el escenario, permitiéndole infligir daño masivo a las Holomen de tus oponentes. Cuando K.O. a las Holomen de tu oponente, apunta al efecto de daño adicional de la Habilidad Oshi SP \"FBKINGDOM\" para obtener una ventaja."
+        },
+        "phase": "late"
+      }
+    ],
+    "key_cards": [
+      {
+        "name": "Shirakami Fubuki【1st】",
+        "card_id": "hBP02-011",
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-011_U.png",
+        "text": {
+          "en": "During the game, she can search your deck for the mascots best suited for your game. You should utilize her effectively by using hBP02-090 Nejimakitsune to make good use of your cheer on holomem who are about to be downed, defending with hBP02-093 Miteiru against opponents who target your back position with special damage, and using hBP02-092 Fubzilla when you want to deal huge Arts damage.",
+          "ja": "1stホロメンでありながら、2ndホロメンに匹敵するHPを持つ。アーツ「You'll cheer me on, right?」とSP推しスキル「Watame isn't at fault, right?」を組み合わせることで、2ターン目という早い段階で90ダメージを与えることができ、非常に強力な動きとなる。",
+          "zh-TW": "遊戲過程中，她能從牌組中搜尋最適合你遊戲情況的吉祥物。\n你應該有效利用她，透過使用hBP02-090 Nejimakitsune來善用你的吶喊，\n對即將被擊倒的成員進行支援，\n對針對你後方位置並造成特殊傷害的對手進行防禦，\n並在想造成巨大藝能傷害時使用hBP02-092 Fubzilla。",
+          "fr": "Pendant la partie, elle peut chercher dans votre deck les mascottes les mieux adaptées à votre jeu. Vous devriez l'utiliser efficacement en utilisant hBP02-090 Nejimakitsune pour bien utiliser votre encouragement sur les membres hololive sur le point d'être mis K.O., en défendant avec hBP02-093 Miteiru contre les adversaires qui ciblent votre position arrière avec des dégâts spéciaux, et en utilisant hBP02-092 Fubzilla lorsque vous voulez infliger d'énormes dégâts d'Arts.",
+          "es": "Durante el juego, ella puede buscar en tu mazo las mascotas más adecuadas para tu juego. Deberías utilizarla eficazmente usando hBP02-090 Nejimakitsune para hacer un buen uso de tu cheer en holomem que están a punto de ser derribados, defendiendo con hBP02-093 Miteiru contra oponentes que apuntan a tu posición trasera con daño especial, y usando hBP02-092 Fubzilla cuando quieras infligir un daño de Arts enorme."
+        }
+      },
+      {
+        "name": "Fubzilla",
+        "card_id": "hBP02-092",
+        "imageUrl": "https://en.hololive-official-cardgame.com/wp-content/images/cardlist/hBP02/EN_hBP02-092_U.png",
+        "text": {
+          "en": "A card that significantly boosts Arts damage in exchange for your cheer. Fubzilla allows you to down high-HP Buzz holomem in a single hit, or deal significant damage even with a 1st holomem on turns when you can't prepare a 2nd holomem.",
+          "ja": "エールと引き換えにアーツダメージを大幅に強化するカード。FubzillaはHPの高いバズホロメンをワンパンでダウンさせたり、2ndホロメンを用意できないターンでも1stホロメンで十分なダメージを与えることができる。",
+          "zh-TW": "一張能大幅提升藝能傷害，但需要消耗吶喊的卡牌。\n「Fubzilla」能讓你一擊擊倒高生命值的Buzz成員，\n或是在無法準備2nd成員的回合，對1st成員造成可觀傷害。",
+          "fr": "Une carte qui augmente considérablement les dégâts des Arts en échange de votre encouragement. Fubzilla vous permet de mettre K.O. des membres hololive Buzz à haute vie en un seul coup, ou d'infliger des dégâts importants même avec un membre hololive 1er lors des tours où vous ne pouvez pas préparer un membre hololive 2ème.",
+          "es": "Una carta que aumenta significativamente el daño de Arts a cambio de tu cheer. Fubzilla te permite derribar holomem Buzz de alta HP de un solo golpe, o infligir daño significativo incluso con un holomem de 1er turno en aquellos turnos en los que no puedes preparar un holomem de 2do turno."
+        }
+      }
+    ],
+    "date": "2025-11-30",
+    "source": "official",
+    "source_lang": "en",
+    "deck_id": "official-hbp02_007"
+  },
+  {
     "title": "Recommended Deck “Usada Pekora Deck”",
     "description": "",
     "url": "https://en.hololive-official-cardgame.com/deck/usada-pekora-deck/",
